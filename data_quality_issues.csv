@@ -1,0 +1,11 @@
+Issue,Column,Count,Description
+Missing Values,All Columns,32,Some records contain missing data
+Duplicate Records,All Columns,5,Repeated records found
+Invalid Dates,Order_Date,9,Invalid or missing dates found
+Non-Numeric Quantity,Quantity,3,Quantity contains non-numeric or missing values
+Negative Quantity,Quantity,5,Quantity cannot be negative
+Zero Quantity,Quantity,4,Orders have zero quantity
+Unusual Quantity,Quantity,5,Quantity is unusually high
+Non-Numeric Price,Unit_Price,8,Price contains non-numeric or missing values
+Negative Price,Unit_Price,4,Price cannot be negative
+Unusual Price,Unit_Price,3,Price is unusually high

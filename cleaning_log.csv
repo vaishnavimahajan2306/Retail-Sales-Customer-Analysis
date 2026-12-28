@@ -1,0 +1,6 @@
+Transformation,Description
+Missing Values,Filled missing values using median and Unknown.
+Duplicate Records,Removed confirmed exact duplicate records.
+Category Standardization,Standardized text using strip and title case.
+Date Conversion,Converted Order_Date into datetime format.
+Numeric Conversion,Converted Quantity and Unit_Price into numeric types.

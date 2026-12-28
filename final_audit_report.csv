@@ -1,0 +1,10 @@
+Column,Data Type,Missing Values,Duplicate Records,Invalid Dates,Negative Quantity,Zero Quantity,High Quantity,Negative Price,High Price
+Order_ID,str,32,5,9,5,4,5,4,3
+Customer_ID,str,32,5,9,5,4,5,4,3
+Product,str,32,5,9,5,4,5,4,3
+Category,str,32,5,9,5,4,5,4,3
+Quantity,str,32,5,9,5,4,5,4,3
+Unit_Price,float64,32,5,9,5,4,5,4,3
+Order_Date,datetime64[us],32,5,9,5,4,5,4,3
+Region,str,32,5,9,5,4,5,4,3
+Payment_Method,str,32,5,9,5,4,5,4,3

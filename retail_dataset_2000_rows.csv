@@ -1,0 +1,2001 @@
+Order_ID,Customer_ID,Product,Category,Quantity,Unit_Price,Order_Date,Region,Payment_Method
+ORD00001,CUST0440,Laptop,Electronics,1,63330.48,2026-05-26,Pune,Credit Card
+ORD00002,CUST0077,Monitor,Electronics,6,16037.33,2026-02-09,Pune,Net Banking
+ORD00003,CUST0324,Desk,Furniture,3,14166.52,2026-04-06,Nashik,UPI
+ORD00004,CUST0330,Keyboard,Accessories,5,2023.8,2026-01-19,Nagpur,Net Banking
+ORD00005,CUST0263,Keyboard,Accessories,3,1196.26,2025-02-28,Nagpur,Net Banking
+ORD00006,CUST0424,Monitor,Electronics,5,17341.55,2025-01-26,Mumbai,Net Banking
+ORD00007,CUST0374,Laptop,Electronics,6,84672.31,2025-10-17,Nashik,Debit Card
+ORD00008,CUST0330,Desk,Furniture,2,17265.5,2025-07-13,Nagpur,UPI
+ORD00009,CUST0368,Mobile,Electronics,6,30157.01,2026-07-27,Nashik,Cash
+ORD00010,CUST0360,Laptop,Electronics,5,81283.45,2025-11-22,Mumbai,Credit Card
+ORD00011,,Chair,Furniture,5,5752.44,2026-03-22,Nashik,Credit Card
+ORD00012,,Mouse,Accessories,2,501.79,2025-03-22,Mumbai,Debit Card
+ORD00013,,Desk,Furniture,5,13280.74,2025-07-15,Pune,Net Banking
+ORD00014,,Monitor,Electronics,6,24897.48,2025-05-07,Aurangabad,Net Banking
+ORD00015,,Desk,Furniture,2,13349.89,2025-04-21,Pune,Net Banking
+ORD00016,,Monitor,Electronics,6,13520.98,2025-03-30,Mumbai,Debit Card
+ORD00017,,Chair,Furniture,7,4423.96,2026-09-07,Nashik,Credit Card
+ORD00018,,Mobile,Electronics,6,40503.02,2026-09-02,Nagpur,UPI
+ORD00019,,Monitor,Electronics,5,14371.3,2026-04-05,Aurangabad,Credit Card
+ORD00020,,Keyboard,Accessories,4,765.04,2026-03-15,Nashik,Credit Card
+ORD00021,CUST0351,Chair,Furniture,7,8297.16,2025-08-21,Nashik,Cash
+ORD00022,CUST0468,Headphones,Accessories,6,1949.97,2026-07-01,Aurangabad,Credit Card
+ORD00023,CUST0353,Mobile,Electronics,4,41610.13,2026-06-05,Mumbai,Net Banking
+ORD00024,CUST0123,Mouse,Accessories,3,2332.52,2026-08-08,Mumbai,Net Banking
+ORD00025,CUST0469,Monitor,Electronics,7,24134.81,2026-09-30,Nagpur,UPI
+ORD00026,CUST0382,Desk,Furniture,1,10390.33,2025-11-04,Nagpur,UPI
+ORD00027,CUST0304,Keyboard,Accessories,5,1510.1,2025-07-15,Mumbai,Credit Card
+ORD00028,CUST0293,Monitor,Electronics,3,12033.7,2025-09-20,Nagpur,Net Banking
+ORD00029,CUST0146,Chair,Furniture,7,4093.15,2025-08-23,Pune,Cash
+ORD00030,CUST0169,Keyboard,Accessories,4,3049.69,2026-05-26,Mumbai,Cash
+ORD00031,CUST0350,,Accessories,6,1023.97,2025-03-15,Mumbai,Credit Card
+ORD00032,CUST0500,,Electronics,3,17698.18,2025-05-04,Pune,Credit Card
+ORD00033,CUST0201,,Electronics,5,82316.03,2025-07-05,Aurangabad,Debit Card
+ORD00034,CUST0035,,Furniture,7,10012.01,2025-03-30,Mumbai,UPI
+ORD00035,CUST0239,,Accessories,7,1759.6,2025-10-17,Pune,Debit Card
+ORD00036,CUST0417,Laptop,Electronics,5,61939.82,2025-04-23,Nashik,Credit Card
+ORD00037,CUST0122,Monitor,Electronics,4,22781.75,2026-05-25,Nagpur,Cash
+ORD00038,CUST0497,Monitor,Electronics,1,18878.57,2026-10-02,Pune,Cash
+ORD00039,CUST0342,Headphones,Accessories,6,4894.99,2025-07-25,Mumbai,UPI
+ORD00040,CUST0231,Desk,Furniture,2,4719.87,2025-09-29,Mumbai,Debit Card
+ORD00041,CUST0382,Mobile,Electronics,3,,2026-03-12,Aurangabad,Net Banking
+ORD00042,CUST0411,Monitor,Electronics,7,,2025-09-24,Mumbai,Debit Card
+ORD00043,CUST0358,Desk,Furniture,6,,2025-05-23,Aurangabad,UPI
+ORD00044,CUST0072,Headphones,Accessories,4,,2026-07-17,Mumbai,Cash
+ORD00045,CUST0154,Laptop,Electronics,4,,2025-11-23,Pune,UPI
+ORD00046,CUST0001,Mouse,Accessories,1,2004.17,2025-10-07,Pune,Cash
+ORD00047,CUST0170,Keyboard,Accessories,5,3004.76,2025-08-08,Pune,Cash
+ORD00048,CUST0074,Mouse,Accessories,1,2110.87,2026-07-05,Nashik,Credit Card
+ORD00049,CUST0228,Desk,Furniture,6,5298.59,2025-09-28,Mumbai,Credit Card
+ORD00050,CUST0369,Monitor,Electronics,5,24303.57,2025-06-14,Mumbai,Credit Card
+ORD00051,CUST0270,Monitor,Electronics,6,17687.63,2026-02-30,Mumbai,Credit Card
+ORD00052,CUST0110,Mobile,Electronics,5,47574.54,2026-02-30,Aurangabad,Cash
+ORD00053,CUST0380,Headphones,Accessories,1,1293.31,2026-02-30,Pune,Cash
+ORD00054,CUST0412,Keyboard,Accessories,1,3473.09,2026-02-30,Aurangabad,Cash
+ORD00055,CUST0494,Keyboard,Accessories,5,1956.44,2026-02-30,Mumbai,Cash
+ORD00056,CUST0438,Laptop,Electronics,7,79914.36,2026-02-30,Nashik,Cash
+ORD00057,CUST0309,Chair,Furniture,2,8732.7,not-a-date,Mumbai,UPI
+ORD00058,CUST0368,Mobile,Electronics,1,37545.44,not-a-date,Mumbai,Net Banking
+ORD00059,CUST0186,Desk,Furniture,5,4372.09,not-a-date,Pune,Net Banking
+ORD00060,CUST0301,Desk,Furniture,3,7642.59,2025-11-08,Mumbai,Credit Card
+ORD00061,CUST0130,Mouse,Accessories,-1,2118.55,2025-08-12,Nashik,Cash
+ORD00062,CUST0193,Desk,Furniture,-2,11306.86,2025-06-23,Pune,UPI
+ORD00063,CUST0226,Headphones,Accessories,-3,3544.94,2026-06-25,Pune,UPI
+ORD00064,CUST0001,Mouse,Accessories,-4,2267.93,2025-05-16,Nagpur,Debit Card
+ORD00065,CUST0390,Keyboard,Accessories,-5,3192.74,2025-03-02,Nashik,Net Banking
+ORD00066,CUST0239,Headphones,Accessories,0,767.69,2026-08-22,Mumbai,UPI
+ORD00067,CUST0238,Mouse,Accessories,0,730.07,2025-07-12,Nagpur,Cash
+ORD00068,CUST0108,Headphones,Accessories,0,1431.43,2025-03-05,Pune,Credit Card
+ORD00069,CUST0261,Laptop,Electronics,0,50387.68,2026-02-21,Aurangabad,Cash
+ORD00070,CUST0161,Keyboard,Accessories,two,854.76,2025-08-19,Nashik,UPI
+ORD00071,CUST0172,Monitor,Electronics,two,21041.16,2025-09-25,Mumbai,Net Banking
+ORD00072,CUST0445,Mobile,Electronics,two,14991.55,2026-08-18,Nagpur,Cash
+ORD00073,CUST0026,Keyboard,Accessories,1,2434.79,2025-09-18,Pune,Cash
+ORD00074,CUST0427,Mobile,Electronics,7,50990.44,2026-04-28,Nagpur,Credit Card
+ORD00075,CUST0072,Desk,Furniture,7,4618.45,2025-05-15,Nashik,Cash
+ORD00076,CUST0162,Keyboard,Accessories,4,2315.21,2026-08-31,Aurangabad,Net Banking
+ORD00077,CUST0463,Headphones,Accessories,2,4903.85,2025-07-28,Nashik,Credit Card
+ORD00078,CUST0247,Mobile,Electronics,3,29036.62,2026-09-14,Aurangabad,UPI
+ORD00079,CUST0398,Chair,Furniture,5,3716.5,2026-02-23,Mumbai,UPI
+ORD00080,CUST0097,Desk,Furniture,7,16126.02,2025-03-08,Pune,Credit Card
+ORD00081,CUST0289,Mouse,Accessories,3,-1199.07,2025-10-09,Nashik,Net Banking
+ORD00082,CUST0317,Keyboard,Accessories,3,-3311.78,2026-08-17,Nagpur,UPI
+ORD00083,CUST0387,Mobile,Electronics,3,-32552.33,2026-09-13,Nashik,UPI
+ORD00084,CUST0231,Monitor,Electronics,3,-19751.18,2026-02-26,Mumbai,UPI
+ORD00085,CUST0486,Desk,Furniture,3,N/A,2025-12-07,Pune,UPI
+ORD00086,CUST0084,Desk,Furniture,4,N/A,2026-04-08,Aurangabad,UPI
+ORD00087,CUST0391,Laptop,Electronics,4,N/A,2025-12-07,Mumbai,Credit Card
+ORD00088,CUST0414,Headphones,Accessories,7,3188.28,2026-08-17,Pune,Debit Card
+ORD00089,CUST0497,Monitor,Electronics,1,28746.96,2026-06-27,Mumbai,Cash
+ORD00090,CUST0462,Monitor,Electronics,7,7106.23,2026-01-06,Nagpur,Cash
+ORD00091,CUST0468,Keyboard,Accessories,500,2275.47,2025-02-23,Pune,UPI
+ORD00092,CUST0372,Monitor,Electronics,500,18417.6,2026-06-30,Mumbai,Credit Card
+ORD00093,CUST0227,Monitor,Electronics,500,25092.94,2026-08-23,Mumbai,Net Banking
+ORD00094,CUST0440,Keyboard,Accessories,500,2282.22,2025-08-27,Pune,UPI
+ORD00095,CUST0337,Mouse,Accessories,500,2004.8,2025-04-06,Nashik,UPI
+ORD00096,CUST0269,Headphones,Accessories,2,99999.0,2026-09-10,Nagpur,Net Banking
+ORD00097,CUST0426,Mobile,Electronics,2,99999.0,2026-09-08,Aurangabad,Credit Card
+ORD00098,CUST0188,Desk,Furniture,1,99999.0,2025-03-06,Nashik,Credit Card
+ORD00099,CUST0123,Desk,Furniture,4,17750.02,2026-04-12,Nagpur,Net Banking
+ORD00100,CUST0213,Mobile,Electronics,7,30880.96,2025-08-25,Pune,Cash
+ORD00101,CUST0441,Monitor,Electronics,6,26267.49,2025-02-14,Mumbai,Debit Card
+ORD00102,CUST0152,Mobile,Electronics,6,11198.52,2026-07-14,Aurangabad,Credit Card
+ORD00103,CUST0254,Monitor,Electronics,4,22872.92,2026-01-07,Pune,Debit Card
+ORD00104,CUST0335,Laptop,Electronics,1,69748.59,2025-08-30,Pune,Cash
+ORD00105,CUST0291,Monitor,Electronics,4,19011.77,2026-08-20,Mumbai,Credit Card
+ORD00106,CUST0070,Monitor,Electronics,5,14915.24,2025-05-01,Pune,Cash
+ORD00107,CUST0257,Monitor,Electronics,7,16314.86,2025-05-24,Aurangabad,Credit Card
+ORD00108,CUST0488,Desk,Furniture,2,13123.37,2025-02-21,Aurangabad,Net Banking
+ORD00109,CUST0443,Keyboard,Accessories,5,1901.27,2025-03-27,Nashik,UPI
+ORD00110,CUST0018,Desk,Furniture,2,17909.6,2025-12-09,Nashik,Net Banking
+ORD00111,CUST0331,Headphones,Accessories,1,3676.09,2025-12-15,Mumbai,Credit Card
+ORD00112,CUST0452,Monitor,Electronics,3,28525.1,2025-01-29,Nagpur,Net Banking
+ORD00113,CUST0456,Chair,Furniture,1,3068.33,2025-01-04,Aurangabad,Net Banking
+ORD00114,CUST0078,Keyboard,Accessories,6,3264.09,2025-12-09,Aurangabad,Credit Card
+ORD00115,CUST0354,Chair,Furniture,3,6727.65,2026-09-26,Pune,Cash
+ORD00116,CUST0485,Chair,Furniture,3,4298.95,2025-07-18,Nashik,UPI
+ORD00117,CUST0099,Laptop,Electronics,7,48771.44,2026-03-08,Aurangabad,Cash
+ORD00118,CUST0354,Mobile,Electronics,4,58794.88,2026-06-16,Nagpur,Net Banking
+ORD00119,CUST0181,Mobile,Electronics,7,16346.76,2026-08-14,Nagpur,UPI
+ORD00120,CUST0273,Laptop,Electronics,3,80956.86,2025-12-14,Mumbai,Net Banking
+ORD00121,CUST0219,Keyboard,Accessories,5,2052.23,2025-10-20,Nashik,Net Banking
+ORD00122,CUST0194,Desk,Furniture,2,9481.1,2025-08-20,Pune,Cash
+ORD00123,CUST0362,Desk,Furniture,1,14918.18,2026-04-09,Nashik,Cash
+ORD00124,CUST0466,Keyboard,Accessories,6,798.49,2026-01-27,Mumbai,Cash
+ORD00125,CUST0431,Monitor,Electronics,2,29441.93,2026-06-08,Mumbai,UPI
+ORD00126,CUST0258,Chair,Furniture,5,11783.33,2026-08-23,Pune,UPI
+ORD00127,CUST0282,Laptop,Electronics,1,51144.07,2026-08-21,Pune,Cash
+ORD00128,CUST0098,Monitor,Electronics,2,27986.32,2025-12-30,Mumbai,Credit Card
+ORD00129,CUST0331,Chair,Furniture,5,4417.74,2025-11-21,Aurangabad,Net Banking
+ORD00130,CUST0309,Desk,Furniture,5,17283.8,2026-07-08,Pune,UPI
+ORD00131,CUST0057,Chair,Furniture,1,4646.33,2025-09-18,Nashik,Debit Card
+ORD00132,CUST0473,Chair,Furniture,6,9822.35,2025-08-31,Pune,Credit Card
+ORD00133,CUST0212,Laptop,Electronics,2,57829.36,2025-04-29,Nagpur,Cash
+ORD00134,CUST0337,Chair,Furniture,2,4672.13,2025-10-06,Nagpur,Debit Card
+ORD00135,CUST0452,Monitor,Electronics,2,28543.4,2026-05-04,Pune,Net Banking
+ORD00136,CUST0054,Headphones,Accessories,5,2837.97,2025-11-15,Pune,Credit Card
+ORD00137,CUST0469,Chair,Furniture,4,11950.74,2025-03-05,Nashik,Credit Card
+ORD00138,CUST0239,Laptop,Electronics,7,47673.03,2025-09-27,Nagpur,Credit Card
+ORD00139,CUST0121,Headphones,Accessories,2,3369.24,2026-01-27,Pune,Credit Card
+ORD00140,CUST0491,Keyboard,Accessories,1,3210.92,2025-10-28,Mumbai,Credit Card
+ORD00141,CUST0359,Mouse,Accessories,1,2108.87,2026-04-06,Nagpur,Debit Card
+ORD00142,CUST0391,Mobile,Electronics,7,41896.84,2025-10-02,Pune,Net Banking
+ORD00143,CUST0386,Headphones,Accessories,5,2064.53,2025-10-06,Nagpur,Debit Card
+ORD00144,CUST0336,Keyboard,Accessories,7,1738.55,2026-09-07,Nashik,Credit Card
+ORD00145,CUST0315,Mouse,Accessories,6,1412.68,2025-01-30,Nagpur,Credit Card
+ORD00146,CUST0230,Monitor,Electronics,4,24139.69,2025-05-18,Mumbai,Cash
+ORD00147,CUST0194,Laptop,Electronics,2,70073.0,2025-03-14,Nagpur,UPI
+ORD00148,CUST0448,Mobile,Electronics,6,15536.21,2025-06-24,Pune,Net Banking
+ORD00149,CUST0402,Monitor,Electronics,2,11546.34,2025-09-10,Mumbai,UPI
+ORD00150,CUST0265,Laptop,Electronics,2,75421.84,2026-07-20,Pune,Debit Card
+ORD00151,CUST0419,Monitor,Electronics,2,15226.7,2026-05-20,Nashik,Net Banking
+ORD00152,CUST0074,Headphones,Accessories,3,1887.5,2025-06-24,Mumbai,Cash
+ORD00153,CUST0354,Mouse,Accessories,4,1851.06,2025-04-06,Pune,Credit Card
+ORD00154,CUST0241,Headphones,Accessories,2,3865.96,2026-05-16,Pune,Net Banking
+ORD00155,CUST0104,Keyboard,Accessories,4,2997.56,2025-06-27,Mumbai,UPI
+ORD00156,CUST0181,Desk,Furniture,2,10544.78,2025-04-23,Mumbai,UPI
+ORD00157,CUST0360,Mobile,Electronics,2,47589.04,2025-04-22,Mumbai,Cash
+ORD00158,CUST0137,Chair,Furniture,3,6668.81,2025-03-25,Nagpur,UPI
+ORD00159,CUST0431,Chair,Furniture,3,4741.97,2025-12-12,Nagpur,Cash
+ORD00160,CUST0466,Monitor,Electronics,3,21788.96,2025-11-15,Pune,Net Banking
+ORD00161,CUST0312,Mouse,Accessories,7,1649.74,2025-10-10,Aurangabad,Net Banking
+ORD00162,CUST0455,Desk,Furniture,4,10453.04,2026-05-22,Nagpur,Cash
+ORD00163,CUST0356,Keyboard,Accessories,1,2036.16,2025-10-27,Nashik,Credit Card
+ORD00164,CUST0204,Keyboard,Accessories,4,2246.06,2025-12-30,Nagpur,Net Banking
+ORD00165,CUST0495,Keyboard,Accessories,1,1330.5,2025-05-06,Nagpur,Cash
+ORD00166,CUST0424,Monitor,Electronics,6,27076.98,2026-09-29,Pune,Net Banking
+ORD00167,CUST0081,Headphones,Accessories,3,2307.48,2026-04-25,Mumbai,Net Banking
+ORD00168,CUST0304,Mobile,Electronics,5,27232.04,2026-08-24,Aurangabad,Credit Card
+ORD00169,CUST0308,Headphones,Accessories,3,1264.1,2025-05-24,Pune,Debit Card
+ORD00170,CUST0029,Laptop,Electronics,5,61115.18,2026-08-31,Pune,Net Banking
+ORD00171,CUST0002,Laptop,Electronics,5,52676.85,2026-04-19,Pune,UPI
+ORD00172,CUST0406,Laptop,Electronics,7,81531.41,2025-06-19,Nagpur,Cash
+ORD00173,CUST0150,Monitor,Electronics,5,25732.9,2025-09-26,Mumbai,Net Banking
+ORD00174,CUST0139,Desk,Furniture,3,7704.37,2026-09-10,Pune,Credit Card
+ORD00175,CUST0494,Desk,Furniture,4,7542.49,2026-05-12,Nagpur,Debit Card
+ORD00176,CUST0386,Keyboard,Accessories,5,3038.35,2025-08-31,Aurangabad,UPI
+ORD00177,CUST0339,Desk,Furniture,1,11996.34,2025-08-21,Aurangabad,Net Banking
+ORD00178,CUST0020,Mobile,Electronics,2,35945.73,2025-05-14,Nagpur,Net Banking
+ORD00179,CUST0384,Mouse,Accessories,1,1169.52,2025-08-05,Nagpur,Cash
+ORD00180,CUST0186,Chair,Furniture,2,4357.21,2025-05-01,Nashik,Credit Card
+ORD00181,CUST0218,Mouse,Accessories,4,2195.99,2025-12-03,Nagpur,Debit Card
+ORD00182,CUST0346,Mobile,Electronics,1,30592.17,2026-09-22,Nagpur,Credit Card
+ORD00183,CUST0122,Keyboard,Accessories,7,1388.45,2026-09-28,Nagpur,Cash
+ORD00184,CUST0378,Desk,Furniture,7,10555.24,2025-03-04,Pune,UPI
+ORD00185,CUST0087,Keyboard,Accessories,2,1998.72,2025-06-02,Mumbai,Cash
+ORD00186,CUST0399,Keyboard,Accessories,2,2947.62,2026-08-04,Nagpur,UPI
+ORD00187,CUST0301,Mobile,Electronics,2,22736.42,2025-06-26,Pune,Cash
+ORD00188,CUST0472,Keyboard,Accessories,4,1329.13,2025-09-15,Nashik,Net Banking
+ORD00189,CUST0317,Mobile,Electronics,3,11755.84,2025-02-24,Pune,Debit Card
+ORD00190,CUST0320,Headphones,Accessories,4,1449.2,2026-05-17,Mumbai,Net Banking
+ORD00191,CUST0308,Desk,Furniture,6,15877.33,2025-02-16,Mumbai,Credit Card
+ORD00192,CUST0026,Desk,Furniture,7,8281.2,2026-07-10,Pune,Debit Card
+ORD00193,CUST0269,Chair,Furniture,6,3718.79,2025-03-19,Nagpur,Cash
+ORD00194,CUST0470,Headphones,Accessories,1,2485.5,2026-04-12,Pune,Net Banking
+ORD00195,CUST0094,Mouse,Accessories,4,1938.5,2025-01-30,Aurangabad,Cash
+ORD00196,CUST0375,Laptop,Electronics,5,49713.76,2025-07-04,Aurangabad,UPI
+ORD00197,CUST0155,Headphones,Accessories,4,2773.75,2025-11-20,Nashik,Net Banking
+ORD00198,CUST0198,Laptop,Electronics,6,81526.15,2026-05-19,Nagpur,UPI
+ORD00199,CUST0388,Headphones,Accessories,6,3550.87,2025-06-11,Nashik,Debit Card
+ORD00200,CUST0095,Mouse,Accessories,3,2413.38,2026-05-24,Pune,Debit Card
+ORD00201,CUST0408,Headphones,Accessories,7,4928.83,2025-09-09,Mumbai,UPI
+ORD00202,CUST0320,Mouse,Accessories,5,2470.58,2025-10-31,Mumbai,Cash
+ORD00203,CUST0299,Keyboard,Accessories,3,3151.51,2025-03-04,Mumbai,Credit Card
+ORD00204,CUST0394,Desk,Furniture,5,17719.7,2025-09-02,Nashik,Net Banking
+ORD00205,CUST0390,Keyboard,Accessories,3,2856.54,2025-05-13,Mumbai,UPI
+ORD00206,CUST0304,Headphones,Accessories,3,4233.18,2026-02-26,Aurangabad,Cash
+ORD00207,CUST0228,Monitor,Electronics,2,23374.11,2025-07-24,Nashik,Debit Card
+ORD00208,CUST0248,Mouse,Accessories,4,1066.21,2025-02-05,Aurangabad,Net Banking
+ORD00209,CUST0376,Headphones,Accessories,1,2283.96,2025-09-24,Aurangabad,Net Banking
+ORD00210,CUST0026,Monitor,Electronics,3,12925.09,2026-04-25,Nashik,Net Banking
+ORD00211,CUST0112,Headphones,Accessories,6,4485.67,2025-07-10,Mumbai,Credit Card
+ORD00212,CUST0266,Desk,Furniture,3,7439.8,2026-05-14,Nagpur,UPI
+ORD00213,CUST0204,Monitor,Electronics,1,29045.85,2025-10-11,Nagpur,Cash
+ORD00214,CUST0318,Keyboard,Accessories,3,2188.52,2026-04-22,Pune,Credit Card
+ORD00215,CUST0062,Desk,Furniture,4,12966.15,2025-07-18,Mumbai,Cash
+ORD00216,CUST0445,Headphones,Accessories,6,2073.04,2026-06-04,Aurangabad,Credit Card
+ORD00217,CUST0065,Laptop,Electronics,1,83893.85,2025-04-19,Aurangabad,Debit Card
+ORD00218,CUST0461,Laptop,Electronics,6,51765.39,2025-08-01,Mumbai,UPI
+ORD00219,CUST0067,Keyboard,Accessories,1,1036.31,2025-09-01,Pune,Cash
+ORD00220,CUST0495,Mouse,Accessories,1,591.59,2025-02-17,Nashik,Net Banking
+ORD00221,CUST0368,Mobile,Electronics,5,48720.86,2025-01-24,Nagpur,Credit Card
+ORD00222,CUST0442,Keyboard,Accessories,3,2161.95,2026-02-13,Aurangabad,Debit Card
+ORD00223,CUST0208,Desk,Furniture,4,8844.89,2025-04-18,Nashik,Cash
+ORD00224,CUST0085,Mobile,Electronics,3,23035.19,2026-05-25,Nashik,Cash
+ORD00225,CUST0378,Desk,Furniture,2,15788.98,2026-03-18,Mumbai,Net Banking
+ORD00226,CUST0344,Headphones,Accessories,5,849.85,2026-07-03,Aurangabad,Debit Card
+ORD00227,CUST0104,Monitor,Electronics,3,11982.31,2025-10-17,Nagpur,Debit Card
+ORD00228,CUST0455,Chair,Furniture,1,7903.92,2025-07-08,Mumbai,UPI
+ORD00229,CUST0170,Chair,Furniture,4,8407.69,2025-10-12,Nagpur,Cash
+ORD00230,CUST0312,Mobile,Electronics,7,44677.02,2025-03-28,Nagpur,Debit Card
+ORD00231,CUST0280,Keyboard,Accessories,5,907.4,2026-04-26,Nashik,Cash
+ORD00232,CUST0205,Monitor,Electronics,4,12114.46,2025-02-25,Mumbai,Credit Card
+ORD00233,CUST0417,Laptop,Electronics,6,54482.48,2026-06-26,Aurangabad,Credit Card
+ORD00234,CUST0273,Monitor,Electronics,1,17868.79,2026-05-02,Nashik,Credit Card
+ORD00235,CUST0042,Keyboard,Accessories,5,3298.32,2026-08-19,Nashik,Net Banking
+ORD00236,CUST0265,Desk,Furniture,5,14325.21,2026-01-21,Pune,Cash
+ORD00237,CUST0205,Desk,Furniture,4,10742.28,2025-11-26,Aurangabad,UPI
+ORD00238,CUST0247,Keyboard,Accessories,4,3394.16,2025-10-27,Nashik,Credit Card
+ORD00239,CUST0295,Headphones,Accessories,2,1476.12,2025-04-03,Pune,Credit Card
+ORD00240,CUST0001,Desk,Furniture,5,14769.4,2025-10-04,Nashik,Debit Card
+ORD00241,CUST0355,Mobile,Electronics,1,38499.15,2026-09-17,Pune,Cash
+ORD00242,CUST0471,Chair,Furniture,7,8453.07,2025-04-18,Pune,UPI
+ORD00243,CUST0198,Laptop,Electronics,5,61490.34,2025-07-05,Nagpur,Cash
+ORD00244,CUST0116,Desk,Furniture,2,11002.94,2026-08-03,Pune,Debit Card
+ORD00245,CUST0247,Desk,Furniture,6,17983.6,2026-06-01,Mumbai,Debit Card
+ORD00246,CUST0144,Laptop,Electronics,3,55514.85,2025-06-10,Nagpur,Credit Card
+ORD00247,CUST0376,Monitor,Electronics,7,29776.4,2025-03-11,Nashik,UPI
+ORD00248,CUST0320,Keyboard,Accessories,6,3312.21,2026-07-05,Mumbai,UPI
+ORD00249,CUST0190,Monitor,Electronics,4,26155.25,2025-05-24,Mumbai,Net Banking
+ORD00250,CUST0220,Laptop,Electronics,2,84401.87,2026-09-23,Aurangabad,Net Banking
+ORD00251,CUST0291,Mobile,Electronics,6,23456.53,2025-01-25,Mumbai,Debit Card
+ORD00252,CUST0274,Keyboard,Accessories,1,2115.41,2025-12-25,Nashik,Debit Card
+ORD00253,CUST0207,Mobile,Electronics,3,47458.71,2026-06-01,Mumbai,Credit Card
+ORD00254,CUST0166,Headphones,Accessories,4,1349.2,2025-03-23,Nashik,Net Banking
+ORD00255,CUST0493,Desk,Furniture,4,7190.15,2025-03-09,Nagpur,Net Banking
+ORD00256,CUST0277,Mobile,Electronics,2,25818.07,2025-01-14,Pune,Cash
+ORD00257,CUST0128,Desk,Furniture,5,7850.43,2026-03-16,Pune,Cash
+ORD00258,CUST0028,Laptop,Electronics,7,45868.94,2026-01-08,Pune,Net Banking
+ORD00259,CUST0052,Mobile,Electronics,2,40328.32,2025-05-27,Nashik,Debit Card
+ORD00260,CUST0222,Chair,Furniture,3,10126.15,2025-02-15,Nagpur,Net Banking
+ORD00261,CUST0064,Monitor,Electronics,1,11107.9,2026-01-16,Aurangabad,UPI
+ORD00262,CUST0275,Mobile,Electronics,5,20139.52,2025-04-07,Aurangabad,Debit Card
+ORD00263,CUST0071,Headphones,Accessories,6,3197.42,2026-09-07,Aurangabad,Net Banking
+ORD00264,CUST0248,Mouse,Accessories,4,1349.91,2025-07-12,Nagpur,UPI
+ORD00265,CUST0371,Mouse,Accessories,2,401.12,2025-03-09,Mumbai,Credit Card
+ORD00266,CUST0356,Chair,Furniture,3,6672.2,2025-01-12,Nashik,Debit Card
+ORD00267,CUST0124,Keyboard,Accessories,5,2874.62,2025-12-01,Aurangabad,UPI
+ORD00268,CUST0356,Headphones,Accessories,1,2637.6,2025-03-07,Nagpur,Debit Card
+ORD00269,CUST0348,Chair,Furniture,2,2904.24,2026-07-08,Mumbai,Credit Card
+ORD00270,CUST0228,Chair,Furniture,2,4178.34,2025-09-22,Pune,Net Banking
+ORD00271,CUST0284,Headphones,Accessories,7,1406.07,2026-01-25,Aurangabad,Credit Card
+ORD00272,CUST0009,Laptop,Electronics,3,83077.15,2026-08-15,Nashik,Cash
+ORD00273,CUST0437,Mobile,Electronics,6,58510.08,2025-05-06,Aurangabad,UPI
+ORD00274,CUST0486,Mouse,Accessories,2,471.94,2025-12-19,Pune,Net Banking
+ORD00275,CUST0031,Keyboard,Accessories,5,2421.26,2025-11-04,Nashik,Debit Card
+ORD00276,CUST0286,Keyboard,Accessories,4,2771.36,2025-04-09,Nagpur,Cash
+ORD00277,CUST0352,Keyboard,Accessories,6,3077.14,2025-12-02,Nashik,Debit Card
+ORD00278,CUST0255,Monitor,Electronics,4,29297.55,2025-07-19,Pune,Debit Card
+ORD00279,CUST0012,Laptop,Electronics,3,51992.3,2025-08-30,Mumbai,Debit Card
+ORD00280,CUST0232,Laptop,Electronics,5,74365.85,2026-08-27,Pune,UPI
+ORD00281,CUST0474,Headphones,Accessories,7,2201.9,2025-05-08,Aurangabad,Debit Card
+ORD00282,CUST0121,Keyboard,Accessories,5,3294.68,2026-01-31,Pune,UPI
+ORD00283,CUST0048,Desk,Furniture,5,17822.38,2025-12-14,Pune,Credit Card
+ORD00284,CUST0045,Keyboard,Accessories,5,1651.26,2026-03-08,Mumbai,Cash
+ORD00285,CUST0208,Keyboard,Accessories,4,2810.56,2025-03-31,Mumbai,Credit Card
+ORD00286,CUST0168,Mouse,Accessories,1,1444.16,2026-06-26,Mumbai,Net Banking
+ORD00287,CUST0018,Mobile,Electronics,4,57648.76,2025-06-10,Nagpur,Cash
+ORD00288,CUST0058,Chair,Furniture,3,7148.02,2026-07-21,Mumbai,Cash
+ORD00289,CUST0136,Chair,Furniture,2,9031.57,2025-03-26,Pune,Credit Card
+ORD00290,CUST0144,Keyboard,Accessories,4,1935.02,2025-03-31,Nagpur,Credit Card
+ORD00291,CUST0271,Monitor,Electronics,4,13431.64,2025-09-30,Pune,Debit Card
+ORD00292,CUST0308,Headphones,Accessories,3,3431.01,2025-08-28,Nagpur,Cash
+ORD00293,CUST0207,Mouse,Accessories,1,846.25,2025-08-03,Nashik,UPI
+ORD00294,CUST0198,Headphones,Accessories,6,2200.27,2026-06-03,Aurangabad,Credit Card
+ORD00295,CUST0103,Chair,Furniture,5,2707.4,2026-02-09,Nashik,Debit Card
+ORD00296,CUST0173,Chair,Furniture,6,3452.73,2025-09-27,Pune,Debit Card
+ORD00297,CUST0417,Monitor,Electronics,7,7512.18,2026-09-20,Nagpur,UPI
+ORD00298,CUST0382,Keyboard,Accessories,7,2905.16,2025-07-02,Nashik,Debit Card
+ORD00299,CUST0135,Headphones,Accessories,7,4914.52,2026-04-17,Pune,UPI
+ORD00300,CUST0223,Laptop,Electronics,7,50869.73,2025-12-17,Nagpur,UPI
+ORD00301,CUST0046,Headphones,Accessories,7,573.04,2025-02-19,Nashik,Cash
+ORD00302,CUST0422,Monitor,Electronics,4,18035.37,2025-07-27,Pune,Net Banking
+ORD00303,CUST0146,Laptop,Electronics,4,50236.85,2025-05-13,Pune,Debit Card
+ORD00304,CUST0473,Mouse,Accessories,7,1408.94,2025-06-20,Pune,Cash
+ORD00305,CUST0274,Chair,Furniture,3,11336.0,2026-04-13,Nashik,Net Banking
+ORD00306,CUST0486,Mobile,Electronics,7,35227.26,2025-06-15,Nagpur,Net Banking
+ORD00307,CUST0082,Headphones,Accessories,4,1757.69,2025-09-22,Aurangabad,Net Banking
+ORD00308,CUST0195,Chair,Furniture,3,11777.01,2025-12-06,Mumbai,Cash
+ORD00309,CUST0354,Headphones,Accessories,3,639.81,2025-09-16,Mumbai,Credit Card
+ORD00310,CUST0101,Laptop,Electronics,6,52252.86,2026-03-12,Nashik,Debit Card
+ORD00311,CUST0187,Desk,Furniture,2,8973.05,2025-09-14,Mumbai,UPI
+ORD00312,CUST0359,Desk,Furniture,4,9058.18,2025-10-26,Pune,Net Banking
+ORD00313,CUST0028,Laptop,Electronics,5,53553.23,2025-01-27,Aurangabad,Credit Card
+ORD00314,CUST0172,Headphones,Accessories,6,2725.7,2025-01-25,Nashik,Cash
+ORD00315,CUST0477,Mobile,Electronics,2,47355.54,2025-08-09,Pune,UPI
+ORD00316,CUST0404,Desk,Furniture,7,12491.45,2026-08-23,Pune,Debit Card
+ORD00317,CUST0208,Desk,Furniture,5,17899.31,2025-11-09,Mumbai,Credit Card
+ORD00318,CUST0082,Desk,Furniture,1,11465.5,2025-11-29,Nagpur,Cash
+ORD00319,CUST0225,Mouse,Accessories,5,331.07,2025-02-17,Aurangabad,Debit Card
+ORD00320,CUST0133,Monitor,Electronics,2,9489.74,2025-01-26,Nagpur,UPI
+ORD00321,CUST0168,Headphones,Accessories,2,647.64,2025-08-14,Mumbai,UPI
+ORD00322,CUST0097,Laptop,Electronics,7,60406.71,2025-08-31,Aurangabad,UPI
+ORD00323,CUST0171,Chair,Furniture,3,3352.45,2026-01-22,Pune,UPI
+ORD00324,CUST0102,Mouse,Accessories,3,2479.78,2026-04-30,Mumbai,Net Banking
+ORD00325,CUST0023,Mouse,Accessories,4,1470.01,2026-08-21,Mumbai,Cash
+ORD00326,CUST0387,Mobile,Electronics,1,52213.62,2026-05-05,Nashik,Net Banking
+ORD00327,CUST0085,Mobile,Electronics,4,48343.78,2026-04-03,Aurangabad,Debit Card
+ORD00328,CUST0155,Laptop,Electronics,1,48773.66,2026-08-18,Aurangabad,Net Banking
+ORD00329,CUST0223,Mobile,Electronics,6,14663.55,2025-06-27,Nagpur,Cash
+ORD00330,CUST0018,Chair,Furniture,5,10092.62,2026-05-08,Aurangabad,Debit Card
+ORD00331,CUST0260,Chair,Furniture,6,3429.89,2026-04-27,Mumbai,Net Banking
+ORD00332,CUST0208,Headphones,Accessories,6,2516.97,2025-01-28,Nashik,UPI
+ORD00333,CUST0486,Headphones,Accessories,3,2412.96,2025-01-31,Aurangabad,Cash
+ORD00334,CUST0136,Monitor,Electronics,7,16797.33,2026-07-26,Nagpur,UPI
+ORD00335,CUST0371,Keyboard,Accessories,4,1869.68,2025-10-27,Mumbai,UPI
+ORD00336,CUST0252,Monitor,Electronics,1,15094.39,2025-04-08,Nagpur,Credit Card
+ORD00337,CUST0276,Mouse,Accessories,3,2112.61,2026-09-10,Mumbai,Debit Card
+ORD00338,CUST0485,Headphones,Accessories,1,4854.17,2026-05-18,Nashik,Net Banking
+ORD00339,CUST0084,Mobile,Electronics,1,36323.0,2025-12-24,Pune,UPI
+ORD00340,CUST0410,Mouse,Accessories,3,879.59,2026-01-09,Pune,Net Banking
+ORD00341,CUST0471,Desk,Furniture,1,11894.07,2025-09-03,Nagpur,UPI
+ORD00342,CUST0030,Headphones,Accessories,3,4171.56,2026-01-18,Pune,Cash
+ORD00343,CUST0255,Chair,Furniture,4,4956.29,2025-02-14,Nagpur,UPI
+ORD00344,CUST0060,Chair,Furniture,3,10999.92,2026-08-23,Mumbai,Cash
+ORD00345,CUST0131,Mouse,Accessories,3,1592.8,2025-08-02,Nagpur,Credit Card
+ORD00346,CUST0222,Headphones,Accessories,4,968.68,2025-04-11,Nagpur,Net Banking
+ORD00347,CUST0382,Mouse,Accessories,4,2219.57,2025-06-14,Nashik,Debit Card
+ORD00348,CUST0462,Mouse,Accessories,7,550.84,2025-02-26,Nashik,Net Banking
+ORD00349,CUST0328,Mobile,Electronics,7,25735.87,2025-07-28,Mumbai,Debit Card
+ORD00350,CUST0227,Mobile,Electronics,6,19502.26,2025-09-24,Nashik,Net Banking
+ORD00351,CUST0430,Chair,Furniture,2,9200.09,2026-01-27,Pune,Credit Card
+ORD00352,CUST0020,Laptop,Electronics,1,58560.63,2026-02-23,Nashik,Debit Card
+ORD00353,CUST0223,Headphones,Accessories,1,4774.33,2026-07-23,Nagpur,Credit Card
+ORD00354,CUST0439,Keyboard,Accessories,4,1596.45,2025-03-29,Aurangabad,UPI
+ORD00355,CUST0435,Mouse,Accessories,4,953.11,2026-06-19,Pune,Credit Card
+ORD00356,CUST0185,Mouse,Accessories,4,1149.03,2025-06-12,Pune,Cash
+ORD00357,CUST0349,Mobile,Electronics,2,41347.62,2025-07-31,Mumbai,UPI
+ORD00358,CUST0173,Mouse,Accessories,5,1998.09,2025-12-08,Pune,UPI
+ORD00359,CUST0145,Laptop,Electronics,5,83648.11,2025-07-11,Nashik,Cash
+ORD00360,CUST0455,Desk,Furniture,7,4822.06,2026-05-23,Nagpur,Credit Card
+ORD00361,CUST0496,Monitor,Electronics,5,29694.37,2026-05-28,Nashik,Cash
+ORD00362,CUST0047,Mouse,Accessories,4,578.44,2025-12-26,Nagpur,Debit Card
+ORD00363,CUST0015,Mobile,Electronics,4,46171.57,2026-06-18,Aurangabad,Credit Card
+ORD00364,CUST0315,Mouse,Accessories,7,1960.05,2026-01-27,Nashik,Net Banking
+ORD00365,CUST0263,Laptop,Electronics,7,46457.21,2025-03-05,Nashik,Debit Card
+ORD00366,CUST0109,Chair,Furniture,2,8659.78,2026-07-05,Nashik,Credit Card
+ORD00367,CUST0011,Keyboard,Accessories,2,1649.27,2026-03-27,Nagpur,UPI
+ORD00368,CUST0103,Headphones,Accessories,5,4496.13,2025-03-01,Nagpur,Debit Card
+ORD00369,CUST0042,Laptop,Electronics,2,56692.46,2025-05-05,Aurangabad,Cash
+ORD00370,CUST0355,Monitor,Electronics,5,14075.46,2026-01-26,Nagpur,UPI
+ORD00371,CUST0348,Headphones,Accessories,1,3778.17,2026-01-30,Pune,Net Banking
+ORD00372,CUST0003,Desk,Furniture,7,17284.23,2026-04-12,Mumbai,Debit Card
+ORD00373,CUST0106,Keyboard,Accessories,4,2060.93,2026-07-13,Nashik,Cash
+ORD00374,CUST0163,Headphones,Accessories,6,2440.18,2025-11-30,Mumbai,Credit Card
+ORD00375,CUST0317,Mouse,Accessories,7,2489.02,2026-06-14,Pune,UPI
+ORD00376,CUST0193,Laptop,Electronics,1,59084.82,2025-04-26,Pune,UPI
+ORD00377,CUST0138,Desk,Furniture,2,14697.06,2026-06-12,Nashik,Debit Card
+ORD00378,CUST0460,Desk,Furniture,6,4937.69,2025-01-21,Pune,Credit Card
+ORD00379,CUST0373,Keyboard,Accessories,1,1435.64,2025-09-12,Aurangabad,UPI
+ORD00380,CUST0105,Headphones,Accessories,1,3081.38,2025-05-07,Nashik,Credit Card
+ORD00381,CUST0417,Laptop,Electronics,5,60069.41,2025-07-20,Aurangabad,UPI
+ORD00382,CUST0070,Mouse,Accessories,6,1817.48,2025-10-02,Mumbai,Net Banking
+ORD00383,CUST0417,Mouse,Accessories,3,1549.04,2026-02-23,Pune,UPI
+ORD00384,CUST0086,Mobile,Electronics,5,46394.04,2025-02-14,Aurangabad,UPI
+ORD00385,CUST0004,Laptop,Electronics,6,47655.93,2026-09-26,Aurangabad,Debit Card
+ORD00386,CUST0418,Laptop,Electronics,1,45950.26,2025-02-26,Aurangabad,Cash
+ORD00387,CUST0273,Laptop,Electronics,6,54388.14,2025-10-29,Nashik,Debit Card
+ORD00388,CUST0214,Monitor,Electronics,2,18244.66,2026-05-25,Pune,Credit Card
+ORD00389,CUST0445,Mouse,Accessories,7,630.29,2026-01-02,Aurangabad,Net Banking
+ORD00390,CUST0026,Mobile,Electronics,3,54316.74,2025-11-02,Pune,Debit Card
+ORD00391,CUST0460,Desk,Furniture,5,7686.44,2026-06-14,Nashik,Cash
+ORD00392,CUST0184,Mobile,Electronics,3,33111.4,2025-11-30,Nashik,UPI
+ORD00393,CUST0349,Headphones,Accessories,3,1628.84,2026-07-08,Mumbai,Cash
+ORD00394,CUST0075,Chair,Furniture,6,8220.13,2026-07-13,Nashik,Cash
+ORD00395,CUST0226,Desk,Furniture,5,15867.33,2025-03-04,Mumbai,Credit Card
+ORD00396,CUST0076,Monitor,Electronics,4,8086.76,2025-01-06,Mumbai,Debit Card
+ORD00397,CUST0089,Laptop,Electronics,7,46795.21,2025-08-03,Nagpur,Cash
+ORD00398,CUST0036,Mobile,Electronics,6,47803.76,2026-01-14,Aurangabad,UPI
+ORD00399,CUST0281,Headphones,Accessories,1,3178.35,2025-05-07,Aurangabad,Net Banking
+ORD00400,CUST0129,Headphones,Accessories,3,1057.67,2025-05-02,Mumbai,Credit Card
+ORD00401,CUST0306,Mouse,Accessories,5,2043.0,2026-03-19,Nagpur,Credit Card
+ORD00402,CUST0447,Monitor,Electronics,3,12687.14,2026-05-31,Nashik,Credit Card
+ORD00403,CUST0374,Headphones,Accessories,3,1984.03,2025-12-08,Aurangabad,Credit Card
+ORD00404,CUST0341,Mouse,Accessories,7,1217.21,2026-09-16,Pune,Credit Card
+ORD00405,CUST0460,Keyboard,Accessories,4,1000.4,2025-09-07,Mumbai,Net Banking
+ORD00406,CUST0264,Chair,Furniture,1,11348.89,2025-02-13,Nagpur,Cash
+ORD00407,CUST0050,Keyboard,Accessories,2,2842.9,2026-06-21,Pune,Cash
+ORD00408,CUST0451,Mobile,Electronics,7,13431.04,2026-04-10,Pune,Debit Card
+ORD00409,CUST0423,Mouse,Accessories,5,1966.17,2025-02-07,Aurangabad,Net Banking
+ORD00410,CUST0360,Laptop,Electronics,7,57898.53,2026-01-11,Aurangabad,Debit Card
+ORD00411,CUST0096,Mobile,Electronics,7,39376.09,2025-05-02,Nagpur,Credit Card
+ORD00412,CUST0219,Mobile,Electronics,5,59883.37,2026-04-29,Nashik,Cash
+ORD00413,CUST0004,Headphones,Accessories,2,2927.47,2025-08-05,Nashik,Net Banking
+ORD00414,CUST0286,Mobile,Electronics,1,30213.82,2025-02-01,Aurangabad,Credit Card
+ORD00415,CUST0379,Laptop,Electronics,5,71293.36,2026-02-02,Nagpur,Cash
+ORD00416,CUST0321,Desk,Furniture,2,12746.65,2026-05-21,Aurangabad,Credit Card
+ORD00417,CUST0013,Mouse,Accessories,5,522.63,2025-03-08,Mumbai,Net Banking
+ORD00418,CUST0264,Laptop,Electronics,7,72162.06,2026-07-13,Mumbai,Cash
+ORD00419,CUST0200,Headphones,Accessories,5,1497.82,2025-01-10,Nagpur,Net Banking
+ORD00420,CUST0414,Chair,Furniture,3,8117.94,2026-01-15,Mumbai,UPI
+ORD00421,CUST0364,Mouse,Accessories,4,2201.04,2025-01-23,Nagpur,UPI
+ORD00422,CUST0260,Desk,Furniture,2,4705.32,2025-08-24,Nagpur,Cash
+ORD00423,CUST0188,Monitor,Electronics,2,15587.82,2026-08-12,Aurangabad,UPI
+ORD00424,CUST0253,Chair,Furniture,7,3504.63,2025-05-31,Mumbai,UPI
+ORD00425,CUST0019,Keyboard,Accessories,6,1773.36,2026-06-20,Nagpur,Net Banking
+ORD00426,CUST0402,Mobile,Electronics,5,40432.99,2025-03-12,Aurangabad,Net Banking
+ORD00427,CUST0094,Monitor,Electronics,3,8171.71,2026-09-11,Aurangabad,Net Banking
+ORD00428,CUST0442,Monitor,Electronics,5,19701.82,2025-12-01,Nagpur,UPI
+ORD00429,CUST0374,Laptop,Electronics,6,64944.0,2025-05-07,Pune,Debit Card
+ORD00430,CUST0342,Desk,Furniture,6,15608.11,2026-09-01,Nagpur,UPI
+ORD00431,CUST0423,Laptop,Electronics,1,82614.06,2026-02-26,Aurangabad,Cash
+ORD00432,CUST0267,Desk,Furniture,6,10476.4,2026-02-16,Nagpur,Credit Card
+ORD00433,CUST0437,Monitor,Electronics,1,9225.32,2026-03-26,Mumbai,UPI
+ORD00434,CUST0419,Mobile,Electronics,3,21334.93,2025-04-04,Aurangabad,Credit Card
+ORD00435,CUST0498,Keyboard,Accessories,2,1156.98,2025-09-12,Nashik,Net Banking
+ORD00436,CUST0185,Laptop,Electronics,6,81488.21,2026-02-05,Nashik,Cash
+ORD00437,CUST0482,Chair,Furniture,7,11073.65,2026-08-30,Aurangabad,UPI
+ORD00438,CUST0316,Mouse,Accessories,4,1706.27,2026-02-01,Nashik,Debit Card
+ORD00439,CUST0264,Laptop,Electronics,1,83323.7,2026-08-05,Nashik,Cash
+ORD00440,CUST0391,Keyboard,Accessories,2,734.71,2025-08-30,Aurangabad,Credit Card
+ORD00441,CUST0159,Mouse,Accessories,4,1261.38,2025-11-29,Mumbai,Net Banking
+ORD00442,CUST0125,Headphones,Accessories,1,2188.75,2025-12-04,Pune,Net Banking
+ORD00443,CUST0223,Mobile,Electronics,2,25983.28,2026-08-24,Mumbai,Credit Card
+ORD00444,CUST0272,Keyboard,Accessories,2,2502.47,2025-11-16,Nagpur,Net Banking
+ORD00445,CUST0163,Chair,Furniture,2,9081.33,2026-09-28,Pune,UPI
+ORD00446,CUST0132,Desk,Furniture,2,4433.93,2025-10-24,Aurangabad,Debit Card
+ORD00447,CUST0308,Headphones,Accessories,5,3860.29,2025-06-08,Nashik,Debit Card
+ORD00448,CUST0302,Mouse,Accessories,3,390.76,2025-09-11,Nagpur,Cash
+ORD00449,CUST0230,Chair,Furniture,5,11957.78,2025-08-30,Pune,Debit Card
+ORD00450,CUST0279,Headphones,Accessories,5,4220.49,2026-04-26,Mumbai,Credit Card
+ORD00451,CUST0080,Mouse,Accessories,5,1832.79,2026-05-28,Aurangabad,Net Banking
+ORD00452,CUST0062,Mouse,Accessories,1,357.24,2026-08-16,Mumbai,Net Banking
+ORD00453,CUST0178,Keyboard,Accessories,1,1244.96,2025-08-14,Pune,Debit Card
+ORD00454,CUST0223,Laptop,Electronics,7,51639.72,2025-08-02,Mumbai,Credit Card
+ORD00455,CUST0044,Chair,Furniture,3,9792.78,2026-02-12,Aurangabad,Debit Card
+ORD00456,CUST0327,Chair,Furniture,7,5306.21,2025-03-21,Nagpur,Net Banking
+ORD00457,CUST0249,Mobile,Electronics,1,30342.79,2026-08-23,Aurangabad,Credit Card
+ORD00458,CUST0476,Desk,Furniture,4,13343.56,2025-09-21,Nashik,Credit Card
+ORD00459,CUST0353,Monitor,Electronics,6,7726.37,2025-03-07,Pune,Credit Card
+ORD00460,CUST0308,Laptop,Electronics,6,71642.09,2025-05-29,Pune,UPI
+ORD00461,CUST0152,Desk,Furniture,7,15469.63,2025-12-04,Nashik,UPI
+ORD00462,CUST0387,Mobile,Electronics,1,34712.99,2025-06-23,Mumbai,Cash
+ORD00463,CUST0189,Desk,Furniture,7,15522.95,2026-08-08,Aurangabad,UPI
+ORD00464,CUST0439,Keyboard,Accessories,7,1339.34,2026-09-07,Nashik,Net Banking
+ORD00465,CUST0451,Laptop,Electronics,4,61899.8,2026-04-03,Nashik,UPI
+ORD00466,CUST0172,Mouse,Accessories,1,830.89,2025-07-04,Aurangabad,Cash
+ORD00467,CUST0295,Mobile,Electronics,4,54388.08,2025-12-14,Nagpur,Debit Card
+ORD00468,CUST0261,Chair,Furniture,2,6911.82,2025-10-02,Nagpur,UPI
+ORD00469,CUST0125,Mobile,Electronics,6,19919.15,2026-04-02,Nagpur,Net Banking
+ORD00470,CUST0380,Mouse,Accessories,7,2198.44,2026-01-03,Mumbai,UPI
+ORD00471,CUST0415,Desk,Furniture,7,14211.75,2026-08-14,Nagpur,Cash
+ORD00472,CUST0333,Monitor,Electronics,2,29841.27,2026-06-26,Pune,Credit Card
+ORD00473,CUST0118,Keyboard,Accessories,6,2784.82,2025-02-13,Nashik,Net Banking
+ORD00474,CUST0464,Keyboard,Accessories,2,2283.3,2025-09-10,Nashik,Cash
+ORD00475,CUST0382,Desk,Furniture,2,15769.75,2026-03-18,Mumbai,Net Banking
+ORD00476,CUST0198,Monitor,Electronics,4,18307.04,2025-06-07,Nashik,Net Banking
+ORD00477,CUST0196,Monitor,Electronics,7,8612.63,2026-04-19,Nashik,UPI
+ORD00478,CUST0234,Laptop,Electronics,3,62891.03,2026-01-29,Mumbai,UPI
+ORD00479,CUST0249,Desk,Furniture,4,12147.99,2025-05-25,Nashik,Cash
+ORD00480,CUST0237,Laptop,Electronics,6,74825.92,2026-06-08,Pune,UPI
+ORD00481,CUST0328,Headphones,Accessories,6,4341.43,2025-06-24,Pune,Cash
+ORD00482,CUST0292,Monitor,Electronics,5,24000.96,2025-07-02,Mumbai,UPI
+ORD00483,CUST0372,Headphones,Accessories,5,1648.06,2025-11-08,Nashik,Cash
+ORD00484,CUST0475,Monitor,Electronics,3,27141.99,2025-09-02,Mumbai,Net Banking
+ORD00485,CUST0249,Keyboard,Accessories,7,1164.42,2026-05-28,Aurangabad,Credit Card
+ORD00486,CUST0017,Mobile,Electronics,7,53536.67,2025-09-09,Aurangabad,Debit Card
+ORD00487,CUST0337,Headphones,Accessories,4,2245.39,2026-04-13,Aurangabad,Credit Card
+ORD00488,CUST0355,Chair,Furniture,1,10978.6,2025-10-27,Mumbai,UPI
+ORD00489,CUST0177,Monitor,Electronics,2,21784.49,2026-05-28,Aurangabad,Cash
+ORD00490,CUST0124,Chair,Furniture,3,3825.24,2025-06-09,Pune,Net Banking
+ORD00491,CUST0481,Mouse,Accessories,2,1406.99,2025-12-03,Aurangabad,Credit Card
+ORD00492,CUST0007,Monitor,Electronics,3,18782.65,2025-12-23,Aurangabad,Net Banking
+ORD00493,CUST0126,Monitor,Electronics,3,16437.85,2025-10-02,Pune,UPI
+ORD00494,CUST0371,Chair,Furniture,6,3798.3,2026-05-18,Pune,UPI
+ORD00495,CUST0259,Headphones,Accessories,7,512.18,2026-03-29,Mumbai,Cash
+ORD00496,CUST0278,Keyboard,Accessories,1,1461.73,2025-08-02,Nashik,Credit Card
+ORD00497,CUST0400,Laptop,Electronics,2,66185.01,2025-06-14,Nagpur,Cash
+ORD00498,CUST0288,Headphones,Accessories,7,4299.84,2025-03-01,Nashik,Cash
+ORD00499,CUST0107,Mouse,Accessories,6,1093.24,2025-10-31,Nagpur,Cash
+ORD00500,CUST0104,Keyboard,Accessories,6,2091.67,2025-04-30,Aurangabad,Cash
+ORD00501,CUST0473,Laptop,Electronics,2,73960.49,2025-12-07,Aurangabad,Cash
+ORD00502,CUST0041,Desk,Furniture,4,15165.24,2026-07-19,Aurangabad,Net Banking
+ORD00503,CUST0255,Mouse,Accessories,5,1783.14,2025-12-29,Nashik,Credit Card
+ORD00504,CUST0327,Monitor,Electronics,6,9312.01,2026-08-12,Nashik,UPI
+ORD00505,CUST0014,Headphones,Accessories,1,4751.62,2025-11-20,Nashik,Cash
+ORD00506,CUST0338,Keyboard,Accessories,1,3474.8,2026-06-23,Mumbai,Cash
+ORD00507,CUST0150,Chair,Furniture,6,10930.52,2025-04-09,Pune,UPI
+ORD00508,CUST0378,Mobile,Electronics,5,42429.84,2025-08-16,Nashik,Credit Card
+ORD00509,CUST0051,Headphones,Accessories,2,1108.5,2025-11-01,Pune,Debit Card
+ORD00510,CUST0052,Mobile,Electronics,1,27570.54,2026-02-13,Mumbai,UPI
+ORD00511,CUST0381,Mouse,Accessories,5,1811.07,2026-04-02,Nashik,Credit Card
+ORD00512,CUST0468,Desk,Furniture,4,15702.08,2025-09-04,Nagpur,Cash
+ORD00513,CUST0230,Monitor,Electronics,6,29734.29,2026-06-02,Aurangabad,Cash
+ORD00514,CUST0290,Monitor,Electronics,4,15125.66,2026-02-06,Nashik,Debit Card
+ORD00515,CUST0377,Mouse,Accessories,6,2496.1,2025-01-07,Nashik,Debit Card
+ORD00516,CUST0031,Laptop,Electronics,4,49760.97,2026-01-17,Mumbai,UPI
+ORD00517,CUST0320,Mouse,Accessories,3,1908.27,2026-05-26,Pune,Net Banking
+ORD00518,CUST0083,Laptop,Electronics,1,79929.6,2025-01-29,Mumbai,Debit Card
+ORD00519,CUST0210,Keyboard,Accessories,1,779.22,2025-11-01,Nashik,Credit Card
+ORD00520,CUST0142,Chair,Furniture,6,6628.74,2026-01-17,Pune,Net Banking
+ORD00521,CUST0377,Headphones,Accessories,3,3556.15,2026-01-26,Pune,Net Banking
+ORD00522,CUST0478,Mobile,Electronics,7,46953.73,2026-09-20,Pune,Credit Card
+ORD00523,CUST0123,Mobile,Electronics,2,50625.82,2025-12-01,Nagpur,Cash
+ORD00524,CUST0111,Monitor,Electronics,7,17644.38,2025-10-16,Mumbai,Net Banking
+ORD00525,CUST0380,Headphones,Accessories,5,3394.25,2026-09-03,Nagpur,Credit Card
+ORD00526,CUST0136,Headphones,Accessories,4,705.48,2025-08-26,Pune,Debit Card
+ORD00527,CUST0191,Mouse,Accessories,4,1264.12,2026-05-01,Mumbai,Debit Card
+ORD00528,CUST0105,Mobile,Electronics,3,21627.65,2026-01-12,Nashik,Cash
+ORD00529,CUST0038,Mouse,Accessories,6,1128.23,2026-02-03,Mumbai,UPI
+ORD00530,CUST0216,Mouse,Accessories,3,1005.84,2026-06-06,Nashik,Debit Card
+ORD00531,CUST0137,Chair,Furniture,7,8778.25,2026-09-05,Nashik,Cash
+ORD00532,CUST0374,Mobile,Electronics,1,30721.36,2025-10-21,Nagpur,Credit Card
+ORD00533,CUST0108,Mobile,Electronics,3,15212.51,2025-09-23,Nashik,Net Banking
+ORD00534,CUST0062,Headphones,Accessories,6,3006.2,2025-09-20,Mumbai,Net Banking
+ORD00535,CUST0113,Chair,Furniture,1,8403.85,2026-07-24,Nashik,Cash
+ORD00536,CUST0011,Mobile,Electronics,4,15924.26,2025-06-09,Aurangabad,UPI
+ORD00537,CUST0060,Keyboard,Accessories,2,1823.66,2025-07-31,Nashik,Credit Card
+ORD00538,CUST0001,Laptop,Electronics,1,48742.66,2025-04-14,Mumbai,Credit Card
+ORD00539,CUST0155,Chair,Furniture,3,7709.78,2025-07-31,Mumbai,Credit Card
+ORD00540,CUST0013,Laptop,Electronics,4,49332.32,2026-08-26,Nagpur,Cash
+ORD00541,CUST0097,Desk,Furniture,2,17737.87,2025-12-31,Nagpur,Debit Card
+ORD00542,CUST0306,Laptop,Electronics,4,48537.55,2026-09-24,Mumbai,Net Banking
+ORD00543,CUST0202,Mobile,Electronics,2,41153.58,2025-12-27,Nashik,Cash
+ORD00544,CUST0192,Mobile,Electronics,4,17461.39,2026-08-19,Nashik,Net Banking
+ORD00545,CUST0242,Monitor,Electronics,3,21921.82,2025-07-11,Aurangabad,Credit Card
+ORD00546,CUST0029,Laptop,Electronics,3,67712.46,2026-08-14,Nagpur,Debit Card
+ORD00547,CUST0437,Keyboard,Accessories,2,2193.48,2025-04-08,Nagpur,Cash
+ORD00548,CUST0229,Chair,Furniture,3,4819.13,2025-04-10,Mumbai,Net Banking
+ORD00549,CUST0439,Chair,Furniture,1,9234.19,2026-05-14,Aurangabad,Credit Card
+ORD00550,CUST0004,Desk,Furniture,7,13438.02,2025-04-14,Nagpur,Cash
+ORD00551,CUST0085,Monitor,Electronics,5,22732.0,2025-09-21,Nashik,Credit Card
+ORD00552,CUST0183,Keyboard,Accessories,3,2364.02,2026-03-23,Nashik,UPI
+ORD00553,CUST0457,Monitor,Electronics,4,27283.87,2026-08-15,Nagpur,Debit Card
+ORD00554,CUST0236,Headphones,Accessories,6,886.49,2025-07-25,Aurangabad,UPI
+ORD00555,CUST0329,Mouse,Accessories,1,2470.58,2026-06-18,Mumbai,Cash
+ORD00556,CUST0408,Chair,Furniture,7,5194.21,2025-04-18,Nagpur,Credit Card
+ORD00557,CUST0063,Desk,Furniture,3,15176.91,2025-01-14,Aurangabad,Debit Card
+ORD00558,CUST0438,Mouse,Accessories,7,2008.72,2025-04-09,Pune,Cash
+ORD00559,CUST0235,Monitor,Electronics,7,18911.21,2025-05-06,Mumbai,Debit Card
+ORD00560,CUST0079,Monitor,Electronics,4,12702.78,2025-01-08,Nagpur,Net Banking
+ORD00561,CUST0074,Chair,Furniture,6,11713.04,2026-08-07,Pune,Debit Card
+ORD00562,CUST0297,Laptop,Electronics,1,66717.67,2025-06-14,Mumbai,UPI
+ORD00563,CUST0419,Keyboard,Accessories,2,2306.77,2026-09-28,Pune,UPI
+ORD00564,CUST0235,Mobile,Electronics,2,16409.1,2026-02-21,Mumbai,Net Banking
+ORD00565,CUST0468,Mouse,Accessories,4,2102.96,2025-05-05,Nagpur,Debit Card
+ORD00566,CUST0356,Mobile,Electronics,2,53754.99,2026-04-04,Pune,Debit Card
+ORD00567,CUST0415,Mobile,Electronics,2,14975.48,2026-04-05,Nagpur,Cash
+ORD00568,CUST0034,Mobile,Electronics,6,13035.36,2025-06-04,Aurangabad,Credit Card
+ORD00569,CUST0466,Desk,Furniture,2,12545.7,2026-01-22,Nagpur,Net Banking
+ORD00570,CUST0411,Chair,Furniture,1,7715.07,2025-07-18,Aurangabad,Credit Card
+ORD00571,CUST0025,Mouse,Accessories,4,1741.25,2025-03-26,Mumbai,Net Banking
+ORD00572,CUST0490,Keyboard,Accessories,6,3021.82,2025-03-04,Nagpur,Credit Card
+ORD00573,CUST0234,Headphones,Accessories,2,3855.54,2025-02-14,Pune,UPI
+ORD00574,CUST0388,Laptop,Electronics,5,49430.01,2026-01-13,Mumbai,Cash
+ORD00575,CUST0380,Laptop,Electronics,6,56717.44,2025-07-23,Aurangabad,Credit Card
+ORD00576,CUST0382,Headphones,Accessories,4,1753.73,2026-03-23,Aurangabad,Debit Card
+ORD00577,CUST0385,Mouse,Accessories,7,501.43,2026-01-08,Mumbai,Credit Card
+ORD00578,CUST0118,Chair,Furniture,3,9552.16,2025-09-09,Nashik,Credit Card
+ORD00579,CUST0057,Mouse,Accessories,4,991.14,2025-09-23,Pune,UPI
+ORD00580,CUST0134,Laptop,Electronics,6,69096.68,2026-07-05,Nagpur,UPI
+ORD00581,CUST0235,Laptop,Electronics,6,47578.3,2025-08-27,Mumbai,UPI
+ORD00582,CUST0116,Monitor,Electronics,2,23240.27,2026-09-23,Nagpur,Debit Card
+ORD00583,CUST0456,Laptop,Electronics,1,52372.4,2026-01-05,Nagpur,Net Banking
+ORD00584,CUST0190,Laptop,Electronics,2,75588.97,2026-08-15,Nashik,Credit Card
+ORD00585,CUST0195,Keyboard,Accessories,6,3431.13,2025-04-23,Nashik,UPI
+ORD00586,CUST0322,Mouse,Accessories,5,847.08,2026-08-11,Mumbai,Net Banking
+ORD00587,CUST0244,Desk,Furniture,1,13078.27,2025-01-17,Nagpur,Debit Card
+ORD00588,CUST0308,Laptop,Electronics,7,69693.88,2025-11-14,Pune,Cash
+ORD00589,CUST0422,Monitor,Electronics,2,13207.68,2025-05-28,Nashik,Net Banking
+ORD00590,CUST0221,Monitor,Electronics,1,27304.61,2025-06-06,Mumbai,UPI
+ORD00591,CUST0036,Monitor,Electronics,4,16423.12,2026-02-21,Pune,Cash
+ORD00592,CUST0366,Mouse,Accessories,1,335.77,2025-10-15,Nashik,Net Banking
+ORD00593,CUST0035,Mobile,Electronics,6,46177.97,2025-03-03,Aurangabad,Cash
+ORD00594,CUST0454,Mouse,Accessories,5,1644.11,2025-08-04,Pune,Debit Card
+ORD00595,CUST0387,Headphones,Accessories,2,1498.79,2025-05-24,Pune,UPI
+ORD00596,CUST0330,Monitor,Electronics,3,24501.92,2026-05-15,Nashik,UPI
+ORD00597,CUST0465,Chair,Furniture,2,6809.33,2026-04-23,Nashik,Debit Card
+ORD00598,CUST0460,Monitor,Electronics,3,28069.34,2026-07-14,Pune,Net Banking
+ORD00599,CUST0196,Desk,Furniture,7,10517.0,2026-08-01,Pune,UPI
+ORD00600,CUST0042,Desk,Furniture,3,7607.62,2025-09-07,Pune,Cash
+ORD00601,CUST0470,Chair,Furniture,7,4356.49,2025-02-04,Aurangabad,Debit Card
+ORD00602,CUST0381,Monitor,Electronics,3,22548.44,2026-02-15,Nashik,UPI
+ORD00603,CUST0356,Desk,Furniture,5,6613.69,2025-01-16,Aurangabad,UPI
+ORD00604,CUST0151,Mobile,Electronics,5,45558.14,2025-06-13,Nashik,Debit Card
+ORD00605,CUST0003,Monitor,Electronics,4,21546.26,2025-04-07,Pune,Debit Card
+ORD00606,CUST0337,Chair,Furniture,6,5091.94,2025-06-23,Nagpur,Cash
+ORD00607,CUST0460,Headphones,Accessories,3,1990.63,2026-05-22,Nashik,Cash
+ORD00608,CUST0096,Chair,Furniture,5,7646.52,2025-05-04,Mumbai,Cash
+ORD00609,CUST0313,Mouse,Accessories,5,2376.68,2025-03-21,Nashik,UPI
+ORD00610,CUST0451,Monitor,Electronics,4,7988.03,2025-03-04,Mumbai,Debit Card
+ORD00611,CUST0254,Monitor,Electronics,6,26390.34,2025-12-27,Pune,Cash
+ORD00612,CUST0389,Keyboard,Accessories,1,1549.35,2025-08-29,Nashik,Cash
+ORD00613,CUST0234,Monitor,Electronics,7,8464.26,2025-06-23,Aurangabad,Credit Card
+ORD00614,CUST0320,Keyboard,Accessories,1,2692.81,2026-04-16,Pune,Net Banking
+ORD00615,CUST0149,Desk,Furniture,2,4011.54,2025-04-16,Nashik,UPI
+ORD00616,CUST0177,Desk,Furniture,6,6605.94,2025-03-21,Nashik,UPI
+ORD00617,CUST0024,Mobile,Electronics,1,12845.66,2026-05-16,Aurangabad,Credit Card
+ORD00618,CUST0157,Headphones,Accessories,6,4839.65,2026-09-21,Aurangabad,Cash
+ORD00619,CUST0028,Laptop,Electronics,6,69032.2,2025-02-11,Nagpur,UPI
+ORD00620,CUST0049,Mobile,Electronics,1,13831.93,2025-05-01,Aurangabad,Debit Card
+ORD00621,CUST0149,Keyboard,Accessories,7,2581.56,2025-04-22,Nagpur,Credit Card
+ORD00622,CUST0493,Keyboard,Accessories,4,812.51,2026-03-10,Pune,Net Banking
+ORD00623,CUST0370,Mobile,Electronics,3,10218.18,2025-01-24,Nashik,Debit Card
+ORD00624,CUST0469,Keyboard,Accessories,6,2076.24,2025-06-14,Aurangabad,Cash
+ORD00625,CUST0014,Chair,Furniture,1,3265.18,2026-08-25,Nagpur,Cash
+ORD00626,CUST0433,Mobile,Electronics,2,24415.93,2025-04-02,Mumbai,Cash
+ORD00627,CUST0304,Headphones,Accessories,1,2990.44,2025-11-08,Nagpur,UPI
+ORD00628,CUST0324,Headphones,Accessories,6,2997.55,2025-09-06,Nashik,Cash
+ORD00629,CUST0283,Chair,Furniture,2,11352.05,2025-12-10,Nagpur,UPI
+ORD00630,CUST0462,Headphones,Accessories,6,3422.27,2026-08-10,Nashik,Net Banking
+ORD00631,CUST0425,Desk,Furniture,3,4050.63,2025-05-30,Pune,UPI
+ORD00632,CUST0055,Headphones,Accessories,7,2082.66,2025-03-03,Pune,Debit Card
+ORD00633,CUST0486,Keyboard,Accessories,6,2352.6,2026-03-08,Pune,Net Banking
+ORD00634,CUST0374,Keyboard,Accessories,2,736.38,2025-08-16,Aurangabad,UPI
+ORD00635,CUST0038,Mobile,Electronics,3,23712.28,2025-12-12,Aurangabad,Cash
+ORD00636,CUST0380,Desk,Furniture,3,5946.07,2026-03-22,Nagpur,Net Banking
+ORD00637,CUST0491,Mobile,Electronics,5,19741.88,2025-07-08,Nagpur,UPI
+ORD00638,CUST0242,Headphones,Accessories,2,1004.55,2025-10-09,Pune,Credit Card
+ORD00639,CUST0184,Monitor,Electronics,1,10777.83,2025-01-10,Pune,Credit Card
+ORD00640,CUST0478,Mouse,Accessories,2,1081.45,2025-07-02,Nagpur,UPI
+ORD00641,CUST0329,Desk,Furniture,7,11881.52,2026-04-02,Aurangabad,Debit Card
+ORD00642,CUST0150,Mouse,Accessories,1,1523.68,2025-03-15,Mumbai,UPI
+ORD00643,CUST0141,Monitor,Electronics,6,27226.74,2025-07-13,Nashik,Cash
+ORD00644,CUST0486,Keyboard,Accessories,4,1458.58,2025-12-20,Aurangabad,Credit Card
+ORD00645,CUST0338,Monitor,Electronics,1,25492.03,2025-02-26,Pune,Net Banking
+ORD00646,CUST0155,Headphones,Accessories,2,693.39,2025-12-28,Pune,Cash
+ORD00647,CUST0080,Keyboard,Accessories,5,900.98,2025-01-10,Nashik,Net Banking
+ORD00648,CUST0170,Chair,Furniture,1,4293.4,2025-05-26,Aurangabad,Debit Card
+ORD00649,CUST0173,Mouse,Accessories,7,608.4,2026-08-24,Aurangabad,UPI
+ORD00650,CUST0298,Monitor,Electronics,2,23328.31,2026-02-15,Nashik,Debit Card
+ORD00651,CUST0278,Keyboard,Accessories,6,2053.71,2025-09-24,Nashik,Cash
+ORD00652,CUST0162,Desk,Furniture,7,13304.96,2025-03-09,Nashik,Cash
+ORD00653,CUST0018,Mobile,Electronics,2,14711.49,2025-04-13,Pune,Net Banking
+ORD00654,CUST0320,Monitor,Electronics,1,16684.26,2026-02-07,Pune,Cash
+ORD00655,CUST0067,Chair,Furniture,4,5851.08,2026-02-01,Nagpur,Debit Card
+ORD00656,CUST0290,Chair,Furniture,4,7126.33,2025-11-11,Pune,Net Banking
+ORD00657,CUST0186,Monitor,Electronics,6,18430.53,2026-07-06,Nashik,Cash
+ORD00658,CUST0014,Desk,Furniture,1,8468.44,2026-08-27,Nashik,UPI
+ORD00659,CUST0436,Laptop,Electronics,7,73747.59,2025-08-03,Pune,Net Banking
+ORD00660,CUST0031,Headphones,Accessories,2,3198.29,2025-01-17,Mumbai,Cash
+ORD00661,CUST0059,Mobile,Electronics,7,56845.33,2025-12-06,Nashik,Debit Card
+ORD00662,CUST0309,Desk,Furniture,4,4895.62,2025-07-06,Pune,Debit Card
+ORD00663,CUST0435,Laptop,Electronics,1,48422.31,2026-05-22,Mumbai,UPI
+ORD00664,CUST0007,Mobile,Electronics,7,45384.05,2025-10-05,Pune,Net Banking
+ORD00665,CUST0276,Chair,Furniture,5,10545.3,2026-08-20,Nashik,Cash
+ORD00666,CUST0425,Desk,Furniture,7,7122.51,2025-11-21,Pune,Net Banking
+ORD00667,CUST0242,Chair,Furniture,2,2748.91,2025-02-21,Mumbai,Credit Card
+ORD00668,CUST0184,Monitor,Electronics,2,19067.35,2025-08-13,Nashik,Net Banking
+ORD00669,CUST0404,Mouse,Accessories,3,1445.7,2025-05-01,Mumbai,Debit Card
+ORD00670,CUST0411,Mobile,Electronics,3,15175.51,2025-04-11,Nagpur,Credit Card
+ORD00671,CUST0226,Mouse,Accessories,5,2050.16,2025-03-29,Nashik,Net Banking
+ORD00672,CUST0387,Chair,Furniture,3,2812.24,2025-09-09,Nashik,Cash
+ORD00673,CUST0448,Desk,Furniture,1,8605.21,2025-05-09,Nashik,UPI
+ORD00674,CUST0179,Laptop,Electronics,4,64224.37,2025-12-25,Nashik,Debit Card
+ORD00675,CUST0088,Chair,Furniture,5,5521.61,2025-04-25,Mumbai,UPI
+ORD00676,CUST0293,Desk,Furniture,7,8405.8,2026-01-17,Nagpur,UPI
+ORD00677,CUST0294,Chair,Furniture,5,8650.4,2025-09-12,Pune,UPI
+ORD00678,CUST0221,Laptop,Electronics,1,46452.23,2026-07-26,Aurangabad,Net Banking
+ORD00679,CUST0007,Chair,Furniture,2,7318.86,2026-04-10,Nashik,Debit Card
+ORD00680,CUST0006,Mouse,Accessories,5,1300.84,2026-08-09,Mumbai,Net Banking
+ORD00681,CUST0017,Desk,Furniture,3,16127.86,2025-11-05,Aurangabad,Debit Card
+ORD00682,CUST0279,Mobile,Electronics,4,44262.37,2025-05-10,Aurangabad,Credit Card
+ORD00683,CUST0470,Mouse,Accessories,7,1266.4,2025-04-02,Mumbai,Net Banking
+ORD00684,CUST0070,Mouse,Accessories,3,2443.04,2026-03-24,Nagpur,Cash
+ORD00685,CUST0124,Mobile,Electronics,6,56346.52,2026-06-29,Pune,Debit Card
+ORD00686,CUST0056,Monitor,Electronics,1,21903.16,2026-03-19,Aurangabad,Cash
+ORD00687,CUST0264,Keyboard,Accessories,6,2165.59,2025-11-15,Aurangabad,Cash
+ORD00688,CUST0439,Chair,Furniture,6,7401.04,2026-06-05,Mumbai,UPI
+ORD00689,CUST0438,Keyboard,Accessories,4,982.27,2026-05-20,Nagpur,Net Banking
+ORD00690,CUST0067,Monitor,Electronics,4,8250.79,2025-11-24,Nashik,UPI
+ORD00691,CUST0309,Mouse,Accessories,2,1664.07,2025-02-10,Nagpur,Debit Card
+ORD00692,CUST0029,Monitor,Electronics,1,26797.66,2026-06-29,Nashik,UPI
+ORD00693,CUST0137,Mouse,Accessories,5,1185.75,2025-08-10,Pune,UPI
+ORD00694,CUST0265,Mouse,Accessories,5,2232.64,2025-02-25,Nagpur,Net Banking
+ORD00695,CUST0214,Laptop,Electronics,6,67501.12,2025-04-25,Nashik,Net Banking
+ORD00696,CUST0493,Headphones,Accessories,4,841.77,2025-06-08,Pune,Credit Card
+ORD00697,CUST0496,Desk,Furniture,3,8512.74,2025-10-09,Pune,Credit Card
+ORD00698,CUST0299,Chair,Furniture,3,4284.66,2025-06-18,Pune,Cash
+ORD00699,CUST0441,Laptop,Electronics,3,80158.75,2025-04-06,Mumbai,Cash
+ORD00700,CUST0340,Laptop,Electronics,5,58124.03,2026-04-30,Aurangabad,Net Banking
+ORD00701,CUST0019,Chair,Furniture,5,7812.8,2026-02-14,Pune,Cash
+ORD00702,CUST0018,Chair,Furniture,2,9931.7,2026-09-27,Mumbai,Net Banking
+ORD00703,CUST0100,Mobile,Electronics,7,11022.15,2025-02-20,Nagpur,UPI
+ORD00704,CUST0226,Mobile,Electronics,4,10335.79,2026-05-21,Mumbai,UPI
+ORD00705,CUST0366,Mobile,Electronics,6,49651.04,2025-02-15,Nagpur,UPI
+ORD00706,CUST0151,Chair,Furniture,4,11684.26,2025-07-18,Aurangabad,Credit Card
+ORD00707,CUST0252,Laptop,Electronics,4,67093.31,2025-10-27,Nashik,UPI
+ORD00708,CUST0277,Chair,Furniture,5,10353.79,2025-10-04,Nashik,Net Banking
+ORD00709,CUST0087,Keyboard,Accessories,7,2280.03,2025-07-01,Nashik,UPI
+ORD00710,CUST0353,Keyboard,Accessories,1,2276.35,2026-06-21,Nashik,Debit Card
+ORD00711,CUST0100,Desk,Furniture,6,13469.51,2025-07-15,Nagpur,Debit Card
+ORD00712,CUST0105,Chair,Furniture,5,8088.55,2025-11-15,Aurangabad,Cash
+ORD00713,CUST0479,Desk,Furniture,6,12540.34,2025-08-25,Pune,Credit Card
+ORD00714,CUST0409,Monitor,Electronics,2,24440.89,2026-04-04,Mumbai,UPI
+ORD00715,CUST0209,Mouse,Accessories,6,1210.86,2026-09-13,Nashik,UPI
+ORD00716,CUST0001,Monitor,Electronics,5,23518.04,2026-02-17,Pune,Credit Card
+ORD00717,CUST0372,Chair,Furniture,4,10194.4,2026-01-27,Nagpur,Credit Card
+ORD00718,CUST0140,Keyboard,Accessories,4,2680.35,2026-09-06,Pune,Net Banking
+ORD00719,CUST0123,Mobile,Electronics,7,55945.49,2026-07-25,Nagpur,Net Banking
+ORD00720,CUST0305,Chair,Furniture,6,7661.84,2025-04-21,Aurangabad,Debit Card
+ORD00721,CUST0264,Mobile,Electronics,4,53411.96,2026-06-23,Pune,Credit Card
+ORD00722,CUST0191,Mouse,Accessories,6,1251.12,2025-11-20,Nagpur,Cash
+ORD00723,CUST0467,Monitor,Electronics,2,26265.2,2026-09-12,Nashik,Credit Card
+ORD00724,CUST0025,Laptop,Electronics,7,63939.02,2025-01-11,Pune,Cash
+ORD00725,CUST0314,Monitor,Electronics,5,25292.44,2026-01-24,Mumbai,Debit Card
+ORD00726,CUST0297,Laptop,Electronics,6,57143.31,2025-04-09,Mumbai,Net Banking
+ORD00727,CUST0367,Desk,Furniture,4,16402.44,2025-10-13,Mumbai,Cash
+ORD00728,CUST0166,Laptop,Electronics,5,64203.2,2025-10-29,Aurangabad,Net Banking
+ORD00729,CUST0081,Keyboard,Accessories,1,3085.5,2025-10-22,Aurangabad,Debit Card
+ORD00730,CUST0277,Desk,Furniture,2,11269.17,2025-08-09,Mumbai,UPI
+ORD00731,CUST0020,Desk,Furniture,6,10975.91,2025-12-10,Aurangabad,Credit Card
+ORD00732,CUST0312,Keyboard,Accessories,3,2690.99,2025-11-26,Nagpur,Credit Card
+ORD00733,CUST0038,Mouse,Accessories,7,705.78,2025-07-07,Aurangabad,UPI
+ORD00734,CUST0407,Monitor,Electronics,6,18106.88,2026-07-05,Nashik,Net Banking
+ORD00735,CUST0113,Mobile,Electronics,3,48097.41,2026-10-02,Pune,UPI
+ORD00736,CUST0154,Desk,Furniture,7,8512.48,2025-10-13,Nashik,UPI
+ORD00737,CUST0071,Desk,Furniture,6,7593.46,2026-04-12,Nagpur,Cash
+ORD00738,CUST0037,Headphones,Accessories,1,4064.1,2026-05-06,Nagpur,Credit Card
+ORD00739,CUST0295,Desk,Furniture,6,16811.94,2026-07-30,Aurangabad,Net Banking
+ORD00740,CUST0196,Mouse,Accessories,1,2014.59,2025-11-06,Mumbai,UPI
+ORD00741,CUST0223,Monitor,Electronics,6,14545.64,2025-05-28,Aurangabad,Credit Card
+ORD00742,CUST0044,Monitor,Electronics,2,29946.54,2025-01-29,Nashik,Net Banking
+ORD00743,CUST0372,Desk,Furniture,7,17317.92,2025-06-02,Nashik,Debit Card
+ORD00744,CUST0144,Headphones,Accessories,2,2755.44,2025-03-25,Aurangabad,UPI
+ORD00745,CUST0221,Monitor,Electronics,7,7092.07,2025-11-17,Pune,UPI
+ORD00746,CUST0124,Headphones,Accessories,5,1516.0,2025-05-08,Mumbai,Debit Card
+ORD00747,CUST0200,Chair,Furniture,3,8342.73,2025-01-10,Aurangabad,Net Banking
+ORD00748,CUST0302,Headphones,Accessories,5,2144.76,2026-03-21,Mumbai,Cash
+ORD00749,CUST0421,Headphones,Accessories,3,4839.27,2025-11-21,Nagpur,UPI
+ORD00750,CUST0139,Mobile,Electronics,6,51775.65,2025-10-16,Nashik,Debit Card
+ORD00751,CUST0171,Mouse,Accessories,4,2247.36,2025-05-13,Nagpur,Net Banking
+ORD00752,CUST0322,Mobile,Electronics,2,15319.43,2025-05-02,Nagpur,Net Banking
+ORD00753,CUST0259,Laptop,Electronics,5,61627.34,2025-10-30,Nashik,UPI
+ORD00754,CUST0031,Mouse,Accessories,4,776.62,2026-06-11,Mumbai,Net Banking
+ORD00755,CUST0253,Chair,Furniture,4,5127.43,2026-04-02,Pune,Cash
+ORD00756,CUST0408,Keyboard,Accessories,5,845.05,2025-04-23,Nagpur,Debit Card
+ORD00757,CUST0140,Desk,Furniture,3,9450.68,2025-06-24,Mumbai,Credit Card
+ORD00758,CUST0430,Keyboard,Accessories,6,1288.54,2025-07-10,Aurangabad,UPI
+ORD00759,CUST0271,Mobile,Electronics,2,25882.76,2026-07-13,Pune,Credit Card
+ORD00760,CUST0080,Desk,Furniture,7,16312.54,2025-09-24,Nashik,Cash
+ORD00761,CUST0111,Mobile,Electronics,2,55417.28,2025-11-02,Aurangabad,UPI
+ORD00762,CUST0340,Chair,Furniture,3,6488.2,2025-06-03,Mumbai,UPI
+ORD00763,CUST0168,Mouse,Accessories,1,1136.0,2025-03-10,Nashik,Net Banking
+ORD00764,CUST0180,Mouse,Accessories,6,951.76,2026-01-26,Pune,UPI
+ORD00765,CUST0463,Headphones,Accessories,6,4452.42,2025-08-27,Mumbai,Net Banking
+ORD00766,CUST0286,Monitor,Electronics,3,8226.7,2025-06-28,Pune,Debit Card
+ORD00767,CUST0001,Chair,Furniture,2,6544.27,2026-04-11,Nashik,Cash
+ORD00768,CUST0093,Keyboard,Accessories,6,1674.44,2025-03-02,Mumbai,Net Banking
+ORD00769,CUST0303,Mobile,Electronics,5,29070.51,2026-03-15,Pune,UPI
+ORD00770,CUST0301,Keyboard,Accessories,5,2219.12,2025-03-01,Mumbai,Debit Card
+ORD00771,CUST0496,Desk,Furniture,3,8191.76,2026-01-15,Pune,Credit Card
+ORD00772,CUST0013,Mouse,Accessories,1,2243.36,2025-10-03,Pune,UPI
+ORD00773,CUST0211,Laptop,Electronics,5,72372.23,2025-12-11,Pune,Cash
+ORD00774,CUST0077,Desk,Furniture,5,13381.3,2025-08-01,Aurangabad,Credit Card
+ORD00775,CUST0441,Monitor,Electronics,6,26954.75,2025-04-28,Nagpur,Net Banking
+ORD00776,CUST0497,Mouse,Accessories,5,2174.79,2026-04-28,Aurangabad,Net Banking
+ORD00777,CUST0191,Keyboard,Accessories,6,2945.05,2026-06-03,Aurangabad,Credit Card
+ORD00778,CUST0238,Laptop,Electronics,2,65597.59,2026-02-13,Nagpur,Net Banking
+ORD00779,CUST0075,Headphones,Accessories,4,4188.77,2026-05-14,Nagpur,Net Banking
+ORD00780,CUST0481,Monitor,Electronics,5,23321.25,2025-06-09,Pune,Debit Card
+ORD00781,CUST0273,Mouse,Accessories,7,2295.19,2025-10-14,Nashik,Debit Card
+ORD00782,CUST0290,Desk,Furniture,7,17649.48,2025-04-18,Mumbai,UPI
+ORD00783,CUST0238,Laptop,Electronics,6,76831.8,2026-05-24,Nashik,Debit Card
+ORD00784,CUST0106,Laptop,Electronics,4,79259.84,2025-05-01,Aurangabad,Credit Card
+ORD00785,CUST0008,Keyboard,Accessories,1,2707.65,2025-05-11,Mumbai,Net Banking
+ORD00786,CUST0439,Chair,Furniture,6,4402.57,2025-07-18,Aurangabad,Cash
+ORD00787,CUST0373,Laptop,Electronics,4,63029.5,2025-04-12,Nagpur,Debit Card
+ORD00788,CUST0233,Desk,Furniture,3,7663.17,2025-08-09,Mumbai,UPI
+ORD00789,CUST0007,Chair,Furniture,7,4068.25,2025-04-07,Aurangabad,Credit Card
+ORD00790,CUST0164,Laptop,Electronics,3,54947.62,2025-02-26,Aurangabad,Cash
+ORD00791,CUST0213,Laptop,Electronics,6,65502.12,2025-05-23,Mumbai,UPI
+ORD00792,CUST0332,Keyboard,Accessories,3,3331.64,2026-02-08,Mumbai,Net Banking
+ORD00793,CUST0201,Desk,Furniture,5,15449.42,2025-10-28,Nagpur,UPI
+ORD00794,CUST0246,Monitor,Electronics,4,8799.96,2026-03-27,Aurangabad,Debit Card
+ORD00795,CUST0053,Keyboard,Accessories,7,937.93,2025-11-11,Aurangabad,UPI
+ORD00796,CUST0467,Headphones,Accessories,3,2861.65,2025-05-25,Nagpur,Net Banking
+ORD00797,CUST0098,Mouse,Accessories,7,581.34,2026-08-16,Mumbai,Debit Card
+ORD00798,CUST0350,Keyboard,Accessories,1,1609.36,2025-05-22,Pune,Cash
+ORD00799,CUST0414,Headphones,Accessories,2,3030.48,2025-03-18,Nagpur,Credit Card
+ORD00800,CUST0325,Keyboard,Accessories,4,1862.79,2026-05-14,Pune,UPI
+ORD00801,CUST0066,Laptop,Electronics,1,53265.19,2025-02-19,Mumbai,Credit Card
+ORD00802,CUST0090,Headphones,Accessories,2,1208.51,2025-01-13,Nashik,Debit Card
+ORD00803,CUST0395,Chair,Furniture,5,11388.99,2025-06-13,Nagpur,Net Banking
+ORD00804,CUST0284,Mouse,Accessories,6,1540.96,2025-03-30,Mumbai,Cash
+ORD00805,CUST0360,Desk,Furniture,4,9463.62,2026-09-27,Nashik,Cash
+ORD00806,CUST0140,Monitor,Electronics,2,26341.72,2026-03-15,Nagpur,Debit Card
+ORD00807,CUST0209,Chair,Furniture,5,7614.28,2025-12-23,Pune,Credit Card
+ORD00808,CUST0362,Laptop,Electronics,3,55829.64,2025-12-15,Pune,UPI
+ORD00809,CUST0402,Keyboard,Accessories,7,2448.21,2026-01-28,Nashik,Credit Card
+ORD00810,CUST0311,Mouse,Accessories,6,1334.4,2025-09-22,Mumbai,UPI
+ORD00811,CUST0040,Laptop,Electronics,4,72423.69,2026-09-23,Pune,Debit Card
+ORD00812,CUST0398,Mouse,Accessories,4,1801.63,2025-07-01,Aurangabad,Debit Card
+ORD00813,CUST0258,Desk,Furniture,5,12513.8,2025-01-27,Aurangabad,Net Banking
+ORD00814,CUST0255,Headphones,Accessories,3,3674.52,2026-04-14,Nashik,UPI
+ORD00815,CUST0037,Monitor,Electronics,2,16752.39,2025-11-21,Mumbai,Net Banking
+ORD00816,CUST0184,Monitor,Electronics,6,20888.88,2025-09-08,Mumbai,UPI
+ORD00817,CUST0190,Laptop,Electronics,6,62501.45,2026-03-07,Nagpur,Credit Card
+ORD00818,CUST0041,Laptop,Electronics,1,46128.78,2025-10-28,Aurangabad,Debit Card
+ORD00819,CUST0005,Desk,Furniture,3,17289.54,2025-12-22,Mumbai,UPI
+ORD00820,CUST0282,Mouse,Accessories,1,1664.25,2025-06-14,Nagpur,Credit Card
+ORD00821,CUST0071,Laptop,Electronics,3,53147.57,2025-04-15,Pune,Net Banking
+ORD00822,CUST0060,Desk,Furniture,5,9772.35,2026-10-02,Mumbai,Cash
+ORD00823,CUST0078,Mobile,Electronics,7,10999.0,2026-06-07,Nashik,UPI
+ORD00824,CUST0359,Desk,Furniture,4,13980.41,2026-08-09,Aurangabad,Credit Card
+ORD00825,CUST0143,Chair,Furniture,7,2873.53,2026-01-06,Aurangabad,Cash
+ORD00826,CUST0425,Laptop,Electronics,6,55190.9,2026-08-18,Nashik,Cash
+ORD00827,CUST0422,Desk,Furniture,5,11222.03,2026-04-01,Nashik,Net Banking
+ORD00828,CUST0463,Mouse,Accessories,7,984.34,2026-02-01,Pune,Credit Card
+ORD00829,CUST0436,Monitor,Electronics,1,11423.22,2025-10-02,Pune,Debit Card
+ORD00830,CUST0406,Laptop,Electronics,6,66213.8,2026-03-28,Pune,UPI
+ORD00831,CUST0253,Mobile,Electronics,5,50645.27,2025-10-21,Aurangabad,Credit Card
+ORD00832,CUST0274,Mobile,Electronics,5,35565.3,2026-06-09,Pune,Credit Card
+ORD00833,CUST0407,Keyboard,Accessories,7,1781.85,2025-12-19,Mumbai,Cash
+ORD00834,CUST0153,Mobile,Electronics,3,37242.5,2025-11-28,Mumbai,Debit Card
+ORD00835,CUST0387,Monitor,Electronics,4,12010.26,2026-07-08,Aurangabad,Cash
+ORD00836,CUST0174,Monitor,Electronics,2,11769.13,2026-08-14,Mumbai,Credit Card
+ORD00837,CUST0125,Monitor,Electronics,4,26058.9,2025-03-05,Pune,Cash
+ORD00838,CUST0455,Mobile,Electronics,5,39305.47,2025-12-07,Mumbai,Credit Card
+ORD00839,CUST0352,Laptop,Electronics,1,64883.63,2025-02-14,Mumbai,Credit Card
+ORD00840,CUST0172,Mouse,Accessories,3,1394.93,2026-02-20,Nagpur,Cash
+ORD00841,CUST0180,Headphones,Accessories,1,1335.46,2026-06-09,Pune,UPI
+ORD00842,CUST0305,Desk,Furniture,6,16344.07,2025-04-24,Mumbai,UPI
+ORD00843,CUST0372,Mouse,Accessories,1,2226.64,2026-07-03,Mumbai,Cash
+ORD00844,CUST0213,Laptop,Electronics,3,82774.77,2026-09-06,Nagpur,Debit Card
+ORD00845,CUST0056,Laptop,Electronics,1,68733.61,2025-05-10,Aurangabad,Cash
+ORD00846,CUST0474,Laptop,Electronics,5,60838.69,2025-03-09,Mumbai,UPI
+ORD00847,CUST0265,Mobile,Electronics,1,44739.92,2026-09-26,Mumbai,Net Banking
+ORD00848,CUST0173,Laptop,Electronics,3,64918.7,2025-02-27,Nagpur,Cash
+ORD00849,CUST0095,Monitor,Electronics,4,10296.87,2026-02-07,Aurangabad,Credit Card
+ORD00850,CUST0073,Chair,Furniture,7,4371.31,2025-12-01,Nashik,Cash
+ORD00851,CUST0313,Mouse,Accessories,2,420.5,2026-02-22,Pune,Debit Card
+ORD00852,CUST0247,Monitor,Electronics,7,9008.82,2026-02-22,Nashik,Credit Card
+ORD00853,CUST0027,Mouse,Accessories,5,815.3,2025-01-06,Mumbai,UPI
+ORD00854,CUST0036,Mobile,Electronics,4,33337.65,2025-05-21,Pune,Net Banking
+ORD00855,CUST0236,Headphones,Accessories,7,4908.3,2025-12-14,Nashik,Debit Card
+ORD00856,CUST0041,Monitor,Electronics,6,12467.43,2025-07-27,Mumbai,Cash
+ORD00857,CUST0335,Mobile,Electronics,1,32659.6,2026-04-05,Mumbai,Cash
+ORD00858,CUST0091,Laptop,Electronics,5,59284.62,2026-04-04,Aurangabad,Net Banking
+ORD00859,CUST0207,Desk,Furniture,2,11537.51,2025-12-29,Pune,Cash
+ORD00860,CUST0248,Monitor,Electronics,6,10716.31,2025-04-08,Mumbai,Debit Card
+ORD00861,CUST0144,Mouse,Accessories,2,679.21,2025-05-02,Aurangabad,Credit Card
+ORD00862,CUST0022,Mouse,Accessories,3,1506.18,2025-12-28,Nagpur,UPI
+ORD00863,CUST0407,Laptop,Electronics,4,48509.51,2025-07-27,Nagpur,Net Banking
+ORD00864,CUST0111,Monitor,Electronics,7,14242.21,2025-05-04,Nashik,Net Banking
+ORD00865,CUST0367,Monitor,Electronics,6,28778.52,2025-10-06,Nagpur,Debit Card
+ORD00866,CUST0332,Desk,Furniture,5,16672.61,2025-11-04,Mumbai,Credit Card
+ORD00867,CUST0091,Monitor,Electronics,3,21728.63,2025-05-16,Nashik,Net Banking
+ORD00868,CUST0063,Monitor,Electronics,1,14206.48,2025-09-09,Aurangabad,Net Banking
+ORD00869,CUST0267,Keyboard,Accessories,3,3000.35,2026-07-27,Nashik,Credit Card
+ORD00870,CUST0377,Laptop,Electronics,5,81986.01,2025-03-28,Nagpur,Credit Card
+ORD00871,CUST0262,Keyboard,Accessories,2,1376.17,2025-08-07,Mumbai,UPI
+ORD00872,CUST0184,Mobile,Electronics,1,57480.15,2026-04-05,Pune,Debit Card
+ORD00873,CUST0090,Laptop,Electronics,4,62943.91,2026-02-24,Aurangabad,UPI
+ORD00874,CUST0425,Laptop,Electronics,2,83136.81,2025-07-07,Pune,UPI
+ORD00875,CUST0213,Desk,Furniture,6,17535.48,2026-04-19,Nagpur,Debit Card
+ORD00876,CUST0081,Chair,Furniture,4,3628.38,2026-01-11,Pune,Debit Card
+ORD00877,CUST0329,Chair,Furniture,2,9104.54,2026-06-07,Aurangabad,Net Banking
+ORD00878,CUST0091,Desk,Furniture,6,13059.66,2025-09-09,Nagpur,Credit Card
+ORD00879,CUST0500,Chair,Furniture,2,2776.18,2026-06-06,Nashik,Credit Card
+ORD00880,CUST0325,Desk,Furniture,4,6187.38,2026-01-03,Aurangabad,Credit Card
+ORD00881,CUST0084,Laptop,Electronics,3,55968.1,2025-07-07,Nagpur,Cash
+ORD00882,CUST0155,Monitor,Electronics,4,28234.14,2025-12-12,Mumbai,Credit Card
+ORD00883,CUST0012,Keyboard,Accessories,5,905.09,2026-03-06,Pune,Credit Card
+ORD00884,CUST0051,Mobile,Electronics,6,51796.05,2026-05-05,Nashik,Cash
+ORD00885,CUST0076,Monitor,Electronics,2,14433.77,2025-05-18,Nashik,Cash
+ORD00886,CUST0311,Desk,Furniture,3,16672.7,2026-03-16,Nashik,UPI
+ORD00887,CUST0295,Laptop,Electronics,5,67388.91,2025-10-29,Mumbai,UPI
+ORD00888,CUST0454,Mobile,Electronics,5,45600.05,2025-03-03,Pune,Debit Card
+ORD00889,CUST0295,Laptop,Electronics,7,65743.22,2025-07-21,Mumbai,Debit Card
+ORD00890,CUST0414,Headphones,Accessories,7,2751.42,2026-05-09,Mumbai,Debit Card
+ORD00891,CUST0160,Laptop,Electronics,2,68580.25,2025-08-15,Aurangabad,Net Banking
+ORD00892,CUST0159,Desk,Furniture,4,17314.63,2025-11-06,Nashik,Debit Card
+ORD00893,CUST0298,Chair,Furniture,7,6159.85,2025-09-28,Aurangabad,Debit Card
+ORD00894,CUST0077,Mouse,Accessories,1,1354.4,2025-11-29,Nashik,Debit Card
+ORD00895,CUST0259,Desk,Furniture,7,14235.95,2026-05-16,Nagpur,Cash
+ORD00896,CUST0214,Chair,Furniture,1,7338.35,2025-11-23,Mumbai,Cash
+ORD00897,CUST0063,Chair,Furniture,4,10631.72,2026-05-01,Nagpur,Cash
+ORD00898,CUST0398,Laptop,Electronics,5,66158.93,2025-09-07,Nagpur,Cash
+ORD00899,CUST0027,Laptop,Electronics,3,63976.64,2025-09-30,Mumbai,Cash
+ORD00900,CUST0016,Chair,Furniture,1,6633.33,2026-03-18,Pune,Credit Card
+ORD00901,CUST0493,Laptop,Electronics,2,66513.22,2025-07-31,Nashik,Credit Card
+ORD00902,CUST0237,Laptop,Electronics,6,45252.99,2026-01-07,Nashik,Net Banking
+ORD00903,CUST0019,Mobile,Electronics,1,32546.24,2025-05-28,Mumbai,Debit Card
+ORD00904,CUST0262,Mouse,Accessories,5,2192.01,2025-06-29,Mumbai,UPI
+ORD00905,CUST0082,Keyboard,Accessories,5,1396.86,2026-04-02,Pune,Net Banking
+ORD00906,CUST0203,Desk,Furniture,3,10433.66,2025-12-10,Aurangabad,Net Banking
+ORD00907,CUST0101,Keyboard,Accessories,5,3487.88,2025-06-12,Mumbai,Debit Card
+ORD00908,CUST0395,Mobile,Electronics,1,40588.02,2025-12-22,Nashik,Net Banking
+ORD00909,CUST0467,Headphones,Accessories,5,4544.68,2025-04-28,Nagpur,Debit Card
+ORD00910,CUST0064,Laptop,Electronics,7,64372.62,2026-03-24,Nashik,Net Banking
+ORD00911,CUST0485,Monitor,Electronics,6,9395.1,2026-08-09,Pune,Cash
+ORD00912,CUST0035,Mobile,Electronics,7,14038.59,2025-11-12,Nashik,Debit Card
+ORD00913,CUST0498,Keyboard,Accessories,4,3040.48,2026-08-01,Mumbai,Net Banking
+ORD00914,CUST0260,Mouse,Accessories,7,2246.14,2025-03-17,Nagpur,Cash
+ORD00915,CUST0448,Chair,Furniture,1,4447.98,2025-02-15,Aurangabad,Net Banking
+ORD00916,CUST0053,Keyboard,Accessories,1,2789.31,2026-01-29,Aurangabad,Debit Card
+ORD00917,CUST0116,Chair,Furniture,2,3085.43,2025-12-11,Nashik,Debit Card
+ORD00918,CUST0102,Monitor,Electronics,6,15203.93,2026-03-24,Pune,Credit Card
+ORD00919,CUST0131,Headphones,Accessories,1,3053.98,2025-02-25,Pune,Cash
+ORD00920,CUST0340,Desk,Furniture,3,17662.52,2025-02-15,Mumbai,Debit Card
+ORD00921,CUST0235,Monitor,Electronics,2,7324.18,2026-04-24,Mumbai,Credit Card
+ORD00922,CUST0077,Chair,Furniture,6,10791.13,2025-05-20,Nagpur,Debit Card
+ORD00923,CUST0445,Keyboard,Accessories,2,2258.65,2025-09-20,Mumbai,Debit Card
+ORD00924,CUST0489,Mobile,Electronics,5,46615.92,2025-01-21,Mumbai,Debit Card
+ORD00925,CUST0354,Mobile,Electronics,1,18593.47,2025-11-08,Mumbai,Net Banking
+ORD00926,CUST0435,Mouse,Accessories,4,1741.68,2025-12-10,Nagpur,Debit Card
+ORD00927,CUST0491,Chair,Furniture,6,7024.7,2025-10-23,Nashik,Credit Card
+ORD00928,CUST0360,Headphones,Accessories,3,4345.2,2025-06-18,Mumbai,Cash
+ORD00929,CUST0489,Keyboard,Accessories,2,2940.56,2025-06-25,Mumbai,UPI
+ORD00930,CUST0075,Chair,Furniture,2,7542.19,2025-04-30,Pune,Net Banking
+ORD00931,CUST0338,Chair,Furniture,1,2789.57,2025-12-25,Nashik,Credit Card
+ORD00932,CUST0479,Desk,Furniture,7,17428.39,2025-06-28,Nagpur,Net Banking
+ORD00933,CUST0218,Headphones,Accessories,2,4176.27,2026-08-18,Nagpur,Debit Card
+ORD00934,CUST0256,Desk,Furniture,3,15417.04,2025-09-28,Nashik,Debit Card
+ORD00935,CUST0014,Keyboard,Accessories,6,3495.12,2025-10-29,Nashik,Cash
+ORD00936,CUST0404,Mouse,Accessories,5,765.53,2026-07-06,Aurangabad,Cash
+ORD00937,CUST0255,Mobile,Electronics,3,52836.83,2026-07-28,Mumbai,Credit Card
+ORD00938,CUST0351,Mobile,Electronics,7,27768.22,2025-01-05,Pune,Debit Card
+ORD00939,CUST0391,Keyboard,Accessories,1,3210.5,2026-08-21,Pune,Net Banking
+ORD00940,CUST0455,Chair,Furniture,7,11945.65,2025-05-19,Aurangabad,Debit Card
+ORD00941,CUST0099,Desk,Furniture,1,4913.88,2025-05-05,Pune,Debit Card
+ORD00942,CUST0295,Keyboard,Accessories,4,1828.3,2026-06-03,Mumbai,Credit Card
+ORD00943,CUST0088,Mouse,Accessories,5,1472.69,2025-07-11,Nagpur,Net Banking
+ORD00944,CUST0236,Keyboard,Accessories,2,3492.47,2026-04-02,Mumbai,UPI
+ORD00945,CUST0364,Mobile,Electronics,1,16281.25,2025-09-08,Nashik,Cash
+ORD00946,CUST0173,Laptop,Electronics,6,70097.84,2026-08-25,Pune,Credit Card
+ORD00947,CUST0440,Mouse,Accessories,6,868.9,2026-05-17,Aurangabad,UPI
+ORD00948,CUST0002,Mobile,Electronics,4,56737.86,2026-02-01,Aurangabad,Debit Card
+ORD00949,CUST0011,Mouse,Accessories,6,1173.3,2026-01-13,Aurangabad,Net Banking
+ORD00950,CUST0276,Headphones,Accessories,1,765.12,2026-01-31,Aurangabad,UPI
+ORD00951,CUST0446,Laptop,Electronics,4,47352.04,2025-01-12,Nagpur,UPI
+ORD00952,CUST0421,Headphones,Accessories,2,957.96,2026-08-13,Nagpur,Net Banking
+ORD00953,CUST0162,Chair,Furniture,1,7003.53,2025-01-18,Aurangabad,Debit Card
+ORD00954,CUST0036,Keyboard,Accessories,2,769.85,2025-01-12,Nagpur,Credit Card
+ORD00955,CUST0292,Monitor,Electronics,6,9930.81,2025-01-12,Pune,Debit Card
+ORD00956,CUST0285,Chair,Furniture,1,9437.03,2025-05-30,Mumbai,Net Banking
+ORD00957,CUST0497,Keyboard,Accessories,6,3156.09,2026-04-11,Nashik,Credit Card
+ORD00958,CUST0417,Desk,Furniture,4,4956.87,2025-04-28,Nagpur,Debit Card
+ORD00959,CUST0294,Mouse,Accessories,1,2263.46,2025-06-03,Nagpur,Net Banking
+ORD00960,CUST0477,Keyboard,Accessories,4,2061.24,2025-07-20,Nagpur,Debit Card
+ORD00961,CUST0356,Mobile,Electronics,2,37092.44,2026-08-19,Nagpur,Net Banking
+ORD00962,CUST0490,Keyboard,Accessories,7,1030.77,2026-04-22,Mumbai,Credit Card
+ORD00963,CUST0391,Monitor,Electronics,5,10372.33,2026-04-04,Nashik,Cash
+ORD00964,CUST0143,Mobile,Electronics,7,35602.1,2025-03-18,Pune,Cash
+ORD00965,CUST0471,Mouse,Accessories,5,673.33,2025-09-30,Nagpur,Debit Card
+ORD00966,CUST0098,Chair,Furniture,6,2748.99,2026-07-28,Aurangabad,Credit Card
+ORD00967,CUST0389,Chair,Furniture,3,4638.23,2025-05-19,Nashik,Cash
+ORD00968,CUST0422,Headphones,Accessories,4,1864.62,2026-08-09,Nashik,Cash
+ORD00969,CUST0413,Mouse,Accessories,6,1580.4,2025-12-11,Mumbai,Cash
+ORD00970,CUST0381,Laptop,Electronics,2,71135.81,2025-11-29,Pune,UPI
+ORD00971,CUST0274,Headphones,Accessories,4,1311.54,2025-10-10,Nagpur,UPI
+ORD00972,CUST0079,Keyboard,Accessories,6,2934.42,2026-05-14,Nagpur,Debit Card
+ORD00973,CUST0255,Keyboard,Accessories,1,1464.77,2026-05-10,Nashik,Net Banking
+ORD00974,CUST0298,Keyboard,Accessories,4,1751.7,2026-08-12,Mumbai,Net Banking
+ORD00975,CUST0379,Mobile,Electronics,2,28564.02,2026-02-18,Pune,Debit Card
+ORD00976,CUST0372,Mobile,Electronics,2,22851.0,2025-04-07,Aurangabad,Debit Card
+ORD00977,CUST0478,Laptop,Electronics,4,45558.91,2025-07-05,Pune,Debit Card
+ORD00978,CUST0256,Chair,Furniture,3,4212.96,2025-07-15,Nashik,Debit Card
+ORD00979,CUST0120,Headphones,Accessories,2,3164.93,2025-06-12,Mumbai,Credit Card
+ORD00980,CUST0094,Chair,Furniture,4,4750.18,2025-03-30,Mumbai,Cash
+ORD00981,CUST0481,Chair,Furniture,3,11068.57,2026-05-28,Aurangabad,Cash
+ORD00982,CUST0187,Desk,Furniture,6,11943.05,2026-01-04,Aurangabad,Net Banking
+ORD00983,CUST0192,Chair,Furniture,2,5315.68,2025-08-10,Mumbai,Credit Card
+ORD00984,CUST0021,Desk,Furniture,2,16290.79,2025-07-21,Nagpur,Net Banking
+ORD00985,CUST0281,Chair,Furniture,1,6851.56,2026-03-15,Mumbai,Credit Card
+ORD00986,CUST0245,Desk,Furniture,2,4283.62,2025-12-22,Pune,Net Banking
+ORD00987,CUST0285,Chair,Furniture,7,8707.35,2026-07-30,Nagpur,UPI
+ORD00988,CUST0264,Headphones,Accessories,2,1170.4,2025-08-02,Nagpur,Credit Card
+ORD00989,CUST0155,Mobile,Electronics,1,51225.13,2026-04-13,Nashik,Debit Card
+ORD00990,CUST0208,Monitor,Electronics,3,29295.14,2025-07-29,Nagpur,Cash
+ORD00991,CUST0433,Headphones,Accessories,2,1244.89,2025-08-20,Nagpur,Net Banking
+ORD00992,CUST0496,Chair,Furniture,7,11103.37,2025-05-31,Aurangabad,UPI
+ORD00993,CUST0010,Mobile,Electronics,5,12024.95,2026-08-23,Nashik,Cash
+ORD00994,CUST0328,Keyboard,Accessories,3,1365.94,2025-12-10,Nagpur,Net Banking
+ORD00995,CUST0212,Chair,Furniture,7,6862.36,2026-07-20,Nagpur,Net Banking
+ORD00996,CUST0396,Desk,Furniture,5,16102.31,2025-06-04,Nagpur,UPI
+ORD00997,CUST0164,Chair,Furniture,6,3564.94,2026-05-05,Mumbai,Debit Card
+ORD00998,CUST0267,Headphones,Accessories,7,4326.94,2025-12-02,Mumbai,Net Banking
+ORD00999,CUST0373,Mouse,Accessories,1,897.05,2025-01-11,Mumbai,Net Banking
+ORD01000,CUST0240,Chair,Furniture,1,10633.85,2025-11-13,Pune,Debit Card
+ORD00001,CUST0440,Laptop,Electronics,1,63330.48,2026-05-26,Pune,Credit Card
+ORD00002,CUST0077,Monitor,Electronics,6,16037.33,2026-02-09,Pune,Net Banking
+ORD00003,CUST0324,Desk,Furniture,3,14166.52,2026-04-06,Nashik,UPI
+ORD00004,CUST0330,Keyboard,Accessories,5,2023.8,2026-01-19,Nagpur,Net Banking
+ORD00005,CUST0263,Keyboard,Accessories,3,1196.26,2025-02-28,Nagpur,Net Banking
+ORD01006,CUST0150,Mouse,Accessories,5,839.58,2026-05-04,Nagpur,Cash
+ORD01007,CUST0272,Monitor,Electronics,3,24787.72,2026-08-17,Aurangabad,Credit Card
+ORD01008,CUST0367,Chair,Furniture,1,9379.82,2025-12-24,Aurangabad,Debit Card
+ORD01009,CUST0420,Desk,Furniture,2,11710.62,2026-03-08,Nagpur,Debit Card
+ORD01010,CUST0159,Chair,Furniture,5,7074.06,2026-02-23,Nashik,Credit Card
+ORD01011,CUST0058,Headphones,Accessories,1,3497.98,2025-09-26,Aurangabad,Debit Card
+ORD01012,CUST0071,Monitor,Electronics,1,8119.35,2025-08-23,Pune,Cash
+ORD01013,CUST0207,Mobile,Electronics,7,34673.58,2025-04-03,Mumbai,Credit Card
+ORD01014,CUST0138,Headphones,Accessories,5,1635.13,2026-09-20,Pune,Debit Card
+ORD01015,CUST0231,Chair,Furniture,2,3169.65,2025-11-01,Nagpur,UPI
+ORD01016,CUST0001,Monitor,Electronics,4,12758.66,2026-03-09,Pune,Debit Card
+ORD01017,CUST0431,Keyboard,Accessories,6,2727.5,2025-09-12,Pune,UPI
+ORD01018,CUST0352,Keyboard,Accessories,5,1379.35,2026-09-26,Pune,UPI
+ORD01019,CUST0439,Laptop,Electronics,6,51415.87,2025-12-27,Nagpur,Net Banking
+ORD01020,CUST0378,Laptop,Electronics,2,67150.48,2025-01-24,Aurangabad,Credit Card
+ORD01021,CUST0251,Laptop,Electronics,3,80053.79,2026-06-13,Pune,Debit Card
+ORD01022,CUST0183,Laptop,Electronics,4,52625.71,2026-06-28,Mumbai,Net Banking
+ORD01023,CUST0459,Monitor,Electronics,1,18252.27,2026-01-13,Pune,Debit Card
+ORD01024,CUST0339,Monitor,Electronics,5,26546.75,2026-05-21,Nagpur,Net Banking
+ORD01025,CUST0338,Monitor,Electronics,5,24688.42,2025-02-15,Nashik,Credit Card
+ORD01026,CUST0457,Laptop,Electronics,1,80342.06,2026-02-17,Aurangabad,UPI
+ORD01027,CUST0436,Laptop,Electronics,4,74192.76,2025-01-23,Mumbai,Credit Card
+ORD01028,CUST0106,Headphones,Accessories,1,2455.75,2026-09-18,Mumbai,Cash
+ORD01029,CUST0458,Chair,Furniture,3,6275.07,2025-10-18,Nagpur,UPI
+ORD01030,CUST0462,Headphones,Accessories,5,3432.64,2026-09-24,Mumbai,Debit Card
+ORD01031,CUST0373,Keyboard,Accessories,3,3100.04,2026-07-27,Mumbai,Debit Card
+ORD01032,CUST0054,Mobile,Electronics,1,53206.93,2026-09-15,Nashik,UPI
+ORD01033,CUST0037,Desk,Furniture,5,10538.26,2026-06-03,Mumbai,Credit Card
+ORD01034,CUST0144,Headphones,Accessories,5,2971.93,2025-03-29,Nashik,Credit Card
+ORD01035,CUST0322,Laptop,Electronics,4,53614.29,2026-02-19,Aurangabad,Debit Card
+ORD01036,CUST0320,Desk,Furniture,7,5529.8,2026-07-30,Nagpur,Debit Card
+ORD01037,CUST0139,Mouse,Accessories,6,1028.03,2025-11-02,Pune,Cash
+ORD01038,CUST0133,Laptop,Electronics,3,62887.96,2025-06-24,Nagpur,UPI
+ORD01039,CUST0267,Keyboard,Accessories,2,2515.83,2026-09-07,Pune,Net Banking
+ORD01040,CUST0171,Monitor,Electronics,1,11044.54,2026-03-18,Aurangabad,UPI
+ORD01041,CUST0274,Desk,Furniture,2,4012.97,2025-01-11,Nashik,Credit Card
+ORD01042,CUST0020,Monitor,Electronics,3,29880.48,2025-06-24,Nagpur,Net Banking
+ORD01043,CUST0097,Keyboard,Accessories,2,1568.01,2026-06-28,Nashik,UPI
+ORD01044,CUST0423,Headphones,Accessories,4,1068.09,2026-05-29,Nagpur,Cash
+ORD01045,CUST0332,Desk,Furniture,3,16181.34,2025-09-18,Aurangabad,Cash
+ORD01046,CUST0054,Mobile,Electronics,7,17783.76,2026-01-03,Mumbai,Debit Card
+ORD01047,CUST0411,Mobile,Electronics,7,32738.46,2025-04-15,Pune,Credit Card
+ORD01048,CUST0290,Chair,Furniture,1,10203.54,2025-09-19,Aurangabad,UPI
+ORD01049,CUST0196,Desk,Furniture,7,7831.81,2026-03-15,Pune,Credit Card
+ORD01050,CUST0154,Laptop,Electronics,7,56249.84,2025-01-23,Pune,Debit Card
+ORD01051,CUST0340,Chair,Furniture,1,3557.97,2025-09-19,Pune,Debit Card
+ORD01052,CUST0039,Headphones,Accessories,6,4748.52,2026-07-14,Aurangabad,Cash
+ORD01053,CUST0171,Chair,Furniture,6,9502.94,2026-05-11,Aurangabad,UPI
+ORD01054,CUST0174,Mouse,Accessories,1,1296.78,2025-07-02,Nashik,Net Banking
+ORD01055,CUST0387,Laptop,Electronics,6,63864.95,2026-04-12,Mumbai,Credit Card
+ORD01056,CUST0364,Mouse,Accessories,6,1179.89,2026-07-01,Mumbai,Debit Card
+ORD01057,CUST0210,Keyboard,Accessories,3,2039.78,2025-06-01,Nashik,Net Banking
+ORD01058,CUST0388,Monitor,Electronics,4,17220.42,2026-09-18,Nagpur,UPI
+ORD01059,CUST0440,Keyboard,Accessories,3,1074.89,2026-06-24,Mumbai,Net Banking
+ORD01060,CUST0044,Headphones,Accessories,4,1253.11,2025-10-01,Pune,UPI
+ORD01061,CUST0236,Monitor,Electronics,6,12656.34,2025-06-17,Nagpur,Credit Card
+ORD01062,CUST0451,Desk,Furniture,4,6713.1,2025-12-29,Aurangabad,UPI
+ORD01063,CUST0211,Mobile,Electronics,5,35330.56,2025-08-10,Pune,Credit Card
+ORD01064,CUST0224,Desk,Furniture,2,7742.66,2025-12-14,Aurangabad,Debit Card
+ORD01065,CUST0387,Monitor,Electronics,1,14741.96,2026-03-31,Aurangabad,UPI
+ORD01066,CUST0130,Keyboard,Accessories,1,1848.08,2026-01-23,Pune,UPI
+ORD01067,CUST0202,Mouse,Accessories,7,1055.18,2026-02-13,Mumbai,Net Banking
+ORD01068,CUST0455,Desk,Furniture,3,13545.2,2026-04-23,Pune,Cash
+ORD01069,CUST0174,Headphones,Accessories,1,3372.53,2026-01-12,Mumbai,Cash
+ORD01070,CUST0113,Laptop,Electronics,4,56437.0,2026-05-14,Nashik,Cash
+ORD01071,CUST0113,Desk,Furniture,1,10204.49,2026-01-08,Nagpur,UPI
+ORD01072,CUST0435,Mobile,Electronics,7,19833.64,2025-03-12,Mumbai,Credit Card
+ORD01073,CUST0015,Monitor,Electronics,3,18098.36,2026-06-06,Aurangabad,UPI
+ORD01074,CUST0273,Chair,Furniture,4,11899.68,2025-09-23,Nashik,Cash
+ORD01075,CUST0458,Keyboard,Accessories,7,2104.65,2026-07-07,Nashik,Credit Card
+ORD01076,CUST0461,Mobile,Electronics,6,31920.35,2025-11-21,Nagpur,UPI
+ORD01077,CUST0269,Desk,Furniture,5,11975.03,2026-04-18,Mumbai,Credit Card
+ORD01078,CUST0355,Mobile,Electronics,1,29866.69,2026-02-17,Nagpur,Cash
+ORD01079,CUST0009,Keyboard,Accessories,4,716.96,2026-05-20,Pune,Credit Card
+ORD01080,CUST0216,Monitor,Electronics,4,13340.3,2025-02-22,Nagpur,Debit Card
+ORD01081,CUST0276,Mouse,Accessories,3,2494.83,2026-08-14,Aurangabad,UPI
+ORD01082,CUST0293,Mouse,Accessories,3,2209.64,2026-09-11,Pune,UPI
+ORD01083,CUST0356,Mouse,Accessories,6,601.03,2025-03-29,Nagpur,Credit Card
+ORD01084,CUST0246,Chair,Furniture,6,5105.18,2025-01-11,Aurangabad,Net Banking
+ORD01085,CUST0252,Mobile,Electronics,3,19072.72,2026-10-02,Pune,Credit Card
+ORD01086,CUST0240,Monitor,Electronics,5,24434.04,2026-06-24,Nashik,Credit Card
+ORD01087,CUST0079,Monitor,Electronics,2,8059.49,2025-07-22,Nashik,Credit Card
+ORD01088,CUST0408,Mouse,Accessories,7,1198.92,2026-04-12,Nagpur,Credit Card
+ORD01089,CUST0229,Desk,Furniture,4,12106.23,2025-04-25,Nashik,UPI
+ORD01090,CUST0341,Mobile,Electronics,7,57030.55,2025-11-21,Nagpur,Credit Card
+ORD01091,CUST0015,Chair,Furniture,1,4745.55,2026-04-07,Nashik,Net Banking
+ORD01092,CUST0271,Keyboard,Accessories,7,2700.75,2025-12-20,Nashik,UPI
+ORD01093,CUST0237,Monitor,Electronics,5,23192.74,2026-09-20,Nashik,UPI
+ORD01094,CUST0202,Keyboard,Accessories,6,1859.16,2025-04-25,Aurangabad,Debit Card
+ORD01095,CUST0392,Headphones,Accessories,7,3171.26,2025-03-05,Mumbai,Cash
+ORD01096,CUST0342,Laptop,Electronics,5,58288.51,2026-04-19,Nagpur,Net Banking
+ORD01097,CUST0443,Monitor,Electronics,1,7247.34,2026-06-08,Pune,Net Banking
+ORD01098,CUST0079,Monitor,Electronics,1,16774.58,2026-07-17,Nagpur,UPI
+ORD01099,CUST0346,Laptop,Electronics,4,60793.64,2025-01-04,Mumbai,Credit Card
+ORD01100,CUST0069,Keyboard,Accessories,1,1082.49,2026-02-24,Nagpur,Debit Card
+ORD01101,CUST0018,Keyboard,Accessories,2,2747.84,2025-02-17,Aurangabad,UPI
+ORD01102,CUST0063,Keyboard,Accessories,7,3358.8,2025-02-25,Nashik,Credit Card
+ORD01103,CUST0344,Mouse,Accessories,5,351.17,2025-12-20,Mumbai,Net Banking
+ORD01104,CUST0253,Mobile,Electronics,1,23571.97,2026-07-22,Aurangabad,Debit Card
+ORD01105,CUST0430,Headphones,Accessories,5,1018.72,2026-01-19,Mumbai,UPI
+ORD01106,CUST0119,Mobile,Electronics,2,41766.71,2025-10-11,Mumbai,Credit Card
+ORD01107,CUST0265,Mobile,Electronics,2,44793.94,2025-06-05,Nashik,Debit Card
+ORD01108,CUST0260,Mouse,Accessories,3,788.18,2025-12-21,Nashik,Debit Card
+ORD01109,CUST0161,Mouse,Accessories,3,1099.63,2026-01-18,Pune,Net Banking
+ORD01110,CUST0299,Laptop,Electronics,6,58612.03,2026-01-21,Nagpur,Net Banking
+ORD01111,CUST0064,Desk,Furniture,6,5526.76,2025-03-11,Nagpur,Net Banking
+ORD01112,CUST0197,Mobile,Electronics,5,21251.18,2026-10-02,Aurangabad,UPI
+ORD01113,CUST0237,Mobile,Electronics,4,23435.76,2026-03-11,Nagpur,UPI
+ORD01114,CUST0241,Headphones,Accessories,1,2778.68,2025-05-22,Nagpur,Net Banking
+ORD01115,CUST0357,Mobile,Electronics,6,34941.45,2026-02-09,Mumbai,Net Banking
+ORD01116,CUST0090,Keyboard,Accessories,7,2688.47,2026-07-17,Aurangabad,Credit Card
+ORD01117,CUST0171,Mouse,Accessories,7,567.72,2025-06-09,Nagpur,Credit Card
+ORD01118,CUST0109,Chair,Furniture,6,6923.28,2025-03-19,Pune,UPI
+ORD01119,CUST0455,Desk,Furniture,7,8535.71,2025-02-11,Aurangabad,UPI
+ORD01120,CUST0375,Keyboard,Accessories,1,3277.12,2026-03-04,Pune,Credit Card
+ORD01121,CUST0495,Laptop,Electronics,3,51437.9,2026-04-12,Mumbai,Credit Card
+ORD01122,CUST0440,Laptop,Electronics,5,58654.13,2025-10-31,Aurangabad,UPI
+ORD01123,CUST0329,Headphones,Accessories,4,3724.99,2025-08-20,Mumbai,Credit Card
+ORD01124,CUST0379,Mobile,Electronics,7,49378.13,2026-02-08,Mumbai,UPI
+ORD01125,CUST0242,Monitor,Electronics,5,10535.91,2026-05-15,Mumbai,Net Banking
+ORD01126,CUST0363,Monitor,Electronics,7,11320.8,2026-02-09,Mumbai,Net Banking
+ORD01127,CUST0192,Monitor,Electronics,1,20689.96,2026-02-07,Aurangabad,Net Banking
+ORD01128,CUST0266,Desk,Furniture,4,12332.53,2026-05-28,Nashik,Debit Card
+ORD01129,CUST0401,Chair,Furniture,5,9065.75,2026-01-07,Mumbai,UPI
+ORD01130,CUST0371,Desk,Furniture,5,17728.96,2025-06-02,Nagpur,UPI
+ORD01131,CUST0470,Keyboard,Accessories,2,3104.28,2025-11-30,Mumbai,Cash
+ORD01132,CUST0181,Desk,Furniture,5,6222.48,2026-04-03,Nagpur,Cash
+ORD01133,CUST0033,Monitor,Electronics,4,12605.03,2025-05-16,Mumbai,UPI
+ORD01134,CUST0005,Monitor,Electronics,1,14319.76,2025-08-26,Nashik,Cash
+ORD01135,CUST0309,Chair,Furniture,5,8453.22,2026-06-02,Pune,Cash
+ORD01136,CUST0159,Laptop,Electronics,5,68286.68,2026-07-13,Nashik,Credit Card
+ORD01137,CUST0030,Desk,Furniture,4,6915.92,2026-05-07,Aurangabad,UPI
+ORD01138,CUST0458,Headphones,Accessories,1,1507.7,2026-08-06,Nagpur,UPI
+ORD01139,CUST0400,Desk,Furniture,2,8300.82,2025-05-08,Mumbai,Debit Card
+ORD01140,CUST0317,Chair,Furniture,4,11234.27,2025-05-02,Mumbai,Cash
+ORD01141,CUST0227,Mouse,Accessories,1,2180.88,2025-06-21,Nagpur,Credit Card
+ORD01142,CUST0178,Headphones,Accessories,5,1505.95,2026-01-17,Aurangabad,Cash
+ORD01143,CUST0480,Mouse,Accessories,4,1077.01,2025-12-28,Nagpur,UPI
+ORD01144,CUST0110,Monitor,Electronics,4,24637.81,2026-03-01,Nagpur,Cash
+ORD01145,CUST0470,Headphones,Accessories,1,2478.14,2026-02-23,Nagpur,Debit Card
+ORD01146,CUST0326,Keyboard,Accessories,6,1827.95,2026-03-26,Mumbai,UPI
+ORD01147,CUST0307,Chair,Furniture,4,4441.47,2026-09-12,Nagpur,Debit Card
+ORD01148,CUST0099,Monitor,Electronics,1,18650.53,2025-07-06,Nagpur,Credit Card
+ORD01149,CUST0246,Desk,Furniture,5,10124.22,2026-01-17,Aurangabad,UPI
+ORD01150,CUST0420,Monitor,Electronics,4,21478.88,2026-07-17,Mumbai,Debit Card
+ORD01151,CUST0164,Headphones,Accessories,5,2456.98,2025-10-02,Mumbai,Debit Card
+ORD01152,CUST0297,Chair,Furniture,4,2570.84,2025-01-17,Aurangabad,Net Banking
+ORD01153,CUST0034,Keyboard,Accessories,1,2169.43,2025-07-17,Nagpur,UPI
+ORD01154,CUST0100,Mouse,Accessories,3,718.21,2026-07-28,Nashik,Net Banking
+ORD01155,CUST0476,Headphones,Accessories,6,1583.34,2025-05-20,Pune,Cash
+ORD01156,CUST0159,Chair,Furniture,4,4834.95,2025-09-12,Pune,Net Banking
+ORD01157,CUST0300,Laptop,Electronics,2,78225.39,2026-09-11,Pune,Debit Card
+ORD01158,CUST0491,Monitor,Electronics,6,16698.84,2025-05-25,Nashik,Credit Card
+ORD01159,CUST0386,Keyboard,Accessories,1,2987.1,2025-12-18,Mumbai,Cash
+ORD01160,CUST0275,Headphones,Accessories,5,3211.88,2025-12-18,Nashik,Cash
+ORD01161,CUST0280,Chair,Furniture,2,4031.33,2026-08-04,Mumbai,Credit Card
+ORD01162,CUST0073,Keyboard,Accessories,2,2136.27,2026-08-14,Aurangabad,Debit Card
+ORD01163,CUST0021,Monitor,Electronics,3,13353.66,2025-06-04,Nashik,UPI
+ORD01164,CUST0148,Chair,Furniture,3,6801.13,2025-08-08,Aurangabad,Credit Card
+ORD01165,CUST0299,Chair,Furniture,7,4621.56,2025-09-13,Nashik,Credit Card
+ORD01166,CUST0075,Laptop,Electronics,1,73692.43,2025-08-12,Aurangabad,Cash
+ORD01167,CUST0208,Laptop,Electronics,5,61668.04,2025-08-19,Pune,Net Banking
+ORD01168,CUST0467,Keyboard,Accessories,1,2894.99,2025-09-22,Aurangabad,Credit Card
+ORD01169,CUST0375,Mouse,Accessories,7,939.03,2026-06-08,Nashik,Cash
+ORD01170,CUST0380,Mouse,Accessories,6,1101.59,2025-08-08,Pune,Net Banking
+ORD01171,CUST0012,Desk,Furniture,4,13651.33,2026-07-31,Nagpur,Debit Card
+ORD01172,CUST0414,Desk,Furniture,7,11885.59,2026-07-06,Aurangabad,UPI
+ORD01173,CUST0338,Keyboard,Accessories,1,2420.33,2026-04-21,Aurangabad,UPI
+ORD01174,CUST0226,Mobile,Electronics,7,24404.1,2025-04-16,Nashik,Credit Card
+ORD01175,CUST0344,Laptop,Electronics,6,51870.13,2025-09-28,Nagpur,Debit Card
+ORD01176,CUST0377,Headphones,Accessories,3,1025.17,2026-08-23,Pune,Net Banking
+ORD01177,CUST0091,Headphones,Accessories,5,3950.16,2026-08-31,Pune,Credit Card
+ORD01178,CUST0254,Mobile,Electronics,5,25341.69,2026-02-03,Pune,Credit Card
+ORD01179,CUST0130,Headphones,Accessories,4,2986.47,2026-01-09,Pune,Debit Card
+ORD01180,CUST0220,Laptop,Electronics,1,81667.8,2025-05-17,Nashik,Net Banking
+ORD01181,CUST0091,Chair,Furniture,3,4164.26,2026-02-27,Mumbai,UPI
+ORD01182,CUST0239,Mouse,Accessories,3,1400.08,2026-07-14,Nashik,Cash
+ORD01183,CUST0118,Desk,Furniture,1,7183.47,2025-08-07,Aurangabad,Debit Card
+ORD01184,CUST0311,Keyboard,Accessories,1,1593.11,2025-12-27,Nagpur,Net Banking
+ORD01185,CUST0130,Keyboard,Accessories,3,3037.84,2025-02-19,Aurangabad,Debit Card
+ORD01186,CUST0242,Headphones,Accessories,5,1745.61,2026-07-27,Pune,Debit Card
+ORD01187,CUST0073,Mobile,Electronics,1,33696.71,2026-02-21,Mumbai,Cash
+ORD01188,CUST0032,Chair,Furniture,3,5585.15,2025-01-03,Nashik,Credit Card
+ORD01189,CUST0155,Chair,Furniture,4,5366.81,2026-09-19,Aurangabad,Credit Card
+ORD01190,CUST0470,Laptop,Electronics,4,61604.3,2025-03-22,Nagpur,Debit Card
+ORD01191,CUST0155,Keyboard,Accessories,6,1725.84,2025-07-10,Nagpur,UPI
+ORD01192,CUST0063,Headphones,Accessories,7,3723.95,2025-08-01,Aurangabad,Debit Card
+ORD01193,CUST0354,Mobile,Electronics,6,12342.85,2026-04-21,Pune,Net Banking
+ORD01194,CUST0025,Desk,Furniture,2,4059.96,2025-05-03,Pune,Credit Card
+ORD01195,CUST0486,Chair,Furniture,4,8749.97,2025-12-20,Mumbai,Credit Card
+ORD01196,CUST0002,Desk,Furniture,2,4760.08,2026-03-08,Pune,Net Banking
+ORD01197,CUST0165,Desk,Furniture,1,11426.65,2025-10-16,Aurangabad,UPI
+ORD01198,CUST0287,Mouse,Accessories,6,1799.54,2026-01-25,Nagpur,Cash
+ORD01199,CUST0083,Monitor,Electronics,5,27248.16,2025-03-12,Aurangabad,Debit Card
+ORD01200,CUST0222,Chair,Furniture,2,9656.44,2025-08-09,Mumbai,Credit Card
+ORD01201,CUST0497,Mouse,Accessories,2,678.75,2026-06-18,Pune,UPI
+ORD01202,CUST0230,Keyboard,Accessories,3,755.21,2025-04-19,Aurangabad,Cash
+ORD01203,CUST0167,Mouse,Accessories,7,460.51,2026-04-22,Pune,Net Banking
+ORD01204,CUST0226,Monitor,Electronics,7,29141.96,2025-06-06,Nagpur,Net Banking
+ORD01205,CUST0160,Desk,Furniture,3,10282.24,2025-06-05,Mumbai,Debit Card
+ORD01206,CUST0019,Mouse,Accessories,3,569.88,2025-07-07,Nashik,Cash
+ORD01207,CUST0173,Chair,Furniture,4,3438.27,2025-10-06,Pune,Credit Card
+ORD01208,CUST0241,Desk,Furniture,6,5926.89,2025-10-11,Pune,Cash
+ORD01209,CUST0179,Headphones,Accessories,2,1561.52,2026-09-16,Aurangabad,Cash
+ORD01210,CUST0458,Mouse,Accessories,2,1191.06,2025-09-17,Nagpur,Debit Card
+ORD01211,CUST0298,Chair,Furniture,5,4249.33,2025-09-11,Pune,Debit Card
+ORD01212,CUST0219,Monitor,Electronics,5,10190.27,2025-12-28,Aurangabad,UPI
+ORD01213,CUST0055,Keyboard,Accessories,3,1431.63,2026-09-24,Nashik,Net Banking
+ORD01214,CUST0327,Monitor,Electronics,1,11633.5,2025-11-23,Nashik,Cash
+ORD01215,CUST0350,Laptop,Electronics,6,64172.19,2026-02-24,Pune,UPI
+ORD01216,CUST0130,Laptop,Electronics,1,75069.05,2026-05-30,Nashik,Net Banking
+ORD01217,CUST0499,Chair,Furniture,5,6517.61,2026-06-13,Nashik,Credit Card
+ORD01218,CUST0098,Desk,Furniture,7,12190.96,2026-02-21,Nashik,Cash
+ORD01219,CUST0438,Monitor,Electronics,7,15474.77,2025-06-14,Pune,Debit Card
+ORD01220,CUST0164,Keyboard,Accessories,7,3267.48,2026-07-11,Pune,Credit Card
+ORD01221,CUST0237,Desk,Furniture,7,16253.39,2026-01-17,Aurangabad,Net Banking
+ORD01222,CUST0430,Chair,Furniture,3,9686.45,2025-09-02,Aurangabad,Credit Card
+ORD01223,CUST0465,Mouse,Accessories,6,691.13,2025-12-29,Nagpur,Debit Card
+ORD01224,CUST0479,Desk,Furniture,3,17806.26,2025-07-13,Pune,UPI
+ORD01225,CUST0475,Keyboard,Accessories,2,1014.4,2025-04-25,Nagpur,Debit Card
+ORD01226,CUST0278,Mouse,Accessories,6,1638.59,2025-07-16,Nagpur,UPI
+ORD01227,CUST0317,Laptop,Electronics,4,79506.57,2025-09-09,Nagpur,Net Banking
+ORD01228,CUST0382,Mouse,Accessories,7,2481.08,2026-01-09,Nagpur,UPI
+ORD01229,CUST0159,Mobile,Electronics,2,14627.95,2026-04-19,Nashik,Cash
+ORD01230,CUST0307,Headphones,Accessories,6,2009.51,2026-04-10,Pune,Cash
+ORD01231,CUST0180,Monitor,Electronics,5,29970.0,2026-01-11,Mumbai,Net Banking
+ORD01232,CUST0092,Desk,Furniture,7,9955.82,2025-06-30,Aurangabad,UPI
+ORD01233,CUST0487,Mouse,Accessories,3,1704.05,2026-03-20,Mumbai,Cash
+ORD01234,CUST0199,Desk,Furniture,4,16851.2,2025-01-26,Pune,Credit Card
+ORD01235,CUST0382,Desk,Furniture,3,5210.78,2026-05-24,Nagpur,Net Banking
+ORD01236,CUST0432,Headphones,Accessories,3,1153.73,2025-01-27,Nashik,Cash
+ORD01237,CUST0461,Laptop,Electronics,5,81849.22,2026-05-08,Nashik,Cash
+ORD01238,CUST0172,Laptop,Electronics,5,74702.76,2026-05-06,Mumbai,UPI
+ORD01239,CUST0224,Headphones,Accessories,2,2110.15,2025-06-29,Nagpur,UPI
+ORD01240,CUST0348,Laptop,Electronics,6,78177.14,2026-03-03,Mumbai,UPI
+ORD01241,CUST0438,Chair,Furniture,3,2902.22,2026-01-29,Aurangabad,Debit Card
+ORD01242,CUST0292,Monitor,Electronics,6,8596.58,2025-07-10,Nagpur,Debit Card
+ORD01243,CUST0376,Mouse,Accessories,6,1765.59,2026-05-04,Mumbai,Credit Card
+ORD01244,CUST0457,Keyboard,Accessories,3,2541.72,2026-04-28,Nagpur,Debit Card
+ORD01245,CUST0390,Mouse,Accessories,7,2342.28,2026-02-06,Nashik,UPI
+ORD01246,CUST0209,Mouse,Accessories,5,2101.97,2025-08-21,Nashik,Debit Card
+ORD01247,CUST0016,Monitor,Electronics,1,10270.28,2026-05-25,Aurangabad,Credit Card
+ORD01248,CUST0443,Keyboard,Accessories,3,1897.98,2026-09-02,Mumbai,Debit Card
+ORD01249,CUST0022,Headphones,Accessories,6,1920.64,2026-01-17,Pune,Credit Card
+ORD01250,CUST0499,Mouse,Accessories,6,1614.14,2025-01-20,Pune,Debit Card
+ORD01251,CUST0261,Mobile,Electronics,5,22781.39,2026-04-17,Nagpur,Cash
+ORD01252,CUST0109,Keyboard,Accessories,5,1313.53,2026-06-15,Aurangabad,Debit Card
+ORD01253,CUST0452,Laptop,Electronics,6,52557.83,2025-06-24,Mumbai,Cash
+ORD01254,CUST0390,Monitor,Electronics,5,11387.5,2025-02-25,Nashik,Credit Card
+ORD01255,CUST0145,Desk,Furniture,7,11866.29,2025-10-08,Mumbai,Net Banking
+ORD01256,CUST0490,Laptop,Electronics,1,62349.4,2025-10-24,Nagpur,Credit Card
+ORD01257,CUST0155,Mobile,Electronics,3,26284.74,2025-08-28,Nagpur,Cash
+ORD01258,CUST0021,Chair,Furniture,4,4411.44,2026-03-13,Nagpur,UPI
+ORD01259,CUST0369,Chair,Furniture,2,7751.13,2025-09-09,Nagpur,Credit Card
+ORD01260,CUST0178,Monitor,Electronics,2,12209.63,2025-04-15,Nashik,Net Banking
+ORD01261,CUST0449,Headphones,Accessories,2,3986.16,2026-03-16,Mumbai,Credit Card
+ORD01262,CUST0095,Mouse,Accessories,5,1330.8,2026-04-11,Mumbai,Cash
+ORD01263,CUST0064,Keyboard,Accessories,7,1113.71,2025-01-29,Mumbai,Net Banking
+ORD01264,CUST0193,Monitor,Electronics,7,25065.21,2025-11-10,Pune,Cash
+ORD01265,CUST0462,Mobile,Electronics,7,42299.47,2026-08-15,Aurangabad,UPI
+ORD01266,CUST0409,Laptop,Electronics,5,69040.02,2026-08-17,Pune,UPI
+ORD01267,CUST0006,Laptop,Electronics,4,71321.29,2025-07-22,Nashik,UPI
+ORD01268,CUST0366,Headphones,Accessories,2,4234.94,2025-02-28,Nashik,UPI
+ORD01269,CUST0024,Mouse,Accessories,7,642.2,2025-02-17,Pune,UPI
+ORD01270,CUST0406,Laptop,Electronics,2,74550.38,2026-06-08,Mumbai,Net Banking
+ORD01271,CUST0238,Headphones,Accessories,2,4219.92,2025-09-15,Mumbai,Debit Card
+ORD01272,CUST0269,Laptop,Electronics,5,45234.0,2025-10-13,Pune,Credit Card
+ORD01273,CUST0257,Mouse,Accessories,6,684.02,2026-09-05,Aurangabad,Debit Card
+ORD01274,CUST0266,Desk,Furniture,2,13043.27,2025-04-25,Nashik,Cash
+ORD01275,CUST0067,Monitor,Electronics,1,22762.25,2026-02-09,Pune,Cash
+ORD01276,CUST0054,Desk,Furniture,6,4772.83,2026-04-19,Mumbai,Net Banking
+ORD01277,CUST0072,Desk,Furniture,6,5979.51,2026-08-21,Nashik,Debit Card
+ORD01278,CUST0049,Monitor,Electronics,3,8447.39,2026-02-09,Nagpur,Net Banking
+ORD01279,CUST0394,Laptop,Electronics,2,72315.79,2025-02-06,Pune,Net Banking
+ORD01280,CUST0105,Monitor,Electronics,1,20181.21,2025-10-16,Nagpur,Net Banking
+ORD01281,CUST0380,Desk,Furniture,1,4004.4,2025-09-10,Mumbai,Net Banking
+ORD01282,CUST0184,Desk,Furniture,1,16776.16,2026-07-20,Nagpur,Net Banking
+ORD01283,CUST0410,Keyboard,Accessories,2,1853.89,2026-02-07,Nagpur,Credit Card
+ORD01284,CUST0157,Monitor,Electronics,7,12454.29,2026-03-01,Aurangabad,UPI
+ORD01285,CUST0231,Keyboard,Accessories,7,1401.43,2026-08-09,Aurangabad,UPI
+ORD01286,CUST0154,Laptop,Electronics,2,55196.04,2025-01-16,Aurangabad,Cash
+ORD01287,CUST0318,Mouse,Accessories,4,547.98,2025-10-26,Nagpur,UPI
+ORD01288,CUST0438,Mobile,Electronics,4,18424.64,2025-08-21,Nashik,Credit Card
+ORD01289,CUST0436,Laptop,Electronics,6,68659.51,2025-10-18,Pune,Debit Card
+ORD01290,CUST0269,Chair,Furniture,1,5607.57,2025-10-27,Mumbai,Cash
+ORD01291,CUST0103,Mobile,Electronics,7,18802.17,2025-11-05,Pune,Credit Card
+ORD01292,CUST0073,Monitor,Electronics,5,17204.4,2025-12-31,Mumbai,UPI
+ORD01293,CUST0108,Keyboard,Accessories,4,2585.86,2025-02-03,Mumbai,Net Banking
+ORD01294,CUST0458,Laptop,Electronics,7,52927.16,2025-07-16,Pune,Net Banking
+ORD01295,CUST0442,Mouse,Accessories,6,1054.9,2025-11-01,Aurangabad,Net Banking
+ORD01296,CUST0260,Chair,Furniture,6,10476.31,2025-08-10,Mumbai,Debit Card
+ORD01297,CUST0227,Headphones,Accessories,3,3230.05,2025-11-03,Mumbai,Debit Card
+ORD01298,CUST0001,Desk,Furniture,1,11694.81,2026-09-08,Pune,Credit Card
+ORD01299,CUST0218,Chair,Furniture,5,7731.09,2026-01-05,Mumbai,Cash
+ORD01300,CUST0486,Laptop,Electronics,5,71836.85,2026-02-02,Pune,Credit Card
+ORD01301,CUST0445,Monitor,Electronics,3,8480.03,2025-07-31,Mumbai,Debit Card
+ORD01302,CUST0089,Keyboard,Accessories,2,3161.21,2026-02-28,Aurangabad,UPI
+ORD01303,CUST0280,Desk,Furniture,3,13385.1,2025-07-07,Pune,UPI
+ORD01304,CUST0465,Mouse,Accessories,2,522.64,2025-08-21,Mumbai,Cash
+ORD01305,CUST0463,Chair,Furniture,7,4847.63,2026-01-30,Nagpur,Net Banking
+ORD01306,CUST0079,Desk,Furniture,6,16309.34,2025-05-05,Pune,Cash
+ORD01307,CUST0407,Headphones,Accessories,1,2755.55,2025-08-10,Aurangabad,Net Banking
+ORD01308,CUST0163,Mobile,Electronics,1,59111.54,2025-03-24,Nashik,Debit Card
+ORD01309,CUST0116,Keyboard,Accessories,6,2805.99,2025-10-27,Nagpur,Credit Card
+ORD01310,CUST0193,Monitor,Electronics,5,23490.05,2025-07-27,Nagpur,Debit Card
+ORD01311,CUST0225,Chair,Furniture,7,7902.27,2025-02-14,Mumbai,Credit Card
+ORD01312,CUST0245,Headphones,Accessories,7,2420.28,2026-01-28,Nagpur,Debit Card
+ORD01313,CUST0139,Monitor,Electronics,5,7217.02,2026-08-08,Nashik,UPI
+ORD01314,CUST0317,Monitor,Electronics,5,16515.6,2026-08-09,Pune,Credit Card
+ORD01315,CUST0251,Mouse,Accessories,4,1469.64,2025-09-21,Pune,UPI
+ORD01316,CUST0449,Headphones,Accessories,4,2966.27,2026-08-06,Nashik,Credit Card
+ORD01317,CUST0034,Desk,Furniture,1,12371.31,2025-12-19,Nashik,UPI
+ORD01318,CUST0355,Chair,Furniture,5,9253.43,2025-01-31,Nagpur,UPI
+ORD01319,CUST0463,Keyboard,Accessories,5,2455.95,2026-07-12,Mumbai,Cash
+ORD01320,CUST0221,Keyboard,Accessories,1,2395.66,2026-06-19,Aurangabad,Cash
+ORD01321,CUST0317,Laptop,Electronics,4,57470.86,2025-12-15,Nagpur,Cash
+ORD01322,CUST0308,Headphones,Accessories,7,3234.63,2025-01-07,Mumbai,Debit Card
+ORD01323,CUST0309,Chair,Furniture,6,3060.27,2026-02-15,Mumbai,UPI
+ORD01324,CUST0211,Mouse,Accessories,6,1225.61,2025-04-26,Pune,Cash
+ORD01325,CUST0429,Monitor,Electronics,1,22379.98,2025-11-25,Mumbai,Cash
+ORD01326,CUST0356,Mobile,Electronics,4,38135.15,2025-01-31,Pune,UPI
+ORD01327,CUST0063,Desk,Furniture,6,14975.32,2025-02-03,Mumbai,UPI
+ORD01328,CUST0312,Laptop,Electronics,6,68216.27,2025-05-26,Aurangabad,Cash
+ORD01329,CUST0496,Desk,Furniture,4,6558.19,2026-09-23,Aurangabad,Cash
+ORD01330,CUST0223,Headphones,Accessories,6,2121.72,2026-01-14,Mumbai,UPI
+ORD01331,CUST0481,Keyboard,Accessories,2,3253.24,2026-05-24,Nagpur,Cash
+ORD01332,CUST0067,Desk,Furniture,6,9859.43,2026-04-23,Nashik,Cash
+ORD01333,CUST0146,Keyboard,Accessories,4,1064.13,2025-01-29,Mumbai,Net Banking
+ORD01334,CUST0349,Monitor,Electronics,7,27513.43,2025-06-14,Mumbai,Debit Card
+ORD01335,CUST0347,Chair,Furniture,6,8344.3,2026-01-08,Aurangabad,Debit Card
+ORD01336,CUST0181,Mouse,Accessories,5,1434.96,2025-12-18,Nagpur,Net Banking
+ORD01337,CUST0291,Desk,Furniture,2,12092.85,2025-07-03,Nagpur,UPI
+ORD01338,CUST0186,Headphones,Accessories,6,2178.57,2026-07-10,Aurangabad,Cash
+ORD01339,CUST0374,Monitor,Electronics,5,16673.06,2026-06-17,Pune,Debit Card
+ORD01340,CUST0035,Keyboard,Accessories,5,2854.12,2025-05-05,Pune,Net Banking
+ORD01341,CUST0126,Chair,Furniture,4,3502.87,2025-06-04,Nashik,Credit Card
+ORD01342,CUST0428,Mobile,Electronics,2,24554.91,2026-04-25,Pune,Cash
+ORD01343,CUST0293,Laptop,Electronics,7,79163.55,2026-01-14,Pune,UPI
+ORD01344,CUST0412,Chair,Furniture,1,3101.19,2025-03-04,Aurangabad,Debit Card
+ORD01345,CUST0333,Mobile,Electronics,4,30727.4,2026-06-01,Aurangabad,Credit Card
+ORD01346,CUST0420,Mouse,Accessories,6,1655.39,2025-02-06,Nashik,Debit Card
+ORD01347,CUST0445,Monitor,Electronics,4,29609.13,2026-09-09,Nagpur,Debit Card
+ORD01348,CUST0053,Desk,Furniture,3,15567.44,2025-05-07,Mumbai,Net Banking
+ORD01349,CUST0065,Desk,Furniture,1,5404.61,2026-04-16,Nagpur,UPI
+ORD01350,CUST0033,Chair,Furniture,3,10943.76,2025-02-13,Aurangabad,Net Banking
+ORD01351,CUST0388,Laptop,Electronics,7,71020.54,2026-09-30,Mumbai,Credit Card
+ORD01352,CUST0454,Keyboard,Accessories,3,1471.43,2025-07-11,Nashik,Net Banking
+ORD01353,CUST0069,Keyboard,Accessories,5,3207.88,2026-04-26,Pune,Credit Card
+ORD01354,CUST0477,Mouse,Accessories,7,1769.68,2026-01-28,Pune,Net Banking
+ORD01355,CUST0085,Mobile,Electronics,3,45978.75,2025-01-20,Nagpur,Net Banking
+ORD01356,CUST0394,Keyboard,Accessories,3,2604.17,2026-07-29,Nashik,Cash
+ORD01357,CUST0002,Headphones,Accessories,2,4792.9,2025-09-20,Aurangabad,Cash
+ORD01358,CUST0484,Mobile,Electronics,2,29122.41,2025-01-24,Mumbai,Debit Card
+ORD01359,CUST0167,Laptop,Electronics,6,48436.36,2025-07-27,Nagpur,UPI
+ORD01360,CUST0072,Headphones,Accessories,6,1578.59,2025-11-12,Pune,Cash
+ORD01361,CUST0341,Laptop,Electronics,1,81435.72,2025-08-09,Nagpur,UPI
+ORD01362,CUST0466,Laptop,Electronics,6,61531.7,2025-10-28,Aurangabad,UPI
+ORD01363,CUST0419,Headphones,Accessories,5,2082.02,2026-06-18,Nagpur,Net Banking
+ORD01364,CUST0401,Mobile,Electronics,2,22140.05,2026-07-15,Aurangabad,Credit Card
+ORD01365,CUST0161,Chair,Furniture,2,2856.78,2026-03-19,Nagpur,Debit Card
+ORD01366,CUST0275,Laptop,Electronics,3,48504.92,2026-04-09,Mumbai,Net Banking
+ORD01367,CUST0431,Headphones,Accessories,7,2592.5,2025-03-25,Aurangabad,Credit Card
+ORD01368,CUST0122,Keyboard,Accessories,1,3161.83,2026-04-18,Aurangabad,Net Banking
+ORD01369,CUST0394,Mouse,Accessories,6,1318.66,2026-05-01,Aurangabad,Cash
+ORD01370,CUST0346,Desk,Furniture,3,5598.58,2025-03-26,Aurangabad,Debit Card
+ORD01371,CUST0052,Mouse,Accessories,5,1442.63,2026-01-23,Aurangabad,Credit Card
+ORD01372,CUST0330,Headphones,Accessories,4,2362.69,2025-09-11,Nagpur,Debit Card
+ORD01373,CUST0343,Keyboard,Accessories,6,2280.19,2026-01-29,Nashik,UPI
+ORD01374,CUST0364,Keyboard,Accessories,7,3024.97,2026-03-28,Mumbai,Cash
+ORD01375,CUST0169,Mouse,Accessories,6,1430.27,2026-05-14,Pune,Debit Card
+ORD01376,CUST0340,Mouse,Accessories,4,1451.98,2026-04-04,Nagpur,Debit Card
+ORD01377,CUST0125,Mouse,Accessories,3,744.2,2025-08-02,Mumbai,UPI
+ORD01378,CUST0206,Monitor,Electronics,4,26446.96,2026-03-22,Nashik,Debit Card
+ORD01379,CUST0058,Chair,Furniture,2,5979.06,2025-11-14,Pune,Credit Card
+ORD01380,CUST0344,Chair,Furniture,6,7491.18,2025-06-08,Nashik,Debit Card
+ORD01381,CUST0196,Mouse,Accessories,5,956.42,2026-06-11,Mumbai,UPI
+ORD01382,CUST0327,Headphones,Accessories,5,933.77,2025-12-18,Aurangabad,Net Banking
+ORD01383,CUST0444,Headphones,Accessories,4,2630.12,2025-02-18,Pune,UPI
+ORD01384,CUST0189,Mouse,Accessories,7,895.62,2025-08-02,Nagpur,Credit Card
+ORD01385,CUST0076,Keyboard,Accessories,4,3189.75,2026-03-27,Aurangabad,Net Banking
+ORD01386,CUST0110,Mobile,Electronics,5,49266.88,2025-03-06,Nagpur,Net Banking
+ORD01387,CUST0424,Chair,Furniture,7,2725.13,2026-09-08,Mumbai,Credit Card
+ORD01388,CUST0022,Headphones,Accessories,5,3116.33,2026-06-10,Nagpur,Credit Card
+ORD01389,CUST0224,Mouse,Accessories,4,855.39,2025-10-28,Nagpur,Credit Card
+ORD01390,CUST0016,Mouse,Accessories,3,1915.75,2026-02-18,Aurangabad,Debit Card
+ORD01391,CUST0290,Headphones,Accessories,3,4218.18,2025-10-27,Nagpur,Cash
+ORD01392,CUST0065,Chair,Furniture,2,8552.53,2025-05-05,Nashik,UPI
+ORD01393,CUST0289,Mouse,Accessories,1,640.93,2025-02-19,Pune,Cash
+ORD01394,CUST0239,Desk,Furniture,4,6469.63,2026-01-24,Pune,Debit Card
+ORD01395,CUST0492,Mobile,Electronics,2,25577.91,2025-05-18,Mumbai,Credit Card
+ORD01396,CUST0393,Chair,Furniture,5,7178.75,2026-09-07,Mumbai,Cash
+ORD01397,CUST0195,Chair,Furniture,2,4001.48,2026-04-20,Aurangabad,Net Banking
+ORD01398,CUST0043,Desk,Furniture,1,12239.19,2026-09-11,Mumbai,Credit Card
+ORD01399,CUST0268,Laptop,Electronics,6,46101.9,2026-03-24,Nagpur,UPI
+ORD01400,CUST0059,Headphones,Accessories,1,2881.29,2026-06-23,Aurangabad,Cash
+ORD01401,CUST0103,Monitor,Electronics,6,7628.22,2026-03-26,Pune,Debit Card
+ORD01402,CUST0399,Mobile,Electronics,6,54069.44,2025-10-25,Nashik,Debit Card
+ORD01403,CUST0069,Headphones,Accessories,5,1815.06,2026-05-06,Pune,Debit Card
+ORD01404,CUST0481,Headphones,Accessories,4,2880.55,2025-03-09,Nashik,UPI
+ORD01405,CUST0314,Mobile,Electronics,2,39729.31,2026-02-18,Nagpur,Net Banking
+ORD01406,CUST0389,Mobile,Electronics,6,24645.14,2026-07-11,Nashik,Credit Card
+ORD01407,CUST0352,Headphones,Accessories,1,3860.86,2026-06-11,Mumbai,UPI
+ORD01408,CUST0281,Monitor,Electronics,4,25846.19,2025-04-19,Nagpur,Net Banking
+ORD01409,CUST0322,Laptop,Electronics,7,46837.48,2025-03-14,Aurangabad,Debit Card
+ORD01410,CUST0124,Headphones,Accessories,6,1622.01,2025-07-18,Pune,UPI
+ORD01411,CUST0115,Laptop,Electronics,4,54592.42,2025-12-30,Mumbai,Debit Card
+ORD01412,CUST0328,Chair,Furniture,7,9081.04,2026-06-20,Nagpur,Credit Card
+ORD01413,CUST0400,Headphones,Accessories,2,4172.52,2026-07-25,Pune,Credit Card
+ORD01414,CUST0133,Monitor,Electronics,2,22350.87,2025-02-06,Nashik,UPI
+ORD01415,CUST0386,Chair,Furniture,5,5796.79,2025-06-02,Nashik,Credit Card
+ORD01416,CUST0229,Monitor,Electronics,6,16895.21,2025-01-30,Mumbai,Debit Card
+ORD01417,CUST0401,Desk,Furniture,4,5053.97,2025-09-27,Nagpur,UPI
+ORD01418,CUST0155,Keyboard,Accessories,7,1135.67,2025-01-10,Aurangabad,Credit Card
+ORD01419,CUST0080,Monitor,Electronics,3,22970.81,2025-05-24,Mumbai,Cash
+ORD01420,CUST0387,Keyboard,Accessories,1,2438.42,2025-07-03,Nagpur,Debit Card
+ORD01421,CUST0149,Mouse,Accessories,3,402.97,2026-04-18,Nashik,Credit Card
+ORD01422,CUST0498,Mouse,Accessories,2,786.25,2026-09-13,Nagpur,Debit Card
+ORD01423,CUST0182,Chair,Furniture,3,4022.59,2025-01-09,Nagpur,Net Banking
+ORD01424,CUST0251,Desk,Furniture,1,15583.5,2025-12-12,Nagpur,UPI
+ORD01425,CUST0313,Headphones,Accessories,5,2147.86,2026-01-01,Pune,Credit Card
+ORD01426,CUST0190,Monitor,Electronics,4,18115.04,2026-09-01,Nagpur,Cash
+ORD01427,CUST0242,Desk,Furniture,5,17487.31,2025-10-26,Aurangabad,Net Banking
+ORD01428,CUST0286,Mouse,Accessories,1,1577.49,2025-08-29,Aurangabad,Net Banking
+ORD01429,CUST0032,Headphones,Accessories,7,4184.8,2025-11-21,Nashik,Cash
+ORD01430,CUST0060,Monitor,Electronics,5,10597.86,2025-12-31,Nashik,Cash
+ORD01431,CUST0073,Keyboard,Accessories,4,2535.05,2026-09-21,Aurangabad,UPI
+ORD01432,CUST0392,Mobile,Electronics,1,48003.44,2026-07-03,Aurangabad,Debit Card
+ORD01433,CUST0461,Mobile,Electronics,1,41305.12,2025-12-12,Pune,Debit Card
+ORD01434,CUST0030,Chair,Furniture,7,10321.28,2025-04-11,Nashik,Debit Card
+ORD01435,CUST0352,Headphones,Accessories,7,4905.39,2025-11-27,Aurangabad,Debit Card
+ORD01436,CUST0067,Laptop,Electronics,5,78545.49,2026-07-17,Pune,Net Banking
+ORD01437,CUST0395,Keyboard,Accessories,2,1027.02,2025-12-30,Aurangabad,UPI
+ORD01438,CUST0087,Desk,Furniture,3,10383.79,2025-08-24,Mumbai,Cash
+ORD01439,CUST0139,Headphones,Accessories,1,4973.41,2025-08-24,Aurangabad,Credit Card
+ORD01440,CUST0457,Mouse,Accessories,2,784.22,2025-07-02,Aurangabad,Credit Card
+ORD01441,CUST0202,Monitor,Electronics,4,7128.79,2026-04-26,Nagpur,Net Banking
+ORD01442,CUST0499,Chair,Furniture,6,6188.46,2025-12-05,Aurangabad,UPI
+ORD01443,CUST0287,Mouse,Accessories,1,885.56,2025-10-06,Nashik,Debit Card
+ORD01444,CUST0216,Keyboard,Accessories,2,3077.38,2025-12-15,Nagpur,UPI
+ORD01445,CUST0132,Mobile,Electronics,1,11911.27,2026-08-23,Pune,Debit Card
+ORD01446,CUST0286,Laptop,Electronics,2,80472.24,2026-06-02,Nagpur,Debit Card
+ORD01447,CUST0440,Mouse,Accessories,3,639.93,2026-08-15,Nashik,Net Banking
+ORD01448,CUST0167,Mouse,Accessories,7,1370.78,2026-07-11,Nagpur,UPI
+ORD01449,CUST0012,Desk,Furniture,3,5910.58,2025-08-02,Aurangabad,Cash
+ORD01450,CUST0026,Laptop,Electronics,3,52319.56,2025-01-09,Pune,Net Banking
+ORD01451,CUST0062,Headphones,Accessories,4,3316.29,2026-02-23,Mumbai,Net Banking
+ORD01452,CUST0035,Laptop,Electronics,1,52675.77,2026-07-02,Pune,Cash
+ORD01453,CUST0059,Laptop,Electronics,5,48331.57,2026-08-27,Pune,Debit Card
+ORD01454,CUST0401,Mobile,Electronics,4,22075.42,2025-11-11,Aurangabad,UPI
+ORD01455,CUST0018,Chair,Furniture,6,3130.36,2025-02-02,Pune,Cash
+ORD01456,CUST0309,Laptop,Electronics,1,83898.49,2026-01-24,Nagpur,UPI
+ORD01457,CUST0215,Mouse,Accessories,1,1482.58,2025-01-15,Nagpur,UPI
+ORD01458,CUST0070,Keyboard,Accessories,4,1253.75,2025-12-20,Nashik,Net Banking
+ORD01459,CUST0135,Headphones,Accessories,6,2433.33,2026-07-20,Aurangabad,UPI
+ORD01460,CUST0490,Chair,Furniture,1,5993.28,2025-03-24,Aurangabad,Debit Card
+ORD01461,CUST0309,Monitor,Electronics,1,15801.08,2025-11-03,Mumbai,UPI
+ORD01462,CUST0477,Headphones,Accessories,4,3932.02,2025-09-21,Nashik,UPI
+ORD01463,CUST0334,Laptop,Electronics,1,79526.06,2025-10-24,Pune,UPI
+ORD01464,CUST0028,Laptop,Electronics,4,72475.93,2025-08-22,Pune,UPI
+ORD01465,CUST0494,Monitor,Electronics,1,14310.32,2025-11-22,Mumbai,Net Banking
+ORD01466,CUST0003,Laptop,Electronics,7,49665.84,2025-12-09,Pune,UPI
+ORD01467,CUST0167,Desk,Furniture,5,14151.62,2025-07-08,Mumbai,UPI
+ORD01468,CUST0165,Keyboard,Accessories,6,3379.29,2025-06-08,Nagpur,Cash
+ORD01469,CUST0435,Monitor,Electronics,2,17235.81,2026-03-19,Pune,Debit Card
+ORD01470,CUST0079,Laptop,Electronics,6,70606.85,2025-03-03,Mumbai,Debit Card
+ORD01471,CUST0345,Mouse,Accessories,5,2001.26,2026-04-14,Mumbai,Debit Card
+ORD01472,CUST0460,Desk,Furniture,6,15265.92,2026-04-15,Mumbai,Debit Card
+ORD01473,CUST0100,Keyboard,Accessories,3,1492.49,2026-06-24,Nashik,UPI
+ORD01474,CUST0049,Mobile,Electronics,4,12157.05,2025-10-16,Mumbai,Cash
+ORD01475,CUST0152,Mouse,Accessories,7,1816.54,2025-01-04,Nashik,Net Banking
+ORD01476,CUST0171,Headphones,Accessories,2,4512.09,2026-01-01,Aurangabad,Debit Card
+ORD01477,CUST0320,Keyboard,Accessories,5,1988.57,2026-09-13,Mumbai,Cash
+ORD01478,CUST0350,Keyboard,Accessories,5,1889.32,2026-09-20,Nashik,UPI
+ORD01479,CUST0393,Mobile,Electronics,3,31277.2,2025-05-25,Aurangabad,Credit Card
+ORD01480,CUST0354,Keyboard,Accessories,5,1740.21,2025-08-18,Aurangabad,Credit Card
+ORD01481,CUST0012,Mobile,Electronics,1,36390.82,2025-09-06,Aurangabad,Debit Card
+ORD01482,CUST0331,Laptop,Electronics,5,74121.37,2025-05-07,Pune,Debit Card
+ORD01483,CUST0065,Headphones,Accessories,2,3302.94,2026-05-16,Nagpur,Cash
+ORD01484,CUST0420,Laptop,Electronics,2,52793.54,2025-03-29,Nashik,Credit Card
+ORD01485,CUST0385,Keyboard,Accessories,1,1863.66,2025-10-30,Nagpur,Debit Card
+ORD01486,CUST0075,Monitor,Electronics,7,29764.69,2025-10-22,Pune,Credit Card
+ORD01487,CUST0212,Mobile,Electronics,4,37939.68,2025-11-12,Pune,UPI
+ORD01488,CUST0074,Laptop,Electronics,6,60830.67,2026-03-10,Pune,UPI
+ORD01489,CUST0463,Laptop,Electronics,1,78842.02,2025-11-30,Pune,Credit Card
+ORD01490,CUST0375,Chair,Furniture,3,8187.53,2025-09-02,Aurangabad,UPI
+ORD01491,CUST0139,Headphones,Accessories,2,2900.25,2025-08-11,Nagpur,UPI
+ORD01492,CUST0098,Keyboard,Accessories,4,1945.03,2025-10-07,Aurangabad,UPI
+ORD01493,CUST0138,Laptop,Electronics,4,50837.43,2025-12-29,Nashik,Debit Card
+ORD01494,CUST0057,Headphones,Accessories,6,1902.2,2025-11-07,Mumbai,Credit Card
+ORD01495,CUST0235,Keyboard,Accessories,4,3242.21,2026-09-06,Nashik,Net Banking
+ORD01496,CUST0410,Keyboard,Accessories,6,1685.83,2025-05-25,Pune,Cash
+ORD01497,CUST0312,Chair,Furniture,3,8852.65,2025-02-24,Aurangabad,Credit Card
+ORD01498,CUST0283,Monitor,Electronics,7,11077.14,2026-02-14,Nashik,Cash
+ORD01499,CUST0084,Keyboard,Accessories,6,1167.71,2025-11-19,Pune,UPI
+ORD01500,CUST0469,Monitor,Electronics,5,21173.92,2026-09-09,Mumbai,UPI
+ORD01501,CUST0088,Chair,Furniture,6,4444.84,2025-10-24,Nashik,UPI
+ORD01502,CUST0179,Headphones,Accessories,3,4639.0,2026-08-08,Aurangabad,Debit Card
+ORD01503,CUST0413,Mobile,Electronics,1,34109.64,2026-04-02,Mumbai,Cash
+ORD01504,CUST0443,Headphones,Accessories,4,744.4,2025-03-30,Nashik,Debit Card
+ORD01505,CUST0361,Chair,Furniture,4,10464.47,2025-04-29,Pune,Cash
+ORD01506,CUST0401,Mobile,Electronics,4,11403.5,2025-01-24,Aurangabad,Credit Card
+ORD01507,CUST0035,Mouse,Accessories,2,1606.18,2026-06-09,Pune,Cash
+ORD01508,CUST0018,Keyboard,Accessories,3,1288.46,2026-04-11,Nagpur,Debit Card
+ORD01509,CUST0096,Monitor,Electronics,6,8364.62,2025-09-07,Nagpur,Debit Card
+ORD01510,CUST0135,Desk,Furniture,6,5212.95,2025-09-07,Aurangabad,Net Banking
+ORD01511,CUST0098,Headphones,Accessories,4,2770.99,2025-05-15,Aurangabad,UPI
+ORD01512,CUST0168,Mobile,Electronics,3,45984.39,2026-07-25,Aurangabad,Net Banking
+ORD01513,CUST0429,Desk,Furniture,7,17874.42,2026-02-16,Pune,Cash
+ORD01514,CUST0399,Headphones,Accessories,3,3399.68,2026-05-30,Nagpur,UPI
+ORD01515,CUST0218,Mobile,Electronics,7,20221.11,2026-08-23,Nashik,Net Banking
+ORD01516,CUST0261,Mouse,Accessories,5,1889.56,2025-04-14,Aurangabad,Cash
+ORD01517,CUST0039,Keyboard,Accessories,5,3076.12,2025-02-13,Mumbai,Cash
+ORD01518,CUST0355,Laptop,Electronics,7,78837.96,2025-04-11,Pune,Net Banking
+ORD01519,CUST0444,Keyboard,Accessories,2,2637.21,2025-01-07,Nashik,Cash
+ORD01520,CUST0266,Keyboard,Accessories,3,2068.47,2026-03-29,Nagpur,Debit Card
+ORD01521,CUST0493,Monitor,Electronics,2,15705.65,2026-04-17,Aurangabad,UPI
+ORD01522,CUST0055,Desk,Furniture,5,6580.02,2026-01-18,Aurangabad,Net Banking
+ORD01523,CUST0374,Mobile,Electronics,5,30152.44,2025-02-13,Mumbai,Credit Card
+ORD01524,CUST0219,Mobile,Electronics,1,35460.46,2026-09-05,Nashik,Credit Card
+ORD01525,CUST0423,Chair,Furniture,6,6100.95,2025-06-19,Nashik,Credit Card
+ORD01526,CUST0169,Laptop,Electronics,4,73552.37,2025-04-07,Nashik,Net Banking
+ORD01527,CUST0498,Headphones,Accessories,7,4463.61,2025-08-02,Nashik,Credit Card
+ORD01528,CUST0143,Mobile,Electronics,7,57735.25,2026-02-13,Nashik,Debit Card
+ORD01529,CUST0252,Laptop,Electronics,4,72552.34,2026-08-07,Nagpur,Debit Card
+ORD01530,CUST0460,Mouse,Accessories,1,1253.02,2026-05-04,Nagpur,UPI
+ORD01531,CUST0442,Laptop,Electronics,4,58127.12,2025-09-27,Aurangabad,Cash
+ORD01532,CUST0254,Laptop,Electronics,6,58927.85,2025-10-30,Pune,Debit Card
+ORD01533,CUST0460,Mouse,Accessories,4,583.91,2026-08-28,Aurangabad,Net Banking
+ORD01534,CUST0180,Mobile,Electronics,5,20283.35,2025-10-04,Mumbai,Credit Card
+ORD01535,CUST0062,Monitor,Electronics,5,27266.8,2025-06-28,Pune,UPI
+ORD01536,CUST0487,Laptop,Electronics,3,56371.95,2026-03-27,Nagpur,UPI
+ORD01537,CUST0182,Mobile,Electronics,3,53786.29,2025-06-11,Mumbai,Net Banking
+ORD01538,CUST0232,Laptop,Electronics,4,79879.59,2026-03-28,Mumbai,Debit Card
+ORD01539,CUST0217,Desk,Furniture,6,6426.58,2025-05-01,Aurangabad,Credit Card
+ORD01540,CUST0138,Chair,Furniture,2,11774.32,2025-03-24,Mumbai,UPI
+ORD01541,CUST0210,Keyboard,Accessories,1,2452.86,2026-09-23,Mumbai,Cash
+ORD01542,CUST0067,Mobile,Electronics,3,47949.26,2026-01-20,Nashik,Debit Card
+ORD01543,CUST0232,Laptop,Electronics,2,67274.68,2025-12-12,Aurangabad,Net Banking
+ORD01544,CUST0081,Chair,Furniture,3,2522.91,2025-05-13,Pune,Credit Card
+ORD01545,CUST0076,Mobile,Electronics,2,46212.13,2026-02-11,Aurangabad,Cash
+ORD01546,CUST0105,Chair,Furniture,4,4512.43,2026-02-20,Nashik,Cash
+ORD01547,CUST0198,Desk,Furniture,6,10076.07,2025-11-09,Aurangabad,Credit Card
+ORD01548,CUST0268,Monitor,Electronics,7,17344.81,2025-04-11,Mumbai,UPI
+ORD01549,CUST0060,Keyboard,Accessories,7,2634.53,2025-03-17,Mumbai,Debit Card
+ORD01550,CUST0264,Laptop,Electronics,5,76314.31,2026-03-05,Mumbai,Cash
+ORD01551,CUST0457,Headphones,Accessories,1,1015.04,2025-05-29,Mumbai,Cash
+ORD01552,CUST0234,Monitor,Electronics,7,16456.52,2025-03-29,Nashik,Credit Card
+ORD01553,CUST0159,Chair,Furniture,1,11208.27,2025-11-30,Nashik,Debit Card
+ORD01554,CUST0195,Chair,Furniture,1,5484.88,2025-11-21,Aurangabad,Net Banking
+ORD01555,CUST0123,Keyboard,Accessories,5,2085.71,2026-03-24,Aurangabad,Debit Card
+ORD01556,CUST0419,Mobile,Electronics,6,21280.46,2026-06-05,Pune,Cash
+ORD01557,CUST0125,Mouse,Accessories,5,1331.01,2025-01-06,Nagpur,UPI
+ORD01558,CUST0381,Monitor,Electronics,1,13546.96,2025-07-09,Aurangabad,Credit Card
+ORD01559,CUST0220,Mouse,Accessories,2,1768.05,2026-09-23,Nagpur,Debit Card
+ORD01560,CUST0237,Monitor,Electronics,1,18740.06,2026-04-09,Pune,Debit Card
+ORD01561,CUST0461,Headphones,Accessories,2,3824.79,2025-08-01,Nagpur,Debit Card
+ORD01562,CUST0134,Headphones,Accessories,1,4348.9,2025-12-22,Mumbai,UPI
+ORD01563,CUST0431,Mobile,Electronics,6,57698.34,2026-05-17,Aurangabad,Debit Card
+ORD01564,CUST0201,Mouse,Accessories,1,2481.89,2026-01-24,Nagpur,Credit Card
+ORD01565,CUST0288,Chair,Furniture,1,2931.59,2026-08-03,Nagpur,UPI
+ORD01566,CUST0212,Keyboard,Accessories,4,1673.48,2025-06-07,Nagpur,Debit Card
+ORD01567,CUST0050,Mouse,Accessories,4,2210.7,2026-05-24,Nagpur,Cash
+ORD01568,CUST0488,Chair,Furniture,6,4918.2,2026-07-23,Pune,Debit Card
+ORD01569,CUST0230,Mouse,Accessories,1,2480.43,2025-08-21,Mumbai,Debit Card
+ORD01570,CUST0333,Mouse,Accessories,3,653.02,2026-06-28,Mumbai,Net Banking
+ORD01571,CUST0045,Laptop,Electronics,1,62679.09,2025-06-11,Nashik,Cash
+ORD01572,CUST0188,Headphones,Accessories,2,4616.79,2026-01-11,Pune,UPI
+ORD01573,CUST0133,Desk,Furniture,5,16284.48,2026-08-12,Nagpur,Cash
+ORD01574,CUST0021,Monitor,Electronics,7,8072.88,2026-08-27,Nagpur,Credit Card
+ORD01575,CUST0445,Mobile,Electronics,5,49319.51,2025-01-07,Pune,Debit Card
+ORD01576,CUST0090,Headphones,Accessories,2,1172.77,2026-04-27,Pune,Credit Card
+ORD01577,CUST0319,Chair,Furniture,6,8686.8,2026-04-30,Mumbai,UPI
+ORD01578,CUST0152,Monitor,Electronics,1,17319.42,2026-09-13,Mumbai,Cash
+ORD01579,CUST0452,Laptop,Electronics,2,58697.4,2025-04-03,Aurangabad,Cash
+ORD01580,CUST0152,Chair,Furniture,2,7372.75,2025-01-17,Mumbai,Cash
+ORD01581,CUST0146,Headphones,Accessories,2,4965.72,2025-07-16,Nagpur,Debit Card
+ORD01582,CUST0026,Mobile,Electronics,4,18581.88,2025-10-15,Nashik,Cash
+ORD01583,CUST0473,Chair,Furniture,5,7303.73,2026-08-16,Nagpur,UPI
+ORD01584,CUST0447,Keyboard,Accessories,2,3284.38,2025-06-07,Nagpur,Credit Card
+ORD01585,CUST0334,Desk,Furniture,2,15841.0,2026-09-10,Pune,Cash
+ORD01586,CUST0280,Headphones,Accessories,1,1759.9,2026-04-07,Mumbai,Net Banking
+ORD01587,CUST0179,Monitor,Electronics,2,26317.11,2026-08-16,Pune,Net Banking
+ORD01588,CUST0080,Laptop,Electronics,1,79162.22,2025-09-01,Nagpur,Cash
+ORD01589,CUST0293,Monitor,Electronics,7,12283.83,2025-03-24,Nashik,Credit Card
+ORD01590,CUST0177,Laptop,Electronics,1,82772.39,2025-03-17,Nashik,Credit Card
+ORD01591,CUST0466,Desk,Furniture,5,12053.75,2026-05-04,Nashik,Debit Card
+ORD01592,CUST0309,Headphones,Accessories,6,3646.91,2026-07-29,Pune,Credit Card
+ORD01593,CUST0450,Keyboard,Accessories,5,2397.9,2025-08-17,Nashik,UPI
+ORD01594,CUST0313,Laptop,Electronics,2,75304.58,2025-10-11,Nashik,Net Banking
+ORD01595,CUST0007,Desk,Furniture,7,15490.3,2026-08-30,Nagpur,Debit Card
+ORD01596,CUST0375,Mobile,Electronics,2,33950.92,2025-04-24,Nagpur,UPI
+ORD01597,CUST0283,Desk,Furniture,1,17534.33,2026-06-29,Aurangabad,UPI
+ORD01598,CUST0257,Desk,Furniture,5,13701.65,2025-06-12,Nashik,Credit Card
+ORD01599,CUST0154,Monitor,Electronics,6,29988.92,2026-05-09,Mumbai,Debit Card
+ORD01600,CUST0123,Desk,Furniture,7,5306.85,2025-06-21,Pune,UPI
+ORD01601,CUST0276,Headphones,Accessories,1,1014.78,2026-10-01,Mumbai,UPI
+ORD01602,CUST0080,Desk,Furniture,6,5478.47,2026-04-14,Nagpur,Net Banking
+ORD01603,CUST0055,Monitor,Electronics,2,9497.58,2025-07-14,Pune,Credit Card
+ORD01604,CUST0358,Headphones,Accessories,3,2792.74,2025-06-14,Pune,Cash
+ORD01605,CUST0091,Laptop,Electronics,7,50015.39,2025-07-12,Nashik,Cash
+ORD01606,CUST0426,Mouse,Accessories,7,887.34,2025-06-06,Nashik,Net Banking
+ORD01607,CUST0170,Mobile,Electronics,2,10143.57,2025-01-09,Nashik,Debit Card
+ORD01608,CUST0007,Chair,Furniture,2,8597.23,2026-08-06,Nashik,Credit Card
+ORD01609,CUST0186,Mobile,Electronics,2,44997.31,2026-03-01,Nagpur,Debit Card
+ORD01610,CUST0031,Mobile,Electronics,5,38970.67,2026-07-18,Mumbai,Debit Card
+ORD01611,CUST0226,Monitor,Electronics,2,9807.1,2026-08-16,Nagpur,UPI
+ORD01612,CUST0397,Mobile,Electronics,1,11184.61,2025-09-05,Nagpur,Net Banking
+ORD01613,CUST0298,Desk,Furniture,2,8746.45,2026-04-16,Nagpur,Cash
+ORD01614,CUST0050,Desk,Furniture,1,4359.85,2025-02-16,Aurangabad,Net Banking
+ORD01615,CUST0087,Laptop,Electronics,3,71426.35,2026-01-08,Aurangabad,Debit Card
+ORD01616,CUST0335,Mobile,Electronics,4,36046.0,2025-12-03,Aurangabad,UPI
+ORD01617,CUST0067,Monitor,Electronics,5,29052.2,2025-12-13,Nagpur,UPI
+ORD01618,CUST0213,Chair,Furniture,3,10893.55,2025-08-01,Mumbai,Cash
+ORD01619,CUST0413,Laptop,Electronics,6,55203.07,2026-04-06,Nagpur,Debit Card
+ORD01620,CUST0404,Mouse,Accessories,7,723.02,2025-11-02,Aurangabad,Net Banking
+ORD01621,CUST0006,Headphones,Accessories,3,1943.06,2026-02-13,Nashik,Credit Card
+ORD01622,CUST0218,Laptop,Electronics,5,50487.91,2026-03-14,Mumbai,Credit Card
+ORD01623,CUST0499,Mouse,Accessories,7,379.34,2025-03-06,Nashik,Credit Card
+ORD01624,CUST0331,Laptop,Electronics,1,68751.45,2026-07-23,Pune,Net Banking
+ORD01625,CUST0272,Chair,Furniture,2,5851.69,2025-01-18,Aurangabad,Net Banking
+ORD01626,CUST0443,Mouse,Accessories,3,1346.07,2025-12-24,Nashik,Credit Card
+ORD01627,CUST0387,Chair,Furniture,1,10977.58,2026-07-19,Aurangabad,UPI
+ORD01628,CUST0229,Chair,Furniture,1,5757.75,2025-06-28,Nashik,Cash
+ORD01629,CUST0249,Keyboard,Accessories,6,2258.68,2026-08-09,Mumbai,UPI
+ORD01630,CUST0312,Mobile,Electronics,4,16119.76,2026-09-19,Mumbai,Credit Card
+ORD01631,CUST0446,Chair,Furniture,4,4084.57,2025-10-05,Nashik,Credit Card
+ORD01632,CUST0303,Mouse,Accessories,4,640.39,2025-04-11,Nagpur,Net Banking
+ORD01633,CUST0442,Laptop,Electronics,3,70213.34,2025-01-25,Nagpur,UPI
+ORD01634,CUST0420,Mouse,Accessories,5,2149.27,2026-04-19,Nashik,Debit Card
+ORD01635,CUST0181,Keyboard,Accessories,4,1801.99,2025-01-14,Mumbai,UPI
+ORD01636,CUST0210,Chair,Furniture,1,6527.6,2025-03-24,Pune,UPI
+ORD01637,CUST0161,Mobile,Electronics,1,23756.54,2025-04-02,Nagpur,Cash
+ORD01638,CUST0289,Chair,Furniture,5,7655.54,2026-05-31,Nagpur,Net Banking
+ORD01639,CUST0106,Mobile,Electronics,6,14914.23,2026-01-27,Aurangabad,Cash
+ORD01640,CUST0008,Headphones,Accessories,7,4066.3,2026-01-17,Mumbai,UPI
+ORD01641,CUST0145,Desk,Furniture,5,9069.72,2025-07-15,Pune,Debit Card
+ORD01642,CUST0005,Laptop,Electronics,7,48936.38,2025-03-02,Mumbai,Debit Card
+ORD01643,CUST0044,Keyboard,Accessories,4,1975.3,2025-03-13,Nagpur,Cash
+ORD01644,CUST0009,Chair,Furniture,4,9885.23,2025-06-23,Nashik,Net Banking
+ORD01645,CUST0241,Mobile,Electronics,4,14074.2,2025-08-20,Nagpur,UPI
+ORD01646,CUST0443,Headphones,Accessories,2,1595.1,2025-09-22,Aurangabad,Cash
+ORD01647,CUST0133,Headphones,Accessories,5,4594.41,2026-09-07,Nagpur,Debit Card
+ORD01648,CUST0159,Desk,Furniture,6,15648.96,2026-02-16,Mumbai,Credit Card
+ORD01649,CUST0244,Mouse,Accessories,6,1162.2,2025-01-26,Mumbai,Cash
+ORD01650,CUST0292,Monitor,Electronics,7,29473.57,2025-10-25,Pune,Credit Card
+ORD01651,CUST0265,Mobile,Electronics,3,29746.68,2025-02-05,Nashik,UPI
+ORD01652,CUST0178,Laptop,Electronics,4,60226.52,2026-04-08,Pune,UPI
+ORD01653,CUST0291,Laptop,Electronics,5,47433.87,2026-01-05,Nagpur,Cash
+ORD01654,CUST0253,Chair,Furniture,1,9332.9,2025-10-17,Nagpur,Debit Card
+ORD01655,CUST0121,Mobile,Electronics,6,28740.16,2026-05-20,Mumbai,Cash
+ORD01656,CUST0358,Mobile,Electronics,5,41590.08,2026-01-08,Pune,Credit Card
+ORD01657,CUST0254,Monitor,Electronics,6,11370.94,2025-03-15,Nashik,Net Banking
+ORD01658,CUST0080,Monitor,Electronics,4,22271.86,2025-09-18,Mumbai,Credit Card
+ORD01659,CUST0423,Monitor,Electronics,3,27354.31,2025-06-25,Nagpur,Debit Card
+ORD01660,CUST0264,Headphones,Accessories,1,2409.64,2026-09-01,Aurangabad,Debit Card
+ORD01661,CUST0381,Chair,Furniture,2,5215.03,2025-02-20,Mumbai,Cash
+ORD01662,CUST0053,Chair,Furniture,6,4326.47,2025-11-18,Nagpur,Debit Card
+ORD01663,CUST0293,Mobile,Electronics,2,16175.31,2025-01-17,Aurangabad,UPI
+ORD01664,CUST0330,Chair,Furniture,7,7153.93,2026-08-23,Nashik,Cash
+ORD01665,CUST0385,Chair,Furniture,5,7804.12,2026-04-16,Pune,Debit Card
+ORD01666,CUST0431,Keyboard,Accessories,6,2785.14,2026-02-01,Nagpur,Credit Card
+ORD01667,CUST0292,Monitor,Electronics,5,12921.81,2026-05-23,Aurangabad,UPI
+ORD01668,CUST0201,Desk,Furniture,7,4782.82,2025-04-14,Mumbai,Debit Card
+ORD01669,CUST0175,Chair,Furniture,7,11010.05,2026-04-10,Nagpur,Credit Card
+ORD01670,CUST0496,Desk,Furniture,1,8749.52,2026-04-08,Mumbai,Debit Card
+ORD01671,CUST0394,Monitor,Electronics,1,12098.7,2025-02-19,Nashik,Credit Card
+ORD01672,CUST0101,Chair,Furniture,3,11958.18,2026-09-03,Aurangabad,UPI
+ORD01673,CUST0289,Headphones,Accessories,5,2334.97,2025-07-31,Pune,Cash
+ORD01674,CUST0169,Monitor,Electronics,6,14545.8,2025-05-30,Nashik,UPI
+ORD01675,CUST0111,Desk,Furniture,1,7044.0,2026-06-16,Aurangabad,UPI
+ORD01676,CUST0043,Mouse,Accessories,1,1462.59,2025-07-27,Mumbai,UPI
+ORD01677,CUST0142,Mobile,Electronics,4,12171.0,2025-11-03,Nagpur,Debit Card
+ORD01678,CUST0282,Keyboard,Accessories,4,2288.32,2026-03-12,Mumbai,Credit Card
+ORD01679,CUST0063,Mouse,Accessories,3,798.16,2025-09-26,Nashik,Net Banking
+ORD01680,CUST0014,Chair,Furniture,7,8939.79,2025-07-30,Aurangabad,Cash
+ORD01681,CUST0484,Mouse,Accessories,1,1734.79,2025-11-05,Mumbai,Cash
+ORD01682,CUST0401,Laptop,Electronics,6,83281.62,2026-08-23,Aurangabad,Credit Card
+ORD01683,CUST0352,Laptop,Electronics,2,69344.55,2025-10-09,Nagpur,UPI
+ORD01684,CUST0312,Monitor,Electronics,4,8466.29,2025-07-25,Nagpur,UPI
+ORD01685,CUST0112,Headphones,Accessories,2,1057.55,2026-06-17,Aurangabad,Credit Card
+ORD01686,CUST0007,Chair,Furniture,7,11501.0,2026-01-21,Nashik,UPI
+ORD01687,CUST0390,Keyboard,Accessories,4,2648.19,2026-06-22,Mumbai,Cash
+ORD01688,CUST0239,Keyboard,Accessories,5,2787.0,2026-06-07,Aurangabad,Net Banking
+ORD01689,CUST0405,Mouse,Accessories,7,1114.72,2025-10-07,Nagpur,UPI
+ORD01690,CUST0302,Laptop,Electronics,5,74594.96,2026-03-03,Pune,Debit Card
+ORD01691,CUST0406,Monitor,Electronics,7,15034.4,2025-01-30,Nagpur,Cash
+ORD01692,CUST0141,Mouse,Accessories,5,1952.59,2026-01-16,Pune,Debit Card
+ORD01693,CUST0294,Desk,Furniture,3,11122.08,2025-12-19,Mumbai,UPI
+ORD01694,CUST0085,Keyboard,Accessories,3,3253.98,2025-06-16,Pune,UPI
+ORD01695,CUST0025,Mobile,Electronics,7,22073.9,2025-09-23,Nagpur,Net Banking
+ORD01696,CUST0287,Desk,Furniture,2,13015.41,2026-03-22,Pune,Debit Card
+ORD01697,CUST0010,Keyboard,Accessories,7,2277.71,2026-02-18,Pune,Net Banking
+ORD01698,CUST0136,Mobile,Electronics,2,34703.73,2026-03-30,Nashik,Credit Card
+ORD01699,CUST0146,Headphones,Accessories,5,2221.83,2026-05-10,Nagpur,Net Banking
+ORD01700,CUST0362,Mouse,Accessories,7,1873.68,2026-04-03,Aurangabad,Net Banking
+ORD01701,CUST0492,Headphones,Accessories,5,4851.82,2025-09-01,Pune,Net Banking
+ORD01702,CUST0316,Mobile,Electronics,3,33861.02,2026-04-04,Mumbai,UPI
+ORD01703,CUST0485,Desk,Furniture,4,9106.47,2025-06-05,Aurangabad,UPI
+ORD01704,CUST0179,Mobile,Electronics,3,38819.46,2025-04-23,Nashik,UPI
+ORD01705,CUST0334,Mouse,Accessories,1,1542.65,2025-05-26,Nashik,Net Banking
+ORD01706,CUST0087,Monitor,Electronics,4,20049.26,2026-01-18,Nagpur,Debit Card
+ORD01707,CUST0446,Mouse,Accessories,3,847.27,2026-06-25,Aurangabad,UPI
+ORD01708,CUST0281,Mouse,Accessories,6,2105.57,2025-01-18,Aurangabad,Cash
+ORD01709,CUST0379,Mobile,Electronics,6,45258.12,2026-02-05,Aurangabad,Cash
+ORD01710,CUST0483,Mobile,Electronics,4,48322.48,2025-06-25,Aurangabad,UPI
+ORD01711,CUST0492,Headphones,Accessories,5,3189.86,2026-05-29,Pune,Cash
+ORD01712,CUST0003,Keyboard,Accessories,4,1058.24,2025-02-06,Pune,UPI
+ORD01713,CUST0382,Mouse,Accessories,7,1440.99,2026-05-11,Nagpur,Cash
+ORD01714,CUST0420,Desk,Furniture,7,9479.39,2026-04-16,Aurangabad,Net Banking
+ORD01715,CUST0260,Desk,Furniture,6,14404.12,2025-02-27,Aurangabad,Credit Card
+ORD01716,CUST0300,Mouse,Accessories,2,2258.36,2025-12-05,Nagpur,Credit Card
+ORD01717,CUST0418,Desk,Furniture,6,4753.85,2025-06-12,Pune,Credit Card
+ORD01718,CUST0265,Keyboard,Accessories,4,3434.32,2025-02-17,Nashik,Cash
+ORD01719,CUST0198,Keyboard,Accessories,6,1381.48,2026-06-11,Aurangabad,Credit Card
+ORD01720,CUST0191,Chair,Furniture,4,2755.89,2025-01-18,Pune,Credit Card
+ORD01721,CUST0256,Laptop,Electronics,7,84190.94,2026-06-01,Mumbai,Net Banking
+ORD01722,CUST0242,Desk,Furniture,5,11310.48,2025-03-06,Mumbai,Credit Card
+ORD01723,CUST0040,Desk,Furniture,2,12569.6,2026-09-22,Aurangabad,Net Banking
+ORD01724,CUST0001,Desk,Furniture,5,6938.87,2025-05-27,Nashik,Cash
+ORD01725,CUST0266,Chair,Furniture,2,8446.17,2025-04-25,Pune,Net Banking
+ORD01726,CUST0370,Monitor,Electronics,2,28311.52,2026-07-22,Pune,Debit Card
+ORD01727,CUST0010,Mouse,Accessories,2,487.65,2025-10-20,Mumbai,Cash
+ORD01728,CUST0481,Chair,Furniture,7,6128.23,2026-09-08,Mumbai,UPI
+ORD01729,CUST0209,Keyboard,Accessories,4,1516.73,2026-09-20,Aurangabad,UPI
+ORD01730,CUST0111,Laptop,Electronics,4,62174.84,2025-08-25,Pune,Cash
+ORD01731,CUST0038,Monitor,Electronics,3,26704.81,2026-07-24,Pune,Net Banking
+ORD01732,CUST0293,Mouse,Accessories,3,675.18,2025-09-18,Aurangabad,Cash
+ORD01733,CUST0035,Desk,Furniture,2,4865.61,2025-09-03,Mumbai,Cash
+ORD01734,CUST0406,Monitor,Electronics,7,28789.83,2026-04-06,Mumbai,Credit Card
+ORD01735,CUST0008,Monitor,Electronics,5,22302.86,2026-05-16,Mumbai,Debit Card
+ORD01736,CUST0152,Monitor,Electronics,3,25323.12,2025-12-06,Mumbai,Credit Card
+ORD01737,CUST0408,Chair,Furniture,2,11937.92,2025-09-13,Pune,UPI
+ORD01738,CUST0478,Laptop,Electronics,6,78555.74,2026-06-02,Mumbai,Debit Card
+ORD01739,CUST0441,Laptop,Electronics,2,70303.3,2026-04-13,Nagpur,Cash
+ORD01740,CUST0373,Mobile,Electronics,2,19055.97,2025-06-23,Aurangabad,UPI
+ORD01741,CUST0194,Keyboard,Accessories,4,2306.59,2025-12-10,Aurangabad,Credit Card
+ORD01742,CUST0385,Desk,Furniture,7,7688.85,2026-03-09,Nagpur,Credit Card
+ORD01743,CUST0143,Keyboard,Accessories,3,1357.8,2026-05-16,Pune,Net Banking
+ORD01744,CUST0170,Laptop,Electronics,6,67876.09,2025-06-13,Aurangabad,Cash
+ORD01745,CUST0399,Mobile,Electronics,2,12238.47,2026-09-03,Nagpur,Net Banking
+ORD01746,CUST0285,Mouse,Accessories,2,624.14,2025-08-04,Aurangabad,Net Banking
+ORD01747,CUST0282,Mouse,Accessories,5,1794.05,2025-02-10,Nashik,Debit Card
+ORD01748,CUST0404,Keyboard,Accessories,5,1771.59,2026-07-28,Nashik,Debit Card
+ORD01749,CUST0444,Monitor,Electronics,2,21992.67,2026-05-04,Mumbai,Debit Card
+ORD01750,CUST0004,Desk,Furniture,3,16158.18,2026-09-04,Mumbai,UPI
+ORD01751,CUST0488,Mouse,Accessories,7,997.68,2026-05-28,Nashik,Net Banking
+ORD01752,CUST0426,Mouse,Accessories,4,1291.19,2025-07-14,Nashik,Debit Card
+ORD01753,CUST0469,Desk,Furniture,1,9912.91,2025-01-17,Mumbai,Credit Card
+ORD01754,CUST0339,Keyboard,Accessories,4,1351.65,2025-03-29,Mumbai,Debit Card
+ORD01755,CUST0402,Desk,Furniture,2,9908.27,2025-08-04,Nagpur,UPI
+ORD01756,CUST0383,Headphones,Accessories,3,4333.98,2025-03-02,Nashik,Debit Card
+ORD01757,CUST0074,Headphones,Accessories,3,3937.11,2025-08-14,Nagpur,UPI
+ORD01758,CUST0301,Chair,Furniture,2,9479.68,2025-12-24,Pune,Net Banking
+ORD01759,CUST0420,Chair,Furniture,5,10182.82,2025-04-02,Nagpur,UPI
+ORD01760,CUST0428,Chair,Furniture,7,4334.29,2026-09-03,Pune,Cash
+ORD01761,CUST0496,Keyboard,Accessories,5,1958.03,2025-04-21,Nashik,Credit Card
+ORD01762,CUST0400,Keyboard,Accessories,1,1868.76,2026-08-20,Mumbai,Debit Card
+ORD01763,CUST0330,Laptop,Electronics,2,66382.08,2025-10-24,Pune,Cash
+ORD01764,CUST0252,Chair,Furniture,2,9486.73,2025-12-16,Pune,Debit Card
+ORD01765,CUST0419,Chair,Furniture,3,2554.44,2025-08-19,Pune,Net Banking
+ORD01766,CUST0487,Mouse,Accessories,7,1015.2,2026-08-14,Nashik,UPI
+ORD01767,CUST0421,Chair,Furniture,4,9054.43,2025-08-28,Mumbai,UPI
+ORD01768,CUST0034,Keyboard,Accessories,1,1429.65,2025-09-15,Nagpur,UPI
+ORD01769,CUST0152,Laptop,Electronics,2,71353.6,2025-08-13,Nashik,Credit Card
+ORD01770,CUST0136,Mobile,Electronics,5,34635.39,2025-12-21,Mumbai,Debit Card
+ORD01771,CUST0154,Headphones,Accessories,7,1088.02,2025-09-16,Aurangabad,UPI
+ORD01772,CUST0353,Keyboard,Accessories,6,1748.04,2026-03-20,Mumbai,UPI
+ORD01773,CUST0440,Headphones,Accessories,1,4919.92,2026-07-15,Nagpur,Net Banking
+ORD01774,CUST0202,Keyboard,Accessories,5,813.48,2025-12-15,Aurangabad,Cash
+ORD01775,CUST0178,Monitor,Electronics,5,18828.02,2026-09-19,Nagpur,Net Banking
+ORD01776,CUST0330,Mobile,Electronics,7,50763.29,2026-01-20,Aurangabad,Cash
+ORD01777,CUST0456,Headphones,Accessories,5,3720.16,2026-08-17,Mumbai,Cash
+ORD01778,CUST0098,Mobile,Electronics,2,19907.04,2025-05-17,Pune,Credit Card
+ORD01779,CUST0397,Headphones,Accessories,1,3466.79,2026-03-28,Pune,Debit Card
+ORD01780,CUST0014,Desk,Furniture,2,6686.04,2025-07-24,Nagpur,Net Banking
+ORD01781,CUST0480,Laptop,Electronics,3,53882.56,2026-05-08,Pune,Debit Card
+ORD01782,CUST0187,Headphones,Accessories,6,4018.75,2026-01-23,Aurangabad,UPI
+ORD01783,CUST0265,Laptop,Electronics,5,64282.4,2025-08-28,Aurangabad,Net Banking
+ORD01784,CUST0285,Mouse,Accessories,1,1847.89,2025-07-05,Nagpur,Net Banking
+ORD01785,CUST0015,Desk,Furniture,4,17820.76,2025-04-02,Aurangabad,Cash
+ORD01786,CUST0099,Mobile,Electronics,6,40047.56,2026-05-19,Nagpur,Credit Card
+ORD01787,CUST0256,Mobile,Electronics,4,52670.56,2025-08-17,Nagpur,Debit Card
+ORD01788,CUST0269,Laptop,Electronics,5,62932.11,2025-02-01,Mumbai,Net Banking
+ORD01789,CUST0449,Keyboard,Accessories,5,842.67,2026-04-29,Aurangabad,Credit Card
+ORD01790,CUST0414,Monitor,Electronics,7,7515.33,2025-12-16,Nagpur,Credit Card
+ORD01791,CUST0077,Chair,Furniture,1,5543.6,2025-07-29,Nagpur,UPI
+ORD01792,CUST0457,Mouse,Accessories,5,2192.05,2025-08-17,Nashik,Net Banking
+ORD01793,CUST0173,Headphones,Accessories,1,1577.43,2026-06-26,Nagpur,UPI
+ORD01794,CUST0379,Headphones,Accessories,1,3455.4,2025-09-09,Nashik,Debit Card
+ORD01795,CUST0239,Keyboard,Accessories,6,2712.24,2025-02-02,Pune,Debit Card
+ORD01796,CUST0080,Mobile,Electronics,6,56624.0,2025-03-26,Pune,Net Banking
+ORD01797,CUST0175,Mouse,Accessories,6,556.78,2025-07-31,Nashik,Net Banking
+ORD01798,CUST0094,Mobile,Electronics,2,23354.56,2025-08-24,Pune,Net Banking
+ORD01799,CUST0399,Keyboard,Accessories,2,2509.3,2026-02-06,Aurangabad,Debit Card
+ORD01800,CUST0344,Chair,Furniture,1,11124.57,2025-02-20,Mumbai,Debit Card
+ORD01801,CUST0106,Laptop,Electronics,4,71387.7,2025-03-15,Aurangabad,Net Banking
+ORD01802,CUST0239,Keyboard,Accessories,3,1966.85,2025-12-07,Pune,Cash
+ORD01803,CUST0406,Keyboard,Accessories,6,1053.95,2025-04-20,Mumbai,UPI
+ORD01804,CUST0194,Headphones,Accessories,4,2311.28,2025-06-29,Nagpur,Debit Card
+ORD01805,CUST0161,Mobile,Electronics,3,18625.6,2026-06-18,Aurangabad,Cash
+ORD01806,CUST0486,Laptop,Electronics,1,58080.79,2025-10-21,Mumbai,Cash
+ORD01807,CUST0364,Laptop,Electronics,1,60715.28,2026-09-12,Aurangabad,Net Banking
+ORD01808,CUST0366,Keyboard,Accessories,4,3410.53,2025-08-12,Mumbai,Credit Card
+ORD01809,CUST0071,Laptop,Electronics,2,62054.13,2026-01-10,Mumbai,Cash
+ORD01810,CUST0443,Mouse,Accessories,4,1747.53,2025-08-20,Nashik,UPI
+ORD01811,CUST0466,Mobile,Electronics,7,42119.04,2026-09-12,Nashik,Cash
+ORD01812,CUST0067,Desk,Furniture,5,11655.44,2026-08-01,Nashik,UPI
+ORD01813,CUST0316,Desk,Furniture,7,4762.17,2025-08-18,Mumbai,Debit Card
+ORD01814,CUST0269,Keyboard,Accessories,1,2034.86,2025-08-06,Nashik,UPI
+ORD01815,CUST0160,Mouse,Accessories,1,381.08,2026-02-04,Pune,Credit Card
+ORD01816,CUST0477,Laptop,Electronics,5,64558.41,2026-01-04,Aurangabad,UPI
+ORD01817,CUST0414,Mobile,Electronics,5,17062.97,2025-01-11,Mumbai,UPI
+ORD01818,CUST0328,Headphones,Accessories,5,3965.42,2025-11-03,Nagpur,Net Banking
+ORD01819,CUST0180,Mobile,Electronics,6,19210.39,2025-04-04,Pune,Net Banking
+ORD01820,CUST0085,Headphones,Accessories,6,4612.24,2026-05-17,Aurangabad,Net Banking
+ORD01821,CUST0249,Headphones,Accessories,3,4281.54,2026-07-13,Nashik,Cash
+ORD01822,CUST0412,Monitor,Electronics,3,10355.54,2025-12-17,Pune,Cash
+ORD01823,CUST0480,Headphones,Accessories,7,2416.11,2025-09-18,Mumbai,Credit Card
+ORD01824,CUST0179,Mouse,Accessories,5,2378.99,2025-08-31,Mumbai,Cash
+ORD01825,CUST0264,Monitor,Electronics,1,25161.98,2025-09-25,Nashik,Debit Card
+ORD01826,CUST0065,Mouse,Accessories,4,793.32,2025-01-23,Aurangabad,UPI
+ORD01827,CUST0101,Laptop,Electronics,1,53643.62,2025-05-26,Nagpur,Net Banking
+ORD01828,CUST0428,Mouse,Accessories,7,1157.81,2026-07-29,Nagpur,UPI
+ORD01829,CUST0302,Chair,Furniture,7,9808.73,2026-08-22,Nashik,UPI
+ORD01830,CUST0128,Mouse,Accessories,2,1433.8,2025-07-25,Mumbai,Credit Card
+ORD01831,CUST0405,Headphones,Accessories,1,4817.3,2026-04-24,Nashik,Net Banking
+ORD01832,CUST0295,Mouse,Accessories,4,1982.97,2025-05-16,Mumbai,Debit Card
+ORD01833,CUST0364,Chair,Furniture,1,8152.45,2026-02-04,Nagpur,UPI
+ORD01834,CUST0418,Laptop,Electronics,4,80105.39,2025-05-12,Nagpur,Credit Card
+ORD01835,CUST0105,Keyboard,Accessories,1,995.74,2025-12-05,Pune,Cash
+ORD01836,CUST0142,Mobile,Electronics,5,47437.56,2025-11-14,Nashik,Cash
+ORD01837,CUST0346,Mouse,Accessories,7,655.35,2025-07-18,Nashik,Net Banking
+ORD01838,CUST0465,Headphones,Accessories,7,3415.5,2026-06-17,Nagpur,Debit Card
+ORD01839,CUST0320,Mobile,Electronics,1,10483.15,2025-09-30,Nashik,Net Banking
+ORD01840,CUST0045,Chair,Furniture,4,4625.56,2025-08-17,Nashik,Net Banking
+ORD01841,CUST0195,Keyboard,Accessories,7,2993.04,2026-07-01,Nagpur,Debit Card
+ORD01842,CUST0078,Laptop,Electronics,6,71155.51,2025-01-31,Nagpur,Debit Card
+ORD01843,CUST0185,Monitor,Electronics,3,17871.79,2025-08-06,Nashik,Credit Card
+ORD01844,CUST0120,Monitor,Electronics,5,16622.96,2025-07-21,Pune,Debit Card
+ORD01845,CUST0367,Desk,Furniture,7,11538.78,2025-11-19,Nagpur,Debit Card
+ORD01846,CUST0404,Chair,Furniture,6,8704.68,2025-03-14,Nashik,Credit Card
+ORD01847,CUST0087,Keyboard,Accessories,5,807.57,2026-01-14,Aurangabad,Credit Card
+ORD01848,CUST0477,Chair,Furniture,3,4521.52,2025-01-03,Pune,Cash
+ORD01849,CUST0468,Chair,Furniture,6,8181.76,2025-08-06,Pune,Net Banking
+ORD01850,CUST0407,Mobile,Electronics,3,33042.84,2025-08-15,Mumbai,UPI
+ORD01851,CUST0224,Laptop,Electronics,4,64205.7,2025-10-09,Mumbai,UPI
+ORD01852,CUST0213,Headphones,Accessories,3,2763.02,2026-08-05,Mumbai,Net Banking
+ORD01853,CUST0012,Keyboard,Accessories,4,2852.69,2025-08-31,Mumbai,Cash
+ORD01854,CUST0396,Mobile,Electronics,3,10977.5,2025-06-19,Nashik,Cash
+ORD01855,CUST0064,Laptop,Electronics,1,82882.51,2025-10-13,Aurangabad,UPI
+ORD01856,CUST0382,Monitor,Electronics,1,27675.75,2025-03-11,Nagpur,Debit Card
+ORD01857,CUST0464,Headphones,Accessories,3,2760.25,2025-12-14,Nagpur,Credit Card
+ORD01858,CUST0013,Chair,Furniture,1,9457.76,2025-11-17,Nashik,Cash
+ORD01859,CUST0184,Chair,Furniture,4,7559.04,2026-02-11,Nagpur,UPI
+ORD01860,CUST0483,Desk,Furniture,5,12701.26,2026-06-27,Pune,Credit Card
+ORD01861,CUST0065,Desk,Furniture,5,11632.5,2025-07-17,Pune,Debit Card
+ORD01862,CUST0350,Headphones,Accessories,4,2806.16,2026-04-04,Pune,Net Banking
+ORD01863,CUST0234,Monitor,Electronics,5,15341.29,2026-02-03,Pune,Net Banking
+ORD01864,CUST0030,Headphones,Accessories,4,2579.47,2025-08-14,Aurangabad,Cash
+ORD01865,CUST0147,Monitor,Electronics,2,12294.86,2026-01-01,Nagpur,Debit Card
+ORD01866,CUST0386,Keyboard,Accessories,6,1182.62,2025-09-03,Nagpur,Cash
+ORD01867,CUST0383,Laptop,Electronics,1,60651.17,2026-03-21,Pune,UPI
+ORD01868,CUST0167,Monitor,Electronics,6,18672.61,2026-09-08,Mumbai,Net Banking
+ORD01869,CUST0054,Laptop,Electronics,1,55723.15,2025-10-23,Aurangabad,Debit Card
+ORD01870,CUST0192,Monitor,Electronics,2,29450.92,2026-02-19,Nashik,Credit Card
+ORD01871,CUST0452,Laptop,Electronics,3,66277.94,2025-06-23,Pune,UPI
+ORD01872,CUST0057,Mobile,Electronics,5,54210.5,2025-01-05,Nashik,Debit Card
+ORD01873,CUST0335,Chair,Furniture,3,4601.03,2026-02-11,Nagpur,Net Banking
+ORD01874,CUST0460,Mouse,Accessories,1,1007.43,2025-07-11,Nagpur,Net Banking
+ORD01875,CUST0130,Keyboard,Accessories,7,3259.3,2025-02-17,Mumbai,Cash
+ORD01876,CUST0061,Laptop,Electronics,1,56830.59,2025-10-09,Aurangabad,Net Banking
+ORD01877,CUST0469,Mobile,Electronics,1,41694.02,2025-03-26,Aurangabad,Credit Card
+ORD01878,CUST0489,Mouse,Accessories,1,2389.83,2026-02-21,Nagpur,Cash
+ORD01879,CUST0108,Desk,Furniture,3,4122.01,2026-08-16,Aurangabad,Credit Card
+ORD01880,CUST0452,Laptop,Electronics,5,45725.31,2025-01-18,Aurangabad,UPI
+ORD01881,CUST0071,Keyboard,Accessories,2,3071.41,2026-01-01,Pune,Net Banking
+ORD01882,CUST0396,Headphones,Accessories,3,2198.26,2025-12-21,Pune,Cash
+ORD01883,CUST0301,Mobile,Electronics,7,40899.31,2025-07-26,Nashik,Cash
+ORD01884,CUST0186,Monitor,Electronics,5,25887.41,2026-08-03,Pune,Net Banking
+ORD01885,CUST0110,Chair,Furniture,5,10935.59,2026-03-02,Mumbai,Credit Card
+ORD01886,CUST0352,Mobile,Electronics,4,39999.94,2025-09-16,Pune,Net Banking
+ORD01887,CUST0052,Desk,Furniture,7,11176.67,2025-09-25,Nashik,Credit Card
+ORD01888,CUST0449,Keyboard,Accessories,1,2880.1,2026-09-23,Pune,Cash
+ORD01889,CUST0199,Laptop,Electronics,3,80862.49,2025-10-01,Nagpur,Cash
+ORD01890,CUST0372,Keyboard,Accessories,1,1862.74,2026-03-04,Mumbai,Credit Card
+ORD01891,CUST0438,Mobile,Electronics,6,24689.01,2025-11-22,Nagpur,Cash
+ORD01892,CUST0364,Mobile,Electronics,7,25994.28,2026-06-25,Mumbai,Debit Card
+ORD01893,CUST0228,Mouse,Accessories,1,603.74,2026-09-24,Nashik,UPI
+ORD01894,CUST0028,Desk,Furniture,2,16626.54,2026-08-30,Aurangabad,Cash
+ORD01895,CUST0191,Mobile,Electronics,6,35443.71,2025-12-31,Nagpur,Net Banking
+ORD01896,CUST0444,Monitor,Electronics,5,9675.52,2026-01-05,Nagpur,Cash
+ORD01897,CUST0350,Chair,Furniture,4,11517.71,2025-12-20,Nashik,Credit Card
+ORD01898,CUST0187,Monitor,Electronics,1,28044.53,2025-01-20,Pune,UPI
+ORD01899,CUST0305,Desk,Furniture,5,13719.32,2025-02-23,Mumbai,Credit Card
+ORD01900,CUST0032,Headphones,Accessories,3,1927.09,2025-09-04,Aurangabad,Debit Card
+ORD01901,CUST0347,Chair,Furniture,6,4613.23,2025-09-27,Nashik,Net Banking
+ORD01902,CUST0021,Chair,Furniture,4,9736.74,2025-05-18,Mumbai,Debit Card
+ORD01903,CUST0497,Desk,Furniture,6,5993.43,2025-10-07,Nashik,Debit Card
+ORD01904,CUST0212,Mobile,Electronics,2,42703.49,2026-09-27,Nagpur,Net Banking
+ORD01905,CUST0238,Headphones,Accessories,2,2528.93,2026-05-27,Nagpur,Credit Card
+ORD01906,CUST0184,Mobile,Electronics,3,35585.11,2026-02-09,Nashik,Net Banking
+ORD01907,CUST0127,Headphones,Accessories,2,4709.07,2026-01-25,Nashik,UPI
+ORD01908,CUST0234,Mobile,Electronics,1,23268.33,2025-12-05,Nashik,Net Banking
+ORD01909,CUST0103,Laptop,Electronics,7,83916.2,2025-09-02,Aurangabad,Debit Card
+ORD01910,CUST0335,Mouse,Accessories,4,2171.61,2025-10-17,Nagpur,Cash
+ORD01911,CUST0348,Laptop,Electronics,6,64891.44,2025-08-03,Nagpur,Debit Card
+ORD01912,CUST0188,Mouse,Accessories,3,369.78,2025-08-24,Pune,Credit Card
+ORD01913,CUST0256,Laptop,Electronics,3,53991.64,2025-09-09,Mumbai,UPI
+ORD01914,CUST0293,Monitor,Electronics,3,26095.79,2025-07-23,Mumbai,Cash
+ORD01915,CUST0120,Headphones,Accessories,5,1220.2,2025-01-28,Nashik,Net Banking
+ORD01916,CUST0277,Chair,Furniture,7,6560.54,2026-02-16,Nagpur,Credit Card
+ORD01917,CUST0098,Headphones,Accessories,2,2583.57,2026-01-03,Mumbai,UPI
+ORD01918,CUST0334,Keyboard,Accessories,1,2882.16,2025-10-06,Nagpur,Credit Card
+ORD01919,CUST0132,Keyboard,Accessories,2,1466.33,2026-05-02,Pune,Cash
+ORD01920,CUST0270,Chair,Furniture,2,9806.56,2026-06-16,Nashik,Credit Card
+ORD01921,CUST0213,Keyboard,Accessories,2,3117.76,2025-06-14,Pune,Credit Card
+ORD01922,CUST0200,Chair,Furniture,6,6235.18,2026-07-03,Aurangabad,Cash
+ORD01923,CUST0187,Monitor,Electronics,2,20800.68,2025-08-23,Pune,Debit Card
+ORD01924,CUST0328,Keyboard,Accessories,6,1636.29,2025-10-08,Nagpur,UPI
+ORD01925,CUST0036,Headphones,Accessories,6,2285.03,2025-12-20,Nagpur,Cash
+ORD01926,CUST0221,Mobile,Electronics,2,32025.3,2025-02-28,Nashik,Credit Card
+ORD01927,CUST0392,Headphones,Accessories,4,4173.09,2026-02-25,Aurangabad,UPI
+ORD01928,CUST0394,Mobile,Electronics,5,37072.5,2026-01-08,Aurangabad,Debit Card
+ORD01929,CUST0003,Mobile,Electronics,3,50592.34,2025-10-12,Aurangabad,Debit Card
+ORD01930,CUST0134,Mouse,Accessories,2,2167.21,2026-08-01,Aurangabad,Credit Card
+ORD01931,CUST0023,Laptop,Electronics,7,49817.56,2025-12-06,Pune,UPI
+ORD01932,CUST0174,Keyboard,Accessories,4,1684.04,2025-12-28,Nagpur,Net Banking
+ORD01933,CUST0375,Monitor,Electronics,2,13467.91,2025-11-02,Nagpur,UPI
+ORD01934,CUST0002,Mouse,Accessories,6,1130.43,2026-04-11,Mumbai,Net Banking
+ORD01935,CUST0471,Mobile,Electronics,5,12610.75,2025-06-08,Pune,Debit Card
+ORD01936,CUST0045,Mobile,Electronics,5,44202.58,2026-09-02,Aurangabad,Credit Card
+ORD01937,CUST0225,Headphones,Accessories,2,4431.38,2026-03-01,Mumbai,Credit Card
+ORD01938,CUST0354,Chair,Furniture,1,5299.23,2026-05-04,Nashik,Credit Card
+ORD01939,CUST0459,Mouse,Accessories,2,1133.65,2026-07-03,Aurangabad,Credit Card
+ORD01940,CUST0347,Mobile,Electronics,7,37029.98,2026-06-26,Aurangabad,UPI
+ORD01941,CUST0182,Mobile,Electronics,5,35028.4,2026-07-01,Pune,Net Banking
+ORD01942,CUST0207,Headphones,Accessories,7,3808.99,2026-02-11,Pune,UPI
+ORD01943,CUST0445,Monitor,Electronics,7,15729.68,2025-03-02,Mumbai,Net Banking
+ORD01944,CUST0098,Laptop,Electronics,5,59166.58,2026-05-30,Nagpur,Credit Card
+ORD01945,CUST0054,Keyboard,Accessories,2,2621.05,2025-11-30,Nagpur,Debit Card
+ORD01946,CUST0170,Laptop,Electronics,3,46224.42,2026-08-28,Nagpur,Cash
+ORD01947,CUST0431,Mobile,Electronics,5,45070.34,2026-01-23,Mumbai,Net Banking
+ORD01948,CUST0278,Mouse,Accessories,4,1519.0,2025-07-23,Mumbai,Debit Card
+ORD01949,CUST0183,Laptop,Electronics,7,63227.87,2026-03-30,Nagpur,Debit Card
+ORD01950,CUST0290,Headphones,Accessories,7,1638.79,2025-07-23,Nashik,Net Banking
+ORD01951,CUST0305,Mouse,Accessories,2,2038.61,2025-10-09,Pune,Credit Card
+ORD01952,CUST0403,Chair,Furniture,5,11687.99,2025-04-29,Nashik,Debit Card
+ORD01953,CUST0181,Laptop,Electronics,1,72727.08,2025-08-02,Nagpur,Credit Card
+ORD01954,CUST0169,Keyboard,Accessories,2,2712.53,2025-06-16,Mumbai,Debit Card
+ORD01955,CUST0156,Mouse,Accessories,3,2227.7,2025-09-14,Mumbai,Debit Card
+ORD01956,CUST0035,Keyboard,Accessories,4,999.8,2026-01-19,Pune,UPI
+ORD01957,CUST0060,Chair,Furniture,4,5220.42,2025-10-18,Mumbai,Cash
+ORD01958,CUST0352,Chair,Furniture,2,10477.73,2025-12-17,Pune,Credit Card
+ORD01959,CUST0456,Desk,Furniture,4,7657.59,2026-05-24,Nagpur,UPI
+ORD01960,CUST0099,Mobile,Electronics,3,52079.43,2025-06-05,Pune,Debit Card
+ORD01961,CUST0377,Monitor,Electronics,5,7895.17,2026-03-24,Pune,Net Banking
+ORD01962,CUST0250,Mouse,Accessories,1,1321.02,2026-04-23,Mumbai,Cash
+ORD01963,CUST0454,Mobile,Electronics,2,39438.33,2026-03-15,Nagpur,Net Banking
+ORD01964,CUST0017,Monitor,Electronics,7,13010.13,2025-01-28,Aurangabad,Cash
+ORD01965,CUST0231,Monitor,Electronics,4,9845.15,2025-01-24,Nagpur,Cash
+ORD01966,CUST0389,Desk,Furniture,1,17277.7,2026-09-14,Pune,UPI
+ORD01967,CUST0228,Headphones,Accessories,1,1982.35,2026-04-17,Nagpur,Cash
+ORD01968,CUST0030,Keyboard,Accessories,5,1534.5,2025-08-19,Mumbai,UPI
+ORD01969,CUST0134,Monitor,Electronics,5,22159.23,2025-02-20,Nashik,Credit Card
+ORD01970,CUST0456,Mobile,Electronics,3,17484.46,2025-03-08,Aurangabad,UPI
+ORD01971,CUST0393,Monitor,Electronics,5,20433.82,2025-04-27,Pune,Debit Card
+ORD01972,CUST0480,Mouse,Accessories,7,1089.74,2025-07-15,Nagpur,Debit Card
+ORD01973,CUST0399,Desk,Furniture,7,13277.64,2025-11-17,Aurangabad,UPI
+ORD01974,CUST0094,Headphones,Accessories,3,4229.96,2026-02-01,Pune,Credit Card
+ORD01975,CUST0080,Chair,Furniture,3,11855.21,2025-04-09,Pune,Debit Card
+ORD01976,CUST0206,Laptop,Electronics,4,81019.23,2026-07-13,Nagpur,Net Banking
+ORD01977,CUST0360,Mouse,Accessories,7,412.11,2026-06-07,Aurangabad,UPI
+ORD01978,CUST0215,Headphones,Accessories,5,2274.24,2026-02-22,Aurangabad,Net Banking
+ORD01979,CUST0472,Laptop,Electronics,5,78821.79,2025-02-20,Pune,UPI
+ORD01980,CUST0093,Monitor,Electronics,6,7109.29,2025-10-09,Mumbai,Debit Card
+ORD01981,CUST0398,Desk,Furniture,3,11802.19,2026-05-17,Pune,Debit Card
+ORD01982,CUST0086,Chair,Furniture,2,5403.79,2026-02-03,Pune,UPI
+ORD01983,CUST0387,Laptop,Electronics,2,53592.77,2025-02-25,Nagpur,Net Banking
+ORD01984,CUST0084,Monitor,Electronics,6,22821.4,2025-08-21,Mumbai,Credit Card
+ORD01985,CUST0254,Desk,Furniture,5,7512.7,2026-04-17,Aurangabad,Cash
+ORD01986,CUST0207,Monitor,Electronics,7,27799.5,2025-07-03,Aurangabad,Debit Card
+ORD01987,CUST0348,Monitor,Electronics,5,27394.9,2025-01-22,Pune,Debit Card
+ORD01988,CUST0419,Mobile,Electronics,6,27999.64,2026-03-10,Nashik,UPI
+ORD01989,CUST0210,Mobile,Electronics,1,57053.71,2026-03-29,Pune,UPI
+ORD01990,CUST0130,Mouse,Accessories,2,1862.34,2026-03-19,Nashik,Cash
+ORD01991,CUST0072,Chair,Furniture,6,7347.73,2026-01-05,Aurangabad,Net Banking
+ORD01992,CUST0044,Keyboard,Accessories,3,2483.57,2025-01-28,Mumbai,Cash
+ORD01993,CUST0246,Headphones,Accessories,4,563.49,2025-06-08,Nagpur,Debit Card
+ORD01994,CUST0450,Desk,Furniture,6,17416.94,2026-06-21,Nashik,Net Banking
+ORD01995,CUST0196,Monitor,Electronics,4,16162.01,2025-04-05,Aurangabad,Credit Card
+ORD01996,CUST0464,Laptop,Electronics,3,75732.69,2026-09-15,Nagpur,UPI
+ORD01997,CUST0408,Chair,Furniture,7,11497.84,2026-06-26,Nagpur,Credit Card
+ORD01998,CUST0429,Mouse,Accessories,2,2377.08,2025-12-26,Mumbai,Cash
+ORD01999,CUST0167,Headphones,Accessories,7,749.77,2025-03-18,Mumbai,UPI
+ORD02000,CUST0068,Headphones,Accessories,4,1545.11,2025-11-03,Nagpur,Net Banking
